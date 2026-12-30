@@ -1,0 +1,4924 @@
+[
+  {
+    "id": "item-gun",
+    "machineId": "gun",
+    "number": "001",
+    "name": "Gun",
+    "level": 1,
+    "function": "Shoot",
+    "category": "Shooting",
+    "spreadsheetName": "Gun",
+    "media": "/media/items/001-gun.webp",
+    "spin": "/media/items/spin/001-gun.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.gun",
+          "value": "Gun"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 1",
+          "value": "Gun"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 0",
+          "value": "Gun"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A long-range revolver that holds six shots.",
+    "healing": null,
+    "buyPrice": 1500,
+    "sellPrice": 500,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-machinegun",
+    "machineId": "machinegun",
+    "number": "002",
+    "name": "Machine Gun",
+    "level": 1,
+    "function": "Shoot",
+    "category": "Shooting",
+    "spreadsheetName": "MachineGun",
+    "media": "/media/items/002-machinegun.webp",
+    "spin": "/media/items/spin/002-machinegun.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.machinegun",
+          "value": "Machine Gun"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 2",
+          "value": "MachineGun"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 11",
+          "value": "Machine Gun"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Fires a rapid stream of bullets.",
+    "healing": null,
+    "buyPrice": 5500,
+    "sellPrice": 2000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-bazooka",
+    "machineId": "bazooka",
+    "number": "003",
+    "name": "Bazooka",
+    "level": 1,
+    "function": "Shoot",
+    "category": "Shooting",
+    "spreadsheetName": "Bazooka",
+    "media": "/media/items/003-bazooka.webp",
+    "spin": "/media/items/spin/003-bazooka.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.bazooka",
+          "value": "Bazooka"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 3",
+          "value": "Bazooka"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 1",
+          "value": "Bazooka"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Fires heavy-damage shells. Holds five.",
+    "healing": null,
+    "buyPrice": 6000,
+    "sellPrice": 1800,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-flamethrower",
+    "machineId": "flamethrower",
+    "number": "004",
+    "name": "Flame Thrower",
+    "level": 1,
+    "function": "Shoot",
+    "category": "Shooting",
+    "spreadsheetName": "FlameThrower",
+    "media": "/media/items/004-flamethrower.webp",
+    "spin": "/media/items/spin/004-flamethrower.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.flamethrower",
+          "value": "FlameThrower"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 4",
+          "value": "FlameThrower"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 2",
+          "value": "Flame Thrower"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Sprays fire at close range.",
+    "healing": null,
+    "buyPrice": 4500,
+    "sellPrice": 800,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-raygun",
+    "machineId": "raygun",
+    "number": "005",
+    "name": "Ray Gun",
+    "level": 1,
+    "function": "Shoot",
+    "category": "Shooting",
+    "spreadsheetName": "Ray Gun",
+    "media": "/media/items/005-raygun.webp",
+    "spin": "/media/items/spin/005-raygun.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.raygun",
+          "value": "Ray Gun"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 5",
+          "value": "Ray Gun"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 12",
+          "value": "Ray Gun"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Fires a beam of energy at your opponent.",
+    "healing": null,
+    "buyPrice": 6000,
+    "sellPrice": 1500,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-soapbubblegun",
+    "machineId": "soapbubblegun",
+    "number": "006",
+    "name": "Soap Bubble Gun",
+    "level": 2,
+    "function": "Shoot",
+    "category": "Shooting",
+    "spreadsheetName": "SoapBubbleGun",
+    "media": "/media/items/006-soapbubblegun.webp",
+    "spin": "/media/items/spin/006-soapbubblegun.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.soapbubblegun",
+          "value": "SoapBubble Gun"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 20",
+          "value": "SoapBubbleGun"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 32",
+          "value": "Soap Bubble Gun"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Traps opponents inside a bubble.",
+    "healing": null,
+    "buyPrice": 20000,
+    "sellPrice": 400,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-tranquilizergun",
+    "machineId": "tranquilizergun",
+    "number": "007",
+    "name": "Tranquilizer Gun",
+    "level": 3,
+    "function": "Shoot",
+    "category": "Shooting",
+    "spreadsheetName": "Tranquilizer Gun",
+    "media": "/media/items/007-tranquilizergun.webp",
+    "spin": "/media/items/spin/007-tranquilizergun.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.tranquilizergun",
+          "value": "Tranquilizer Gun"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 36",
+          "value": "Tranquilizer Gun"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 27",
+          "value": "Tranquilizer Gun"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Briefly paralyzes whoever it hits.",
+    "healing": null,
+    "buyPrice": 70000,
+    "sellPrice": 2000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-homingmissle",
+    "machineId": "homingmissle",
+    "number": "008",
+    "name": "Homing Missile",
+    "level": 4,
+    "function": "Shoot",
+    "category": "Shooting",
+    "spreadsheetName": "Marking Missile",
+    "media": "/media/items/008-homingmissle.webp",
+    "spin": "/media/items/spin/008-homingmissle.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.homingmissle",
+          "value": "Homing Missile"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 57",
+          "value": "Marking Missile"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 33",
+          "value": "Homing Missile"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Fires a radar-guided rocket that chases its target.",
+    "healing": null,
+    "buyPrice": 125000,
+    "sellPrice": 2000,
+    "mixNote": null,
+    "aliases": [
+      "Marking Missile"
+    ]
+  },
+  {
+    "id": "item-3wayshotgun",
+    "machineId": "3wayshotgun",
+    "number": "009",
+    "name": "3-Way Shotgun",
+    "level": 2,
+    "function": "Shoot",
+    "category": "Shooting",
+    "spreadsheetName": "3-WayShotgun",
+    "media": "/media/items/009-3wayshotgun.webp",
+    "spin": "/media/items/spin/009-3wayshotgun.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.3wayshotgun",
+          "value": "3-Way Shotgun"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 21",
+          "value": "3-WayShotgun"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 50",
+          "value": "3-Way Shotgun"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Fires in three directions at once.",
+    "healing": null,
+    "buyPrice": 8500,
+    "sellPrice": 2500,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-5wayshotgun",
+    "machineId": "5wayshotgun",
+    "number": "010",
+    "name": "5-Way Shotgun",
+    "level": 4,
+    "function": "Shoot",
+    "category": "Shooting",
+    "spreadsheetName": "5-Way Shotgun",
+    "media": "/media/items/010-5wayshotgun.webp",
+    "spin": "/media/items/spin/010-5wayshotgun.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.5wayshotgun",
+          "value": "5-Way Shotgun"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 58",
+          "value": "5-Way Shotgun"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 51",
+          "value": "5-Way Shotgun"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Fires in five directions at once.",
+    "healing": null,
+    "buyPrice": 900000,
+    "sellPrice": 20000,
+    "mixNote": "Give Mel Text of Shotgun before you mix this.",
+    "aliases": []
+  },
+  {
+    "id": "item-beamgun",
+    "machineId": "beamgun",
+    "number": "011",
+    "name": "Beam Gun",
+    "level": 3,
+    "function": "Shoot",
+    "category": "Shooting",
+    "spreadsheetName": "Beam Gun",
+    "media": "/media/items/011-beamgun.webp",
+    "spin": "/media/items/spin/011-beamgun.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.beamgun",
+          "value": "Beam Gun"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 37",
+          "value": "Beam Gun"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 39",
+          "value": "Beam Gun"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Fires a beam, then needs a moment to recharge.",
+    "healing": null,
+    "buyPrice": 120000,
+    "sellPrice": 15000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-powerfulbuster",
+    "machineId": "powerfulbuster",
+    "number": "012",
+    "name": "Powerful Buster",
+    "level": 6,
+    "function": "Shoot",
+    "category": "Shooting",
+    "spreadsheetName": "Item #12 Powerful Buster",
+    "media": "/media/items/012-powerfulblaster.webp",
+    "spin": "/media/items/spin/012-powerfulblaster.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.powerfulbuster",
+          "value": "Powerful Buster"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 103",
+          "value": "Item #12 Powerful Buster"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 40",
+          "value": "Powerful Buster"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Hold Attack to charge a stronger shot.",
+    "healing": null,
+    "buyPrice": 1200000,
+    "sellPrice": 69000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-armgun",
+    "machineId": "armgun",
+    "number": "013",
+    "name": "Arm Gun",
+    "level": 6,
+    "function": "Shoot",
+    "category": "Shooting",
+    "spreadsheetName": "Item #13 Arm Gun",
+    "media": "/media/items/013-armgun.webp",
+    "spin": "/media/items/spin/013-armgun.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.armgun",
+          "value": "Arm Gun"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 104",
+          "value": "Item #13 Arm Gun"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 41",
+          "value": "Arm Gun"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Fires shots that home in on their target.",
+    "healing": null,
+    "buyPrice": 1500000,
+    "sellPrice": 72000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-flamerod",
+    "machineId": "flamerod",
+    "number": "014",
+    "name": "Flame Rod",
+    "level": 3,
+    "function": "Shoot",
+    "category": "Shooting",
+    "spreadsheetName": "Fire Rod",
+    "media": "/media/items/014-flamerod.webp",
+    "spin": "/media/items/spin/014-flamerod.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.flamerod",
+          "value": "Flame Rod"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 38",
+          "value": "Fire Rod"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 55",
+          "value": "Flame Rod"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Casts fire that burns opponents.",
+    "healing": null,
+    "buyPrice": 50000,
+    "sellPrice": 6000,
+    "mixNote": null,
+    "aliases": [
+      "Fire Rod"
+    ]
+  },
+  {
+    "id": "item-icerod",
+    "machineId": "icerod",
+    "number": "015",
+    "name": "Ice Rod",
+    "level": 2,
+    "function": "Shoot",
+    "category": "Shooting",
+    "spreadsheetName": "Ice Rod",
+    "media": "/media/items/015-icerod.webp",
+    "spin": "/media/items/spin/015-icerod.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.icerod",
+          "value": "Ice Rod"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 22",
+          "value": "Ice Rod"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 56",
+          "value": "Ice Rod"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Casts a blizzard.",
+    "healing": null,
+    "buyPrice": 30000,
+    "sellPrice": 4000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-thunderrod",
+    "machineId": "thunderrod",
+    "number": "016",
+    "name": "Thunder Rod",
+    "level": 5,
+    "function": "Shoot",
+    "category": "Shooting",
+    "spreadsheetName": "Thunder Rod",
+    "media": "/media/items/016-thunderrod.webp",
+    "spin": "/media/items/spin/016-thunderrod.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.thunderrod",
+          "value": "Thunder Rod"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 81",
+          "value": "Thunder Rod"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 57",
+          "value": "Thunder Rod"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Strikes opponents with electricity.",
+    "healing": null,
+    "buyPrice": 200000,
+    "sellPrice": 12000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-magicrod",
+    "machineId": "magicrod",
+    "number": "017",
+    "name": "Magic Rod",
+    "level": 2,
+    "function": "Shoot",
+    "category": "Shooting",
+    "spreadsheetName": "Magic Rod",
+    "media": "/media/items/017-magicrod.webp",
+    "spin": "/media/items/spin/017-magicrod.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.magicrod",
+          "value": "Magic Rod"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 23",
+          "value": "Magic Rod"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 58",
+          "value": "Magic Rod"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Casts a transformation spell on opponents.",
+    "healing": null,
+    "buyPrice": 25000,
+    "sellPrice": 2000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-mysticrod",
+    "machineId": "mysticrod",
+    "number": "018",
+    "name": "Mystic Rod",
+    "level": 3,
+    "function": "Shoot",
+    "category": "Shooting",
+    "spreadsheetName": "Mystic Rod",
+    "media": "/media/items/018-mysticrod.webp",
+    "spin": "/media/items/spin/018-mysticrod.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.mysticrod",
+          "value": "Mystic Rod"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 39",
+          "value": "Mystic Rod"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 59",
+          "value": "Mystic Rod"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Casts a curse. The game jokingly recommends it for anyone who wants to live outdoors.",
+    "healing": null,
+    "buyPrice": 45000,
+    "sellPrice": 3000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-weirdrod",
+    "machineId": "weirdrod",
+    "number": "019",
+    "name": "Weird Rod",
+    "level": 4,
+    "function": "Shoot",
+    "category": "Shooting",
+    "spreadsheetName": "Strange Rod",
+    "media": "/media/items/019-weirdrod.webp",
+    "spin": "/media/items/spin/019-weirdrod.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.weirdrod",
+          "value": "Weird Rod"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 59",
+          "value": "Strange Rod"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 60",
+          "value": "Weird Rod"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A witch’s rod. The game doesn’t say what its spell does.",
+    "healing": null,
+    "buyPrice": 75000,
+    "sellPrice": 8000,
+    "mixNote": null,
+    "aliases": [
+      "Strange Rod"
+    ]
+  },
+  {
+    "id": "item-medusa",
+    "machineId": "medusa",
+    "number": "020",
+    "name": "Medusa",
+    "level": 6,
+    "function": "Shoot/Shield",
+    "category": "Shooting",
+    "spreadsheetName": "Item #20 Medusa",
+    "media": "/media/items/020-medusa.webp",
+    "spin": "/media/items/spin/020-medusa.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.medusa",
+          "value": "Medusa"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 105",
+          "value": "Item #20 Medusa"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 62",
+          "value": "Medusa"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A cursed shield that turns opponents to stone.",
+    "healing": null,
+    "buyPrice": 1250000,
+    "sellPrice": 20000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-loudspeaker",
+    "machineId": "loudspeaker",
+    "number": "021",
+    "name": "Loudspeaker",
+    "level": 2,
+    "function": "Shoot",
+    "category": "Shooting",
+    "spreadsheetName": "Loudspeaker",
+    "media": "/media/items/021-loudspeaker.webp",
+    "spin": "/media/items/spin/021-loudspeaker.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.loudspeaker",
+          "value": "Loudspeaker"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 6",
+          "value": "Loudspeaker"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 66",
+          "value": "Loudspeaker"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Blasts opponents with sound.",
+    "healing": null,
+    "buyPrice": 30000,
+    "sellPrice": 2500,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-adhesivespray",
+    "machineId": "adhesivespray",
+    "number": "022",
+    "name": "Adhesive Spray",
+    "level": 4,
+    "function": "Shoot",
+    "category": "Shooting",
+    "spreadsheetName": "Sticky Spray",
+    "media": "/media/items/022-adhesivespray.webp",
+    "spin": "/media/items/spin/022-adhesivespray.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.adhesivespray",
+          "value": "Adhesive Spray"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 60",
+          "value": "Sticky Spray"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 61",
+          "value": "Adhesive Spray"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Sprays glue that sticks opponents in place.",
+    "healing": null,
+    "buyPrice": 80000,
+    "sellPrice": 9000,
+    "mixNote": null,
+    "aliases": [
+      "Sticky Spray"
+    ]
+  },
+  {
+    "id": "item-trumpet",
+    "machineId": "trumpet",
+    "number": "023",
+    "name": "Trumpet",
+    "level": 3,
+    "function": "Shoot",
+    "category": "Shooting",
+    "spreadsheetName": "Trumpet",
+    "media": "/media/items/023-trumpet.webp",
+    "spin": "/media/items/spin/023-trumpet.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.trumpet",
+          "value": "Trumpet"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 40",
+          "value": "Trumpet"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 65",
+          "value": "Trumpet"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Plays a tune that makes opponents march.",
+    "healing": null,
+    "buyPrice": 50000,
+    "sellPrice": 4000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-firebottle",
+    "machineId": "firebottle",
+    "number": "024",
+    "name": "Fire-Bottle",
+    "level": 1,
+    "function": "Throw",
+    "category": "Throwing",
+    "spreadsheetName": "Fire-Bottle",
+    "media": "/media/items/024-firebottle.webp",
+    "spin": "/media/items/spin/024-firebottle.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.firebottle",
+          "value": "Fire-Bottle"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 7",
+          "value": "Fire-Bottle"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 10",
+          "value": "Fire-Bottle"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Leaves a trail of fire where it lands.",
+    "healing": null,
+    "buyPrice": 4000,
+    "sellPrice": 800,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-smallbomb",
+    "machineId": "smallbomb",
+    "number": "025",
+    "name": "Small Bomb",
+    "level": 1,
+    "function": "Throw",
+    "category": "Throwing",
+    "spreadsheetName": "Small Bomb",
+    "media": "/media/items/025-smallbomb.webp",
+    "spin": "/media/items/spin/025-smallbomb.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.smallbomb",
+          "value": "Small Bomb"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 8",
+          "value": "Small Bomb"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 7",
+          "value": "Small Bomb"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A moderate bomb on a timer. Don’t hold it too long.",
+    "healing": null,
+    "buyPrice": 2000,
+    "sellPrice": 700,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-mediumbomb",
+    "machineId": "mediumbomb",
+    "number": "026",
+    "name": "Medium Bomb",
+    "level": 1,
+    "function": "Throw",
+    "category": "Throwing",
+    "spreadsheetName": "MediumBomb",
+    "media": "/media/items/026-mediumbomb.webp",
+    "spin": "/media/items/spin/026-mediumbomb.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.mediumbomb",
+          "value": "Medium Bomb"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 9",
+          "value": "MediumBomb"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 8",
+          "value": "Medium Bomb"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A timed bomb that’s stronger than the Small Bomb.",
+    "healing": null,
+    "buyPrice": 3000,
+    "sellPrice": 900,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-largebomb",
+    "machineId": "largebomb",
+    "number": "027",
+    "name": "Large Bomb",
+    "level": 1,
+    "function": "Throw",
+    "category": "Throwing",
+    "spreadsheetName": "LargeBomb",
+    "media": "/media/items/027-largebomb.webp",
+    "spin": "/media/items/spin/027-largebomb.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.largebomb",
+          "value": "Large Bomb"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 10",
+          "value": "LargeBomb"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 9",
+          "value": "Large Bomb"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Powerful but heavy. Keep clear of the blast.",
+    "healing": null,
+    "buyPrice": 3500,
+    "sellPrice": 1000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-legweight",
+    "machineId": "legweight",
+    "number": "028",
+    "name": "Leg Weight",
+    "level": 2,
+    "function": "Throw",
+    "category": "Throwing",
+    "spreadsheetName": "Leg Weight",
+    "media": "/media/items/028-legweight.webp",
+    "spin": "/media/items/spin/028-legweight.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.legweight",
+          "value": "Leg Weight"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 24",
+          "value": "Leg Weight"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 35",
+          "value": "Leg Weight"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Chains that weigh an opponent down so they can’t jump as high.",
+    "healing": null,
+    "buyPrice": 28000,
+    "sellPrice": 2500,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-firecracker",
+    "machineId": "firecracker",
+    "number": "029",
+    "name": "Fire Cracker",
+    "level": 3,
+    "function": "Throw",
+    "category": "Throwing",
+    "spreadsheetName": "Firecracker",
+    "media": "/media/items/029-firecracker.webp",
+    "spin": "/media/items/spin/029-firecracker.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.firecracker",
+          "value": "Firecracker"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 41",
+          "value": "Firecracker"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 34",
+          "value": "Fire Cracker"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Throw it to set off a string of small explosions.",
+    "healing": null,
+    "buyPrice": 15000,
+    "sellPrice": 3000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-handgrenade",
+    "machineId": "handgrenade",
+    "number": "030",
+    "name": "Hand Grenade",
+    "level": 3,
+    "function": "Throw",
+    "category": "Throwing",
+    "spreadsheetName": "Hand Grenade",
+    "media": "/media/items/030-handgrenade.webp",
+    "spin": "/media/items/spin/030-handgrenade.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.handgrenade",
+          "value": "Hand Grenade"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 42",
+          "value": "Hand Grenade"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 106",
+          "value": "Hand Grenade"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Small to carry, with a powerful blast.",
+    "healing": null,
+    "buyPrice": 40000,
+    "sellPrice": 6000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-ironpipe",
+    "machineId": "ironpipe",
+    "number": "031",
+    "name": "Iron Pipe",
+    "level": 1,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Iron Pipe",
+    "media": "/media/items/031-ironpipe.webp",
+    "spin": "/media/items/spin/031-ironpipe.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.ironpipe",
+          "value": "Iron Pipe"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 11",
+          "value": "Iron Pipe"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 6",
+          "value": "Iron Pipe"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A simple, sturdy pipe for hitting people.",
+    "healing": null,
+    "buyPrice": 1200,
+    "sellPrice": 500,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-harisen",
+    "machineId": "harisen",
+    "number": "032",
+    "name": "Harisen",
+    "level": 3,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Harisen",
+    "media": "/media/items/032-harisen.webp",
+    "spin": "/media/items/spin/032-harisen.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.harisen",
+          "value": "Harisen"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 43",
+          "value": "Harisen"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 105",
+          "value": "Harisen"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A paper fan for slapping opponents.",
+    "healing": null,
+    "buyPrice": 50000,
+    "sellPrice": 1000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-frozentuna",
+    "machineId": "frozentuna",
+    "number": "033",
+    "name": "Frozen Tuna",
+    "level": 4,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Frozen Tuna",
+    "media": "/media/items/033-frozentuna.webp",
+    "spin": "/media/items/spin/033-frozentuna.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.frozentuna",
+          "value": "Frozen Tuna"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 61",
+          "value": "Frozen Tuna"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 23",
+          "value": "Frozen Tuna"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A whole frozen fish, swung like a club.",
+    "healing": null,
+    "buyPrice": 200000,
+    "sellPrice": 10000,
+    "mixNote": "No recipe aims for this item, but you can get it as a surprise result or with a Surprise Card.",
+    "aliases": []
+  },
+  {
+    "id": "item-metallicbat",
+    "machineId": "metallicbat",
+    "number": "034",
+    "name": "Metallic Bat",
+    "level": 3,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "MetallicBat",
+    "media": "/media/items/034-metallicbat.webp",
+    "spin": "/media/items/spin/034-metallicbat.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.metallicbat",
+          "value": "Metallic Bat"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 44",
+          "value": "MetallicBat"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 104",
+          "value": "Metallic Bat"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A baseball bat.",
+    "healing": null,
+    "buyPrice": 75000,
+    "sellPrice": 2000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-bigracket",
+    "machineId": "bigracket",
+    "number": "035",
+    "name": "Big Racket",
+    "level": 5,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Item #35 Giant Racket",
+    "media": "/media/items/035-bigracket.webp",
+    "spin": "/media/items/spin/035-bigracket.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.bigracket",
+          "value": "Big Racket"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 82",
+          "value": "Item #35 Giant Racket"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 46",
+          "value": "Big Racket"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A giant tennis racket that knocks things back.",
+    "healing": null,
+    "buyPrice": 150000,
+    "sellPrice": 8000,
+    "mixNote": null,
+    "aliases": [
+      "Giant Racket"
+    ]
+  },
+  {
+    "id": "item-magicstick",
+    "machineId": "magicstick",
+    "number": "036",
+    "name": "Magic Stick",
+    "level": 1,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Magic Stick",
+    "media": "/media/items/036-magicstick.webp",
+    "spin": "/media/items/spin/036-magicstick.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.magicstick",
+          "value": "Magic Stick"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 12",
+          "value": "Magic Stick"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 13",
+          "value": "Magic Stick"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "An ancient staff powered by psychic energy.",
+    "healing": null,
+    "buyPrice": 6000,
+    "sellPrice": 3500,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-magmalance",
+    "machineId": "magmalance",
+    "number": "037",
+    "name": "Lance of Lava",
+    "level": 6,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Item #37 Magma Lance",
+    "media": "/media/items/037-magmalance.webp",
+    "spin": "/media/items/spin/037-magmalance.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.magmalance",
+          "value": "Magma Lance"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 106",
+          "value": "Item #37 Magma Lance"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 115",
+          "value": "Lance of Lava"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A legendary lance that brings down a rain of lava.",
+    "healing": null,
+    "buyPrice": 600000,
+    "sellPrice": 20000,
+    "mixNote": null,
+    "aliases": [
+      "Magma Lance"
+    ]
+  },
+  {
+    "id": "item-devilsickle",
+    "machineId": "devilsickle",
+    "number": "038",
+    "name": "Devil Sickle",
+    "level": 4,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "DevilSickle",
+    "media": "/media/items/038-devilsickle.webp",
+    "spin": "/media/items/spin/038-devilsickle.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.devilsickle",
+          "value": "Devil Sickle"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 62",
+          "value": "DevilSickle"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 67",
+          "value": "Devil Sickle"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A devil’s scythe, said to cut souls loose.",
+    "healing": null,
+    "buyPrice": 777000,
+    "sellPrice": 7700,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-morningstar",
+    "machineId": "morningstar",
+    "number": "039",
+    "name": "Morning Star",
+    "level": 5,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Item #39 Morning Star",
+    "media": "/media/items/039-morningstar.webp",
+    "spin": "/media/items/spin/039-morningstar.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.morningstar",
+          "value": "Morning Star"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 83",
+          "value": "Item #39 Morning Star"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 68",
+          "value": "Morning Star"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A heavy spiked weapon. Swinging it keeps opponents away.",
+    "healing": null,
+    "buyPrice": 400000,
+    "sellPrice": 20000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-sword",
+    "machineId": "sword",
+    "number": "040",
+    "name": "Sword",
+    "level": 1,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Sword",
+    "media": "/media/items/040-sword.webp",
+    "spin": "/media/items/spin/040-sword.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.sword",
+          "value": "Sword"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 13",
+          "value": "Sword"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 4",
+          "value": "Sword"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A light, cheap blade that’s easy to use.",
+    "healing": null,
+    "buyPrice": 2000,
+    "sellPrice": 400,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-powersword",
+    "machineId": "powersword",
+    "number": "041",
+    "name": "Power Sword",
+    "level": 1,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Power Sword",
+    "media": "/media/items/041-powersword.webp",
+    "spin": "/media/items/spin/041-powersword.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.powersword",
+          "value": "Power Sword"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 14",
+          "value": "Power Sword"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 5",
+          "value": "Power Sword"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Heavier than the Sword, and hits harder.",
+    "healing": null,
+    "buyPrice": 3000,
+    "sellPrice": 1200,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-flamesword",
+    "machineId": "flamesword",
+    "number": "042",
+    "name": "Flame Sword",
+    "level": 3,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Flame Sword",
+    "media": "/media/items/042-flamesword.webp",
+    "spin": "/media/items/spin/042-flamesword.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.flamesword",
+          "value": "Flame Sword"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 45",
+          "value": "Flame Sword"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 18",
+          "value": "Flame Sword"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A magic sword wrapped in fire.",
+    "healing": null,
+    "buyPrice": 80000,
+    "sellPrice": 3000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-icesword",
+    "machineId": "icesword",
+    "number": "043",
+    "name": "Ice Sword",
+    "level": 4,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Ice Sword",
+    "media": "/media/items/043-icesword.webp",
+    "spin": "/media/items/spin/043-icesword.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.icesword",
+          "value": "Ice Sword"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 63",
+          "value": "Ice Sword"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 19",
+          "value": "Ice Sword"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Freezes what it touches.",
+    "healing": null,
+    "buyPrice": 100000,
+    "sellPrice": 4000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-thundersword",
+    "machineId": "thundersword",
+    "number": "044",
+    "name": "Thunder Sword",
+    "level": 4,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Thunder Sword",
+    "media": "/media/items/044-thundersword.webp",
+    "spin": "/media/items/spin/044-thundersword.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.thundersword",
+          "value": "Thunder Sword"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 64",
+          "value": "Thunder Sword"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 20",
+          "value": "Thunder Sword"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A magic sword charged with lightning.",
+    "healing": null,
+    "buyPrice": 120000,
+    "sellPrice": 5000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-beamsword",
+    "machineId": "beamsword",
+    "number": "045",
+    "name": "Beam Sword",
+    "level": 5,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Item #45 Beam Sword",
+    "media": "/media/items/045-beamsword.webp",
+    "spin": "/media/items/spin/045-beamsword.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.beamsword",
+          "value": "Beam Sword"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 84",
+          "value": "Item #45 Beam Sword"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 101",
+          "value": "Beam Sword"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A blade of light that cuts through anything.",
+    "healing": null,
+    "buyPrice": 500000,
+    "sellPrice": 35000,
+    "mixNote": "Give Mel Text of Beam Sword before you mix this.",
+    "aliases": []
+  },
+  {
+    "id": "item-dragonslayersword",
+    "machineId": "dragonslayersword",
+    "number": "046",
+    "name": "Dragon Slayer",
+    "level": 6,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Item #46 Dragon Slayer Sword",
+    "media": "/media/items/046-dragonslayersword.webp",
+    "spin": "/media/items/spin/046-dragonslayersword.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.dragonslayersword",
+          "value": "Dragon Slayer Sword"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 107",
+          "value": "Item #46 Dragon Slayer Sword"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 21",
+          "value": "Dragon Slayer"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A powerful sword said to kill a dragon in one stroke.",
+    "healing": null,
+    "buyPrice": 2000000,
+    "sellPrice": 80000,
+    "mixNote": null,
+    "aliases": [
+      "Dragon Slayer Sword"
+    ]
+  },
+  {
+    "id": "item-swordoflegend",
+    "machineId": "swordoflegend",
+    "number": "047",
+    "name": "Legendary Sword",
+    "level": 6,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Item #47 Sword of Legend",
+    "media": "/media/items/047-swordoflegend.webp",
+    "spin": "/media/items/spin/047-swordoflegend.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.swordoflegend",
+          "value": "Sword of Legend"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 108",
+          "value": "Item #47 Sword of Legend"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 22",
+          "value": "Legendary Sword"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Restores your energy as you use it.",
+    "healing": null,
+    "buyPrice": 1000000,
+    "sellPrice": 40000,
+    "mixNote": null,
+    "aliases": [
+      "Sword of Legend"
+    ]
+  },
+  {
+    "id": "item-hammer",
+    "machineId": "hammer",
+    "number": "048",
+    "name": "Hammer",
+    "level": 1,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Hammer",
+    "media": "/media/items/048-hammer.webp",
+    "spin": "/media/items/spin/048-hammer.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.hammer",
+          "value": "Hammer"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 15",
+          "value": "Hammer"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 3",
+          "value": "Hammer"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Flattens opponents.",
+    "healing": null,
+    "buyPrice": 3000,
+    "sellPrice": 600,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-toyhammer",
+    "machineId": "toyhammer",
+    "number": "049",
+    "name": "Toy Hammer",
+    "level": 2,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Toy Hammer",
+    "media": "/media/items/049-toyhammer.webp",
+    "spin": "/media/items/spin/049-toyhammer.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.toyhammer",
+          "value": "Toy Hammer"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 25",
+          "value": "Toy Hammer"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 28",
+          "value": "Toy Hammer"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A squeaky toy that makes a funny sound when it hits.",
+    "healing": null,
+    "buyPrice": 800,
+    "sellPrice": 200,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-pickaxe",
+    "machineId": "pickaxe",
+    "number": "050",
+    "name": "Pickaxe",
+    "level": 4,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Pickaxe",
+    "media": "/media/items/050-pickaxe.webp",
+    "spin": "/media/items/spin/050-pickaxe.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.pickaxe",
+          "value": "Pickaxe"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 65",
+          "value": "Pickaxe"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 29",
+          "value": "Pickaxe"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Lets you dig wherever you are.",
+    "healing": null,
+    "buyPrice": 55000,
+    "sellPrice": 1500,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-magicmallet",
+    "machineId": "magicmallet",
+    "number": "051",
+    "name": "Magical Mallet",
+    "level": 5,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Item #51 Beating Mallet",
+    "media": "/media/items/051-magicmallet.webp",
+    "spin": "/media/items/spin/051-magicmallet.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.magicmallet",
+          "value": "Magical Mallet"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 85",
+          "value": "Item #51 Beating Mallet"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 30",
+          "value": "Magical Mallet"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "The more you hit with it, the more money you make.",
+    "healing": null,
+    "buyPrice": 2000000,
+    "sellPrice": 50000,
+    "mixNote": "Give Mel Text of Mag.Mallet before you mix this.",
+    "aliases": [
+      "Beating Mallet"
+    ]
+  },
+  {
+    "id": "item-gigantichammer",
+    "machineId": "gigantichammer",
+    "number": "052",
+    "name": "Gigantic Hammer",
+    "level": 5,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Item #52 100t Hammer",
+    "media": "/media/items/052-gigantichammer.webp",
+    "spin": "/media/items/spin/052-gigantichammer.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.gigantichammer",
+          "value": "Gigantic Hammer"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 86",
+          "value": "Item #52 100t Hammer"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 31",
+          "value": "Gigantic Hammer"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A 100-ton hammer: very heavy, very powerful.",
+    "healing": null,
+    "buyPrice": 400000,
+    "sellPrice": 20000,
+    "mixNote": null,
+    "aliases": [
+      "100t Hammer"
+    ]
+  },
+  {
+    "id": "item-umbrella",
+    "machineId": "umbrella",
+    "number": "053",
+    "name": "Umbrella",
+    "level": 2,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Umbrella",
+    "media": "/media/items/053-umbrella.webp",
+    "spin": "/media/items/spin/053-umbrella.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.umbrella",
+          "value": "Umbrella"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 26",
+          "value": "Umbrella"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 24",
+          "value": "Umbrella"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Hold Jump to slow your fall.",
+    "healing": null,
+    "buyPrice": 4000,
+    "sellPrice": 2000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-deluxeumbrella",
+    "machineId": "deluxeumbrella",
+    "number": "054",
+    "name": "Deluxe Umbrella",
+    "level": 5,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Item #54 Splendid Umbrella",
+    "media": "/media/items/054-deluxeumbrella.webp",
+    "spin": "/media/items/spin/054-deluxeumbrella.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.deluxeumbrella",
+          "value": "Deluxe Umbrella"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 87",
+          "value": "Item #54 Splendid Umbrella"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 25",
+          "value": "Deluxe Umbrella"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A more elegant and more expensive umbrella.",
+    "healing": null,
+    "buyPrice": 500000,
+    "sellPrice": 25000,
+    "mixNote": "Give Mel Text of DX.Umbrella before you mix this.",
+    "aliases": [
+      "Splendid Umbrella"
+    ]
+  },
+  {
+    "id": "item-cheapumbrella",
+    "machineId": "cheapumbrella",
+    "number": "055",
+    "name": "Cheap Umbrella",
+    "level": 3,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Straw Umbrella",
+    "media": "/media/items/055-cheapumbrella.webp",
+    "spin": "/media/items/spin/055-cheapumbrella.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.cheapumbrella",
+          "value": "Cheap Umbrella"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 46",
+          "value": "Straw Umbrella"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 26",
+          "value": "Cheap Umbrella"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A weak umbrella that isn’t much use, despite its high price.",
+    "healing": null,
+    "buyPrice": 60000,
+    "sellPrice": 200,
+    "mixNote": "No recipe aims for this item, but you can get it as a surprise result or with a Surprise or Profit Card.",
+    "aliases": [
+      "Straw Umbrella"
+    ]
+  },
+  {
+    "id": "item-spear",
+    "machineId": "spear",
+    "number": "056",
+    "name": "Spear",
+    "level": 3,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Spear",
+    "media": "/media/items/056-spear.webp",
+    "spin": "/media/items/spin/056-spear.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.spear",
+          "value": "Spear"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 47",
+          "value": "Spear"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 37",
+          "value": "Spear"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Light, sturdy, and good for keeping your distance.",
+    "healing": null,
+    "buyPrice": 30000,
+    "sellPrice": 3000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-deluxespear",
+    "machineId": "deluxespear",
+    "number": "057",
+    "name": "Deluxe Spear",
+    "level": 5,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Item #57 Splendid Spear",
+    "media": "/media/items/057-deluxespear.webp",
+    "spin": "/media/items/spin/057-deluxespear.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.deluxespear",
+          "value": "Deluxe Spear"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 88",
+          "value": "Item #57 Splendid Spear"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 38",
+          "value": "Deluxe Spear"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A decorated spear that can pierce anything.",
+    "healing": null,
+    "buyPrice": 500000,
+    "sellPrice": 25000,
+    "mixNote": "Give Mel Text of DX.Spear before you mix this.",
+    "aliases": [
+      "Splendid Spear"
+    ]
+  },
+  {
+    "id": "item-trident",
+    "machineId": "trident",
+    "number": "058",
+    "name": "Trident",
+    "level": 2,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Trident",
+    "media": "/media/items/058-trident.webp",
+    "spin": "/media/items/spin/058-trident.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.trident",
+          "value": "Trident"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 27",
+          "value": "Trident"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 47",
+          "value": "Trident"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Use it to hurl an opponent.",
+    "healing": null,
+    "buyPrice": 20000,
+    "sellPrice": 2000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-deluxetrident",
+    "machineId": "deluxetrident",
+    "number": "059",
+    "name": "Deluxe Trident",
+    "level": 5,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Item #59 Splendid Trident",
+    "media": "/media/items/059-deluxetrident.webp",
+    "spin": "/media/items/spin/059-deluxetrident.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.deluxetrident",
+          "value": "Deluxe Trident"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 89",
+          "value": "Item #59 Splendid Trident"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 48",
+          "value": "Deluxe Trident"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A sea god’s trident, and the better version of the regular one.",
+    "healing": null,
+    "buyPrice": 800000,
+    "sellPrice": 25000,
+    "mixNote": "Give Mel Text of DX.Trident before you mix this.",
+    "aliases": [
+      "Splendid Trident"
+    ]
+  },
+  {
+    "id": "item-fork",
+    "machineId": "fork",
+    "number": "060",
+    "name": "Fork",
+    "level": 4,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Fork",
+    "media": "/media/items/060-fork.webp",
+    "spin": "/media/items/spin/060-fork.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.fork",
+          "value": "Fork"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 66",
+          "value": "Fork"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 49",
+          "value": "Fork"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A giant fork for a giant cake.",
+    "healing": null,
+    "buyPrice": 150000,
+    "sellPrice": 400,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-spoon",
+    "machineId": "spoon",
+    "number": "061",
+    "name": "Spoon",
+    "level": 4,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Spoon",
+    "media": "/media/items/061-spoon.webp",
+    "spin": "/media/items/spin/061-spoon.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.spoon",
+          "value": "Spoon"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 67",
+          "value": "Spoon"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 100",
+          "value": "Spoon"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A giant spoon, to go with the Fork.",
+    "healing": null,
+    "buyPrice": 120000,
+    "sellPrice": 1500,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-battlefieldaxe",
+    "machineId": "battlefieldaxe",
+    "number": "062",
+    "name": "Battlefield Axe",
+    "level": 2,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Battle Axe",
+    "media": "/media/items/062-battlefieldaxe.webp",
+    "spin": "/media/items/spin/062-battlefieldaxe.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.battlefieldaxe",
+          "value": "Battlefield Axe"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 28",
+          "value": "Battle Axe"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 42",
+          "value": "Battlefield Axe"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A battle-worn war axe.",
+    "healing": null,
+    "buyPrice": 18000,
+    "sellPrice": 2000,
+    "mixNote": null,
+    "aliases": [
+      "Battle Axe"
+    ]
+  },
+  {
+    "id": "item-victoryaxe",
+    "machineId": "victoryaxe",
+    "number": "063",
+    "name": "Victory Axe",
+    "level": 4,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Victory Axe",
+    "media": "/media/items/063-victoryaxe.webp",
+    "spin": "/media/items/spin/063-victoryaxe.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.victoryaxe",
+          "value": "Victory Axe"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 68",
+          "value": "Victory Axe"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 43",
+          "value": "Victory Axe"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A powerful axe said to bring victory to underdogs.",
+    "healing": null,
+    "buyPrice": 200000,
+    "sellPrice": 25000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-lumberjacksaxe",
+    "machineId": "lumberjacksaxe",
+    "number": "064",
+    "name": "Lumber Jack's Axe",
+    "level": 3,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Normal Axe",
+    "media": "/media/items/064-lumberjacksaxe.webp",
+    "spin": "/media/items/spin/064-lumberjacksaxe.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.lumberjacksaxe",
+          "value": "Lumberjack's Axe"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 48",
+          "value": "Normal Axe"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 44",
+          "value": "Lumber Jack's Axe"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "An ordinary axe for chopping wood.",
+    "healing": null,
+    "buyPrice": 70000,
+    "sellPrice": 300,
+    "mixNote": "No recipe aims for this item, but you can get it as a surprise result or with a Surprise or Profit Card.",
+    "aliases": [
+      "Normal Axe"
+    ]
+  },
+  {
+    "id": "item-heroaxe",
+    "machineId": "heroaxe",
+    "number": "065",
+    "name": "Brave Man's Axe",
+    "level": 6,
+    "function": "Melee",
+    "category": "Hitting",
+    "spreadsheetName": "Item #65 Hero Axe",
+    "media": "/media/items/065-heroaxe.webp",
+    "spin": "/media/items/spin/065-heroaxe.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.heroaxe",
+          "value": "Hero Axe"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 109",
+          "value": "Item #65 Hero Axe"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 45",
+          "value": "Brave Man's Axe"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "The strongest axe, once used by a hero to slay monsters.",
+    "healing": null,
+    "buyPrice": 3000000,
+    "sellPrice": 90000,
+    "mixNote": null,
+    "aliases": [
+      "Hero Axe"
+    ]
+  },
+  {
+    "id": "item-skateboard",
+    "machineId": "skateboard",
+    "number": "066",
+    "name": "Skateboard",
+    "level": 2,
+    "function": "Movement",
+    "category": "Movement",
+    "spreadsheetName": "Skateboard",
+    "media": "/media/items/066-skateboard.webp",
+    "spin": "/media/items/spin/066-skateboard.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.skateboard",
+          "value": "Skateboard"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 29",
+          "value": "Skateboard"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 69",
+          "value": "Skateboard"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Ride it to move faster. It takes some practice.",
+    "healing": null,
+    "buyPrice": 25000,
+    "sellPrice": 3000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-inlineskate",
+    "machineId": "inlineskate",
+    "number": "067",
+    "name": "Inline Skate",
+    "level": 3,
+    "function": "Movement",
+    "category": "Movement",
+    "spreadsheetName": "In-Line Skates",
+    "media": "/media/items/067-inlineskate.webp",
+    "spin": "/media/items/spin/067-inlineskate.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.inlineskate",
+          "value": "Inline Skate"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 49",
+          "value": "In-Line Skates"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 70",
+          "value": "Inline Skate"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Move quickly around the stage.",
+    "healing": null,
+    "buyPrice": 40000,
+    "sellPrice": 5000,
+    "mixNote": null,
+    "aliases": [
+      "In-Line Skates"
+    ]
+  },
+  {
+    "id": "item-scooter",
+    "machineId": "scooter",
+    "number": "068",
+    "name": "Scooter",
+    "level": 6,
+    "function": "Movement",
+    "category": "Movement",
+    "spreadsheetName": "Item #68 Scooter",
+    "media": "/media/items/068-scooter.webp",
+    "spin": "/media/items/spin/068-scooter.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.scooter",
+          "value": "Scooter"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 110",
+          "value": "Item #68 Scooter"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 71",
+          "value": "Scooter"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Fast and easy to drive, but watch for obstacles.",
+    "healing": null,
+    "buyPrice": 600000,
+    "sellPrice": 80000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-apple",
+    "machineId": "apple",
+    "number": "069",
+    "name": "Apple",
+    "level": 1,
+    "function": "Food",
+    "category": "Food",
+    "spreadsheetName": "Apple",
+    "media": "/media/items/069-apple.webp",
+    "spin": "/media/items/spin/069-apple.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.apple",
+          "value": "Apple"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 16",
+          "value": "Apple"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 15",
+          "value": "Apple"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Restores a little health.",
+    "healing": 4.5,
+    "buyPrice": 2000,
+    "sellPrice": 1000,
+    "mixNote": "No recipe aims for this item, but you can get it as a surprise result or with a Food or Profit Card.",
+    "aliases": []
+  },
+  {
+    "id": "item-shortcake",
+    "machineId": "shortcake",
+    "number": "070",
+    "name": "Short Cake",
+    "level": 1,
+    "function": "Food",
+    "category": "Food",
+    "spreadsheetName": "Shortcake",
+    "media": "/media/items/070-shortcake.webp",
+    "spin": "/media/items/spin/070-shortcake.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.shortcake",
+          "value": "Shortcake"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 17",
+          "value": "Shortcake"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 16",
+          "value": "Short Cake"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Restores a little health.",
+    "healing": 5.5,
+    "buyPrice": 6000,
+    "sellPrice": 1000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-meat",
+    "machineId": "meat",
+    "number": "071",
+    "name": "Meat",
+    "level": 1,
+    "function": "Food",
+    "category": "Food",
+    "spreadsheetName": "Meat",
+    "media": "/media/items/071-meat.webp",
+    "spin": "/media/items/spin/071-meat.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.meat",
+          "value": "Meat"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 18",
+          "value": "Meat"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 17",
+          "value": "Meat"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Restores some health.",
+    "healing": 11.5,
+    "buyPrice": 7000,
+    "sellPrice": 2000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-riceball",
+    "machineId": "riceball",
+    "number": "072",
+    "name": "Rice Ball",
+    "level": 2,
+    "function": "Food",
+    "category": "Food",
+    "spreadsheetName": "Rice Ball",
+    "media": "/media/items/072-riceball.webp",
+    "spin": "/media/items/spin/072-riceball.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.riceball",
+          "value": "Rice Ball"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 30",
+          "value": "Rice Ball"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 82",
+          "value": "Rice Ball"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Restores some health.",
+    "healing": 9.5,
+    "buyPrice": 10000,
+    "sellPrice": 200,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-bananna",
+    "machineId": "bananna",
+    "number": "073",
+    "name": "Banana",
+    "level": 2,
+    "function": "Food",
+    "category": "Food",
+    "spreadsheetName": "Banana",
+    "media": "/media/items/073-bananna.webp",
+    "spin": "/media/items/spin/073-bananna.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.bananna",
+          "value": "Bananna"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 31",
+          "value": "Banana"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 83",
+          "value": "Banana"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Restores some health.",
+    "healing": 8.5,
+    "buyPrice": 600,
+    "sellPrice": 300,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-hamburger",
+    "machineId": "hamburger",
+    "number": "074",
+    "name": "Hamburger",
+    "level": 2,
+    "function": "Food",
+    "category": "Food",
+    "spreadsheetName": "Hamburger",
+    "media": "/media/items/074-hamburger.webp",
+    "spin": "/media/items/spin/074-hamburger.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.hamburger",
+          "value": "Hamburger"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 32",
+          "value": "Hamburger"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 84",
+          "value": "Hamburger"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Restores some health.",
+    "healing": 9.0,
+    "buyPrice": 700,
+    "sellPrice": 400,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-cheese",
+    "machineId": "cheese",
+    "number": "075",
+    "name": "Cheese",
+    "level": 2,
+    "function": "Food",
+    "category": "Food",
+    "spreadsheetName": "Cheese",
+    "media": "/media/items/075-cheese.webp",
+    "spin": "/media/items/spin/075-cheese.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.cheese",
+          "value": "Cheese"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 33",
+          "value": "Cheese"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 103",
+          "value": "Cheese"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Restores some health.",
+    "healing": 7.5,
+    "buyPrice": 12000,
+    "sellPrice": 1000,
+    "mixNote": "No recipe aims for this item, but you can get it as a surprise result or with a Food or Profit Card.",
+    "aliases": []
+  },
+  {
+    "id": "item-roastchicken",
+    "machineId": "roastchicken",
+    "number": "076",
+    "name": "Roast Chicken",
+    "level": 4,
+    "function": "Food",
+    "category": "Food",
+    "spreadsheetName": "Roast Chicken",
+    "media": "/media/items/076-roastchicken.webp",
+    "spin": "/media/items/spin/076-roastchicken.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.roastchicken",
+          "value": "Roast Chicken"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 69",
+          "value": "Roast Chicken"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 85",
+          "value": "Roast Chicken"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Restores plenty of health.",
+    "healing": 18.0,
+    "buyPrice": 150000,
+    "sellPrice": 3000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-roastpork",
+    "machineId": "roastpork",
+    "number": "077",
+    "name": "Roast Pork",
+    "level": 5,
+    "function": "Food",
+    "category": "Food",
+    "spreadsheetName": "Item #77 Roast Pig",
+    "media": "/media/items/077-roastpork.webp",
+    "spin": "/media/items/spin/077-roastpork.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.roastpork",
+          "value": "Roast Pork"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 90",
+          "value": "Item #77 Roast Pig"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 86",
+          "value": "Roast Pork"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Restores more health than any other food.",
+    "healing": 20.0,
+    "buyPrice": 400000,
+    "sellPrice": 15000,
+    "mixNote": null,
+    "aliases": [
+      "Roast Pig"
+    ]
+  },
+  {
+    "id": "item-weddingcake",
+    "machineId": "weddingcake",
+    "number": "078",
+    "name": "Wedding Cake",
+    "level": 6,
+    "function": "Food",
+    "category": "Food",
+    "spreadsheetName": "Item #78 Wedding Cake",
+    "media": "/media/items/078-weddingcake.webp",
+    "spin": "/media/items/spin/078-weddingcake.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.weddingcake",
+          "value": "Wedding Cake"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 91",
+          "value": "Item #78 Wedding Cake"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 87",
+          "value": "Wedding Cake"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Restores some health, though less than its size suggests.",
+    "healing": 12.5,
+    "buyPrice": 1000000,
+    "sellPrice": 30000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-angelwings",
+    "machineId": "angelwings",
+    "number": "079",
+    "name": "Angel Wing",
+    "level": 5,
+    "function": "Jump",
+    "category": "Support",
+    "spreadsheetName": "Item #79 Angel Wings",
+    "media": "/media/items/079-angelwings.webp",
+    "spin": "/media/items/spin/079-angelwings.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.angelwings",
+          "value": "Angel Wings"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 92",
+          "value": "Item #79 Angel Wings"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 73",
+          "value": "Angel Wing"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Jump again in midair, or hold Jump to fall slowly.",
+    "healing": null,
+    "buyPrice": 360000,
+    "sellPrice": 20000,
+    "mixNote": null,
+    "aliases": [
+      "Angel Wings"
+    ]
+  },
+  {
+    "id": "item-devilwings",
+    "machineId": "devilwings",
+    "number": "080",
+    "name": "Devil Wing",
+    "level": 6,
+    "function": "Jump",
+    "category": "Support",
+    "spreadsheetName": "Item #80 Devil Wings",
+    "media": "/media/items/080-devilwings.webp",
+    "spin": "/media/items/spin/080-devilwings.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.devilwings",
+          "value": "Devil Wings"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 111",
+          "value": "Item #80 Devil Wings"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 119",
+          "value": "Devil Wing"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Lets you jump again and again in midair.",
+    "healing": null,
+    "buyPrice": 777000,
+    "sellPrice": 7700,
+    "mixNote": null,
+    "aliases": [
+      "Devil Wings"
+    ]
+  },
+  {
+    "id": "item-powershield",
+    "machineId": "powershield",
+    "number": "081",
+    "name": "Power Shield",
+    "level": 1,
+    "function": "Shield",
+    "category": "Support",
+    "spreadsheetName": "Power Shield",
+    "media": "/media/items/081-powershield.webp",
+    "spin": "/media/items/spin/081-powershield.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.powershield",
+          "value": "Power Shield"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 19",
+          "value": "Power Shield"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 14",
+          "value": "Power Shield"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Blocks every attack except throws.",
+    "healing": null,
+    "buyPrice": 3000,
+    "sellPrice": 1500,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-deluxeshield",
+    "machineId": "deluxeshield",
+    "number": "082",
+    "name": "Deluxe Shield",
+    "level": 5,
+    "function": "Shield",
+    "category": "Support",
+    "spreadsheetName": "Item #82 Splendid Shield",
+    "media": "/media/items/082-deluxeshield.webp",
+    "spin": "/media/items/spin/082-deluxeshield.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.deluxeshield",
+          "value": "Deluxe Shield"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 93",
+          "value": "Item #82 Splendid Shield"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 36",
+          "value": "Deluxe Shield"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Blocks attacks, like a decorated Power Shield.",
+    "healing": null,
+    "buyPrice": 600000,
+    "sellPrice": 25000,
+    "mixNote": "Give Mel Text of DX.Shield before you mix this.",
+    "aliases": [
+      "Splendid Shield"
+    ]
+  },
+  {
+    "id": "item-petrifier",
+    "machineId": "petrifier",
+    "number": "083",
+    "name": "Petrifier",
+    "level": 3,
+    "function": "Drink / Throw",
+    "category": "Support",
+    "spreadsheetName": "Petrifier",
+    "media": "/media/items/083-petrifier.webp",
+    "spin": "/media/items/spin/083-petrifier.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.petrifier",
+          "value": "Petrifier"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 50",
+          "value": "Petrifier"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 63",
+          "value": "Petrifier"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Turns you to stone so you can withstand any attack.",
+    "healing": null,
+    "buyPrice": 90000,
+    "sellPrice": 6000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-transparentizer",
+    "machineId": "transparentizer",
+    "number": "084",
+    "name": "Transparentizer",
+    "level": 6,
+    "function": "Drink / Throw",
+    "category": "Support",
+    "spreadsheetName": "Item #84 Invisibility Potion",
+    "media": "/media/items/084-transparentizer.webp",
+    "spin": "/media/items/spin/084-transparentizer.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.transparentizer",
+          "value": "Transparentizer"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 112",
+          "value": "Item #84 Invisibility Potion"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 64",
+          "value": "Transparentizer"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Throw it with Action to make opponents transparent.",
+    "healing": null,
+    "buyPrice": 980000,
+    "sellPrice": 40000,
+    "mixNote": "Give Mel Text of Transparent before you mix this.",
+    "aliases": [
+      "Invisibility Potion"
+    ]
+  },
+  {
+    "id": "item-kitten",
+    "machineId": "kitten",
+    "number": "085",
+    "name": "Kitten",
+    "level": 2,
+    "function": "Pet",
+    "category": "Support",
+    "spreadsheetName": "Kitten",
+    "media": "/media/items/085-kitten.webp",
+    "spin": "/media/items/spin/085-kitten.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.kitten",
+          "value": "Kitten"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 34",
+          "value": "Kitten"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 120",
+          "value": "Kitten"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A small companion that tries to protect you.",
+    "healing": null,
+    "buyPrice": 120000,
+    "sellPrice": 8000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-panther",
+    "machineId": "panther",
+    "number": "086",
+    "name": "Panther",
+    "level": 4,
+    "function": "Pet",
+    "category": "Support",
+    "spreadsheetName": "Panther",
+    "media": "/media/items/086-panther.webp",
+    "spin": "/media/items/spin/086-panther.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.panther",
+          "value": "Panther"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 70",
+          "value": "Panther"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 81",
+          "value": "Panther"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A wild animal that attacks anyone who gets close.",
+    "healing": null,
+    "buyPrice": 200000,
+    "sellPrice": 25000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-firedragon",
+    "machineId": "firedragon",
+    "number": "087",
+    "name": "Fire Dragon",
+    "level": 4,
+    "function": "Pet",
+    "category": "Support",
+    "spreadsheetName": "Fire Dragon",
+    "media": "/media/items/087-firedragon.webp",
+    "spin": "/media/items/spin/087-firedragon.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.firedragon",
+          "value": "Fire Dragon"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 71",
+          "value": "Fire Dragon"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 78",
+          "value": "Fire Dragon"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A small fire dragon that fights on your side.",
+    "healing": null,
+    "buyPrice": 900000,
+    "sellPrice": 35000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-icedragon",
+    "machineId": "icedragon",
+    "number": "088",
+    "name": "Ice Dragon",
+    "level": 5,
+    "function": "Pet",
+    "category": "Support",
+    "spreadsheetName": "Item #88 Ice Dragon",
+    "media": "/media/items/088-icedragon.webp",
+    "spin": "/media/items/spin/088-icedragon.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.icedragon",
+          "value": "Ice Dragon"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 94",
+          "value": "Item #88 Ice Dragon"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 79",
+          "value": "Ice Dragon"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A small ice dragon that fights on your side.",
+    "healing": null,
+    "buyPrice": 1200000,
+    "sellPrice": 45000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-thunderdragon",
+    "machineId": "thunderdragon",
+    "number": "089",
+    "name": "Thunder Dragon",
+    "level": 6,
+    "function": "Pet",
+    "category": "Support",
+    "spreadsheetName": "Item #89 Sand Dragon",
+    "media": "/media/items/089-thunderdragon.webp",
+    "spin": "/media/items/spin/089-thunderdragon.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.sanddragon",
+          "value": "Sand Dragon"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 113",
+          "value": "Item #89 Sand Dragon"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 80",
+          "value": "Thunder Dragon"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A rare young thunder dragon that fights on your side.",
+    "healing": null,
+    "buyPrice": 1500000,
+    "sellPrice": 55000,
+    "mixNote": null,
+    "aliases": [
+      "Sand Dragon"
+    ]
+  },
+  {
+    "id": "item-bambooshoot",
+    "machineId": "bambooshoot",
+    "number": "090",
+    "name": "Bamboo Shoot",
+    "level": 6,
+    "function": "Throw",
+    "category": "Throwing",
+    "spreadsheetName": "Item #90 Takenoko",
+    "media": "/media/items/090-bambooshoot.webp",
+    "spin": "/media/items/spin/090-bambooshoot.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.bambooshoot",
+          "value": "Bamboo Shoot"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 114",
+          "value": "Item #90 Takenoko"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 53",
+          "value": "Bamboo Shoot"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Grows very fast once it’s planted.",
+    "healing": null,
+    "buyPrice": 650000,
+    "sellPrice": 10000,
+    "mixNote": "No recipe aims for this item, but you can get it with a Special Card.",
+    "aliases": [
+      "Takenoko"
+    ]
+  },
+  {
+    "id": "item-thumbtack",
+    "machineId": "thumbtack",
+    "number": "091",
+    "name": "Thumbtack",
+    "level": 4,
+    "function": "Throw",
+    "category": "Traps",
+    "spreadsheetName": "Thumbtack",
+    "media": "/media/items/091-thumbtack.webp",
+    "spin": "/media/items/spin/091-thumbtack.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.thumbtack",
+          "value": "Thumbtack"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 72",
+          "value": "Thumbtack"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 113",
+          "value": "Thumbtack"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Scatter these where opponents will step.",
+    "healing": null,
+    "buyPrice": 60000,
+    "sellPrice": 200,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-legtrap",
+    "machineId": "legtrap",
+    "number": "092",
+    "name": "Leg Trap",
+    "level": 2,
+    "function": "Throw",
+    "category": "Traps",
+    "spreadsheetName": "Bear Trap",
+    "media": "/media/items/092-legtrap.webp",
+    "spin": "/media/items/spin/092-legtrap.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.legtrap",
+          "value": "Leg Trap"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 35",
+          "value": "Bear Trap"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 52",
+          "value": "Leg Trap"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A hunter’s trap that catches whoever steps in it.",
+    "healing": null,
+    "buyPrice": 3500,
+    "sellPrice": 2000,
+    "mixNote": null,
+    "aliases": [
+      "Bear Trap"
+    ]
+  },
+  {
+    "id": "item-pitfall",
+    "machineId": "pitfall",
+    "number": "093",
+    "name": "Pitfall Hoop",
+    "level": 5,
+    "function": "Throw",
+    "category": "Traps",
+    "spreadsheetName": "Item #93 Trap Hoop",
+    "media": "/media/items/093-pitfall.webp",
+    "spin": "/media/items/spin/093-pitfall.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.pitfall",
+          "value": "Pitfall Hoop"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 95",
+          "value": "Item #93 Trap Hoop"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 54",
+          "value": "Pitfall Hoop"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A hole that drops people somewhere else on the stage.",
+    "healing": null,
+    "buyPrice": 500000,
+    "sellPrice": 10000,
+    "mixNote": "Give Mel Text of Pitfall before you mix this.",
+    "aliases": [
+      "Trap Hoop"
+    ]
+  },
+  {
+    "id": "item-beehive",
+    "machineId": "beehive",
+    "number": "094",
+    "name": "Beehive",
+    "level": 5,
+    "function": "Throw",
+    "category": "Traps",
+    "spreadsheetName": "Item #94 Beehive",
+    "media": "/media/items/094-beehive.webp",
+    "spin": "/media/items/spin/094-beehive.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.beehive",
+          "value": "Beehive"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 96",
+          "value": "Item #94 Beehive"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 77",
+          "value": "Beehive"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Disturb it and a swarm of bees rushes out.",
+    "healing": null,
+    "buyPrice": 800000,
+    "sellPrice": 25000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-stickbomb",
+    "machineId": "stickbomb",
+    "number": "095",
+    "name": "Stick Bomb",
+    "level": 4,
+    "function": "Throw",
+    "category": "Traps",
+    "spreadsheetName": "Sticky Bomb",
+    "media": "/media/items/095-stickbomb.webp",
+    "spin": "/media/items/spin/095-stickbomb.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.stickbomb",
+          "value": "Stick Bomb"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 73",
+          "value": "Sticky Bomb"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 72",
+          "value": "Stick Bomb"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A small, powerful bomb that sticks where you put it.",
+    "healing": null,
+    "buyPrice": 120000,
+    "sellPrice": 6000,
+    "mixNote": "Give Mel Text of Stick Bomb before you mix this.",
+    "aliases": [
+      "Sticky Bomb"
+    ]
+  },
+  {
+    "id": "item-typhoon",
+    "machineId": "typhoon",
+    "number": "096",
+    "name": "Typhoon",
+    "level": 3,
+    "function": "Throw",
+    "category": "Traps",
+    "spreadsheetName": "Typhoon",
+    "media": "/media/items/096-typhoon.webp",
+    "spin": "/media/items/spin/096-typhoon.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.typhoon",
+          "value": "Typhoon"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 51",
+          "value": "Typhoon"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 75",
+          "value": "Typhoon"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Creates a small storm.",
+    "healing": null,
+    "buyPrice": 40000,
+    "sellPrice": 6000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-fireworks",
+    "machineId": "fireworks",
+    "number": "097",
+    "name": "Fireworks",
+    "level": 3,
+    "function": "Throw",
+    "category": "Traps",
+    "spreadsheetName": "Fireworks Pipe",
+    "media": "/media/items/097-fireworks.webp",
+    "spin": "/media/items/spin/097-fireworks.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.fireworks",
+          "value": "Fireworks"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 52",
+          "value": "Fireworks Pipe"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 76",
+          "value": "Fireworks"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Launches huge fireworks from the ground.",
+    "healing": null,
+    "buyPrice": 65000,
+    "sellPrice": 5000,
+    "mixNote": null,
+    "aliases": [
+      "Fireworks Pipe"
+    ]
+  },
+  {
+    "id": "item-meteor",
+    "machineId": "meteor",
+    "number": "098",
+    "name": "Meteor",
+    "level": 6,
+    "function": "Throw",
+    "category": "Traps",
+    "spreadsheetName": "Item #98 Meteorite",
+    "media": "/media/items/098-meteor.webp",
+    "spin": "/media/items/spin/098-meteor.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.meteorite",
+          "value": "Meteorite"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 115",
+          "value": "Item #98 Meteorite"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 74",
+          "value": "Meteor"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Brings down a piece of an asteroid.",
+    "healing": null,
+    "buyPrice": 800000,
+    "sellPrice": 40000,
+    "mixNote": null,
+    "aliases": [
+      "Meteorite"
+    ]
+  },
+  {
+    "id": "item-adultmagazine",
+    "machineId": "adultmagazine",
+    "number": "099",
+    "name": "Exciting Book",
+    "level": 7,
+    "function": "Misc",
+    "category": "Throwing",
+    "spreadsheetName": "Item #99 Adult Magazine",
+    "media": "/media/items/099-adultmagazine.webp",
+    "spin": "/media/items/spin/099-adultmagazine.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.adultmagazine",
+          "value": "Adult Magazine"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 119",
+          "value": "Item #99 Adult Magazine"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 99",
+          "value": "Exciting Book"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A popular comic book. The game doesn’t explain its effect.",
+    "healing": null,
+    "buyPrice": 600000,
+    "sellPrice": 20000,
+    "mixNote": "No recipe aims for this item, but you can get it with a Surprise Card.",
+    "aliases": [
+      "Adult Magazine"
+    ]
+  },
+  {
+    "id": "item-powerstonemagazine",
+    "machineId": "powerstonemagazine",
+    "number": "100",
+    "name": "Power Stone Magazine",
+    "level": 6,
+    "function": "Misc",
+    "category": "Throwing",
+    "spreadsheetName": "Item #100 Weekly Power Stone",
+    "media": "/media/items/100-powerstonemagazine.webp",
+    "spin": "/media/items/spin/100-powerstonemagazine.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.powerstonemagazine",
+          "value": "Powerstone Magazine"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 116",
+          "value": "Item #100 Weekly Power Stone"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 114",
+          "value": "Power Stone Magazine"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A weekly magazine of game news and strategies. The game doesn’t explain its effect.",
+    "healing": null,
+    "buyPrice": 2000000,
+    "sellPrice": 100000,
+    "mixNote": null,
+    "aliases": [
+      "Weekly Power Stone"
+    ]
+  },
+  {
+    "id": "item-rabbitears",
+    "machineId": "rabbitears",
+    "number": "101",
+    "name": "Rabbit Ear",
+    "level": 4,
+    "function": "Clothing",
+    "category": "Clothing",
+    "spreadsheetName": "Rabbit Ears",
+    "media": "/media/items/101-rabbitears.webp",
+    "spin": "/media/items/spin/101-rabbitears.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.rabbitears",
+          "value": "Rabbit Ears"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 74",
+          "value": "Rabbit Ears"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 88",
+          "value": "Rabbit Ear"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Rabbit ears for your fighter. Part of the four-piece rabbit outfit.",
+    "healing": null,
+    "buyPrice": 80000,
+    "sellPrice": 4000,
+    "mixNote": null,
+    "aliases": [
+      "Rabbit Ears"
+    ]
+  },
+  {
+    "id": "item-catears",
+    "machineId": "catears",
+    "number": "102",
+    "name": "Cat Ear",
+    "level": 5,
+    "function": "Clothing",
+    "category": "Clothing",
+    "spreadsheetName": "Item #102 Cat Ears",
+    "media": "/media/items/102-catears.webp",
+    "spin": "/media/items/spin/102-catears.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.catears",
+          "value": "Cat Ears"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 97",
+          "value": "Item #102 Cat Ears"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 92",
+          "value": "Cat Ear"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Cat ears for your fighter. Part of the four-piece cat outfit.",
+    "healing": null,
+    "buyPrice": 80000,
+    "sellPrice": 5000,
+    "mixNote": null,
+    "aliases": [
+      "Cat Ears"
+    ]
+  },
+  {
+    "id": "item-crown",
+    "machineId": "crown",
+    "number": "103",
+    "name": "Crown",
+    "level": 6,
+    "function": "Clothing",
+    "category": "Clothing",
+    "spreadsheetName": "Item #103 Crown",
+    "media": "/media/items/103-crown.webp",
+    "spin": "/media/items/spin/103-crown.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.crown",
+          "value": "Crown"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 117",
+          "value": "Item #103 Crown"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 95",
+          "value": "Crown"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "An ancient emperor’s crown.",
+    "healing": null,
+    "buyPrice": 3000000,
+    "sellPrice": 100000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-silkhat",
+    "machineId": "silkhat",
+    "number": "104",
+    "name": "Silk Hat",
+    "level": 5,
+    "function": "Clothing",
+    "category": "Clothing",
+    "spreadsheetName": "Item #104 Silk Hat",
+    "media": "/media/items/104-silkhat.webp",
+    "spin": "/media/items/spin/104-silkhat.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.silkhat",
+          "value": "Silk Hat"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 98",
+          "value": "Item #104 Silk Hat"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 96",
+          "value": "Silk Hat"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "An elegant top hat.",
+    "healing": null,
+    "buyPrice": 180000,
+    "sellPrice": 8000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-strawhat",
+    "machineId": "strawhat",
+    "number": "105",
+    "name": "Straw Hat",
+    "level": 3,
+    "function": "Clothing",
+    "category": "Clothing",
+    "spreadsheetName": "Straw Hat",
+    "media": "/media/items/105-strawhat.webp",
+    "spin": "/media/items/spin/105-strawhat.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.strawhat",
+          "value": "Straw Hat"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 53",
+          "value": "Straw Hat"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 97",
+          "value": "Straw Hat"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A summer sun hat.",
+    "healing": null,
+    "buyPrice": 120000,
+    "sellPrice": 5000,
+    "mixNote": "No recipe aims for this item, but you can get it as a surprise result or with a Dress-Up or Profit Card.",
+    "aliases": []
+  },
+  {
+    "id": "item-partyhat",
+    "machineId": "partyhat",
+    "number": "106",
+    "name": "Party Hat",
+    "level": 4,
+    "function": "Clothing",
+    "category": "Clothing",
+    "spreadsheetName": "Party Hat",
+    "media": "/media/items/106-partyhat.webp",
+    "spin": "/media/items/spin/106-partyhat.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.partyhat",
+          "value": "Party Hat"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 75",
+          "value": "Party Hat"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 98",
+          "value": "Party Hat"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A hat for celebrating.",
+    "healing": null,
+    "buyPrice": 80000,
+    "sellPrice": 4000,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-flower",
+    "machineId": "flower",
+    "number": "107",
+    "name": "Flower",
+    "level": 3,
+    "function": "Clothing",
+    "category": "Clothing",
+    "spreadsheetName": "Flower",
+    "media": "/media/items/107-flower.webp",
+    "spin": "/media/items/spin/107-flower.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.flower",
+          "value": "Flower"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 54",
+          "value": "Flower"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 108",
+          "value": "Flower"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A spring flower to wear.",
+    "healing": null,
+    "buyPrice": 3000,
+    "sellPrice": 100,
+    "mixNote": "No recipe aims for this item, but you can get it as a surprise result or with a Dress-Up or Profit Card.",
+    "aliases": []
+  },
+  {
+    "id": "item-emperorscrown",
+    "machineId": "emperorscrown",
+    "number": "108",
+    "name": "Emperor's Crown",
+    "level": 7,
+    "function": "Clothing",
+    "category": "Clothing",
+    "spreadsheetName": "Item #108 Emperor's Crown",
+    "media": "/media/items/108-emperorscrown.webp",
+    "spin": "/media/items/spin/108-emperorscrown.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.emperorscrown",
+          "value": "Emperor's Crown"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 120",
+          "value": "Item #108 Emperor's Crown"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 112",
+          "value": "Emperor's Crown"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A legendary crown with the Emperor’s emblem, and the most expensive item in the game.",
+    "healing": null,
+    "buyPrice": 20000000,
+    "sellPrice": 1000000,
+    "mixNote": "No recipe aims for this item, and no essence card makes it.",
+    "aliases": []
+  },
+  {
+    "id": "item-rabbit-arm",
+    "machineId": "rabbit arm",
+    "number": "109",
+    "name": "Rabbit Arm",
+    "level": 4,
+    "function": "Clothing",
+    "category": "Clothing",
+    "spreadsheetName": "Rabbit Paws",
+    "media": "/media/items/109-rabbitarm.webp",
+    "spin": "/media/items/spin/109-rabbitarm.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.rabbit arm",
+          "value": "Rabbit Arm"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 76",
+          "value": "Rabbit Paws"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 90",
+          "value": "Rabbit Arm"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Warm fur gloves. Part of the four-piece rabbit outfit.",
+    "healing": null,
+    "buyPrice": 60000,
+    "sellPrice": 4000,
+    "mixNote": null,
+    "aliases": [
+      "Rabbit Paws"
+    ]
+  },
+  {
+    "id": "item-catarm",
+    "machineId": "catarm",
+    "number": "110",
+    "name": "Cat Arm",
+    "level": 5,
+    "function": "Clothing",
+    "category": "Clothing",
+    "spreadsheetName": "Item #110 Cat Paws",
+    "media": "/media/items/110-catarm.webp",
+    "spin": "/media/items/spin/110-catarm.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.catarm",
+          "value": "Cat Arm"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 99",
+          "value": "Item #110 Cat Paws"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 94",
+          "value": "Cat Arm"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Warm, stretchy paw gloves. Part of the four-piece cat outfit.",
+    "healing": null,
+    "buyPrice": 70000,
+    "sellPrice": 4000,
+    "mixNote": null,
+    "aliases": [
+      "Cat Paws"
+    ]
+  },
+  {
+    "id": "item-bracelet",
+    "machineId": "bracelet",
+    "number": "111",
+    "name": "Bracelet",
+    "level": 6,
+    "function": "Clothing",
+    "category": "Clothing",
+    "spreadsheetName": "Item #111 Bracelet",
+    "media": "/media/items/111-bracelet.webp",
+    "spin": "/media/items/spin/111-bracelet.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.bracelet",
+          "value": "Bracelet"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 118",
+          "value": "Item #111 Bracelet"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 111",
+          "value": "Bracelet"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Makes you feel like a superhero.",
+    "healing": null,
+    "buyPrice": 4500000,
+    "sellPrice": 75000,
+    "mixNote": "No recipe aims for this item, but you can get it with a Special Card.",
+    "aliases": []
+  },
+  {
+    "id": "item-punchinggloves",
+    "machineId": "punchinggloves",
+    "number": "112",
+    "name": "Punching Gloves",
+    "level": 3,
+    "function": "Clothing",
+    "category": "Clothing",
+    "spreadsheetName": "Punch Glove",
+    "media": "/media/items/112-punchinggloves.webp",
+    "spin": "/media/items/spin/112-punchinggloves.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.punchinggloves",
+          "value": "Punching Gloves"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 55",
+          "value": "Punch Glove"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 118",
+          "value": "Punching Gloves"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Boxing gloves that suit a good combination.",
+    "healing": null,
+    "buyPrice": 65000,
+    "sellPrice": 3000,
+    "mixNote": null,
+    "aliases": [
+      "Punch Glove"
+    ]
+  },
+  {
+    "id": "item-rabbittail",
+    "machineId": "rabbittail",
+    "number": "113",
+    "name": "Rabbit Tail",
+    "level": 4,
+    "function": "Clothing",
+    "category": "Clothing",
+    "spreadsheetName": "Rabbit Tail",
+    "media": "/media/items/113-rabbittail.webp",
+    "spin": "/media/items/spin/113-rabbittail.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.rabbittail",
+          "value": "Rabbit Tail"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 77",
+          "value": "Rabbit Tail"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 89",
+          "value": "Rabbit Tail"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A small tail. Part of the four-piece rabbit outfit.",
+    "healing": null,
+    "buyPrice": 60000,
+    "sellPrice": 4000,
+    "mixNote": "No recipe aims for this item, but you can get it as a surprise result or with a Dress-Up Card.",
+    "aliases": []
+  },
+  {
+    "id": "item-cattail",
+    "machineId": "cattail",
+    "number": "114",
+    "name": "Cat Tail",
+    "level": 5,
+    "function": "Clothing",
+    "category": "Clothing",
+    "spreadsheetName": "Item #114 Cat Tail",
+    "media": "/media/items/114-cattail.webp",
+    "spin": "/media/items/spin/114-cattail.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.cattail",
+          "value": "Cat Tail"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 100",
+          "value": "Item #114 Cat Tail"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 93",
+          "value": "Cat Tail"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A calico cat tail. Part of the four-piece cat outfit.",
+    "healing": null,
+    "buyPrice": 70000,
+    "sellPrice": 4000,
+    "mixNote": "No recipe aims for this item, but you can get it with a Dress-Up Card.",
+    "aliases": []
+  },
+  {
+    "id": "item-deviltail",
+    "machineId": "deviltail",
+    "number": "115",
+    "name": "Devil Tail",
+    "level": 5,
+    "function": "Clothing",
+    "category": "Clothing",
+    "spreadsheetName": "Item #115 Devil Tail",
+    "media": "/media/items/115-deviltail.webp",
+    "spin": "/media/items/spin/115-deviltail.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.deviltail",
+          "value": "Devil Tail"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 101",
+          "value": "Item #115 Devil Tail"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 102",
+          "value": "Devil Tail"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A tail for mischief-makers.",
+    "healing": null,
+    "buyPrice": 490000,
+    "sellPrice": 10000,
+    "mixNote": "No recipe aims for this item, but you can get it with a Dress-Up Card.",
+    "aliases": []
+  },
+  {
+    "id": "item-windupkey",
+    "machineId": "windupkey",
+    "number": "116",
+    "name": "Wind-Up Key",
+    "level": 4,
+    "function": "Clothing",
+    "category": "Clothing",
+    "spreadsheetName": "Windup Key",
+    "media": "/media/items/116-windupkey.webp",
+    "spin": "/media/items/spin/116-windupkey.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.windupkey",
+          "value": "Windup Key"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 78",
+          "value": "Windup Key"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 107",
+          "value": "Wind-Up Key"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A toy key for your back.",
+    "healing": null,
+    "buyPrice": 80000,
+    "sellPrice": 2500,
+    "mixNote": null,
+    "aliases": []
+  },
+  {
+    "id": "item-rabbitpaw",
+    "machineId": "rabbitpaw",
+    "number": "117",
+    "name": "Rabbit Paw",
+    "level": 4,
+    "function": "Clothing",
+    "category": "Clothing",
+    "spreadsheetName": "Rabbit Foot",
+    "media": "/media/items/117-rabbitpaw.webp",
+    "spin": "/media/items/spin/117-rabbitpaw.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.rabbitpaw",
+          "value": "Rabbit Paw"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 79",
+          "value": "Rabbit Foot"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 91",
+          "value": "Rabbit Paw"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Rabbit feet. Part of the four-piece rabbit outfit.",
+    "healing": null,
+    "buyPrice": 60000,
+    "sellPrice": 4000,
+    "mixNote": null,
+    "aliases": [
+      "Rabbit Foot"
+    ]
+  },
+  {
+    "id": "item-catpaw",
+    "machineId": "catpaw",
+    "number": "118",
+    "name": "Cat Paw",
+    "level": 5,
+    "function": "Clothing",
+    "category": "Clothing",
+    "spreadsheetName": "Item #118 Cat Foot",
+    "media": "/media/items/118-catpaw.webp",
+    "spin": "/media/items/spin/118-catpaw.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.catpaw",
+          "value": "Cat Paw"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 102",
+          "value": "Item #118 Cat Foot"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 109",
+          "value": "Cat Paw"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Cat feet. Part of the four-piece cat outfit.",
+    "healing": null,
+    "buyPrice": 80000,
+    "sellPrice": 3000,
+    "mixNote": null,
+    "aliases": [
+      "Cat Foot"
+    ]
+  },
+  {
+    "id": "item-shoesofachilles",
+    "machineId": "shoesofachilles",
+    "number": "119",
+    "name": "Shoes of Achilles",
+    "level": 4,
+    "function": "Clothing",
+    "category": "Clothing",
+    "spreadsheetName": "Athelete Foot",
+    "media": "/media/items/119-shoesofachilles.webp",
+    "spin": "/media/items/spin/119-shoesofachilles.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.shoesofachilles",
+          "value": "Shoes of Achilles"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 80",
+          "value": "Athelete Foot"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 110",
+          "value": "Shoes of Achilles"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Winged shoes named after the hero.",
+    "healing": null,
+    "buyPrice": 180000,
+    "sellPrice": 7000,
+    "mixNote": null,
+    "aliases": [
+      "Athelete Foot"
+    ]
+  },
+  {
+    "id": "item-plaster",
+    "machineId": "plaster",
+    "number": "120",
+    "name": "Plaster",
+    "level": 3,
+    "function": "Clothing",
+    "category": "Clothing",
+    "spreadsheetName": "Bandages",
+    "media": "/media/items/120-plaster.webp",
+    "spin": "/media/items/spin/120-plaster.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.plaster",
+          "value": "Plaster"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 56",
+          "value": "Bandages"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 117",
+          "value": "Plaster"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "A plaster cast that looks menacing.",
+    "healing": null,
+    "buyPrice": 30000,
+    "sellPrice": 12000,
+    "mixNote": null,
+    "aliases": [
+      "Bandages"
+    ]
+  },
+  {
+    "id": "item-lightstone",
+    "machineId": "lightstone",
+    "number": "121",
+    "name": "Light Stone",
+    "level": 7,
+    "function": "Outfit",
+    "category": "Support",
+    "spreadsheetName": "Item #121 Light Stone",
+    "media": "/media/items/121-lightstone.webp",
+    "spin": "/media/items/spin/121-lightstone.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "items.lightstone",
+          "value": "Light Stone"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Items!row 121",
+          "value": "Item #121 Light Stone"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 116",
+          "value": "Light Stone"
+        }
+      ],
+      "itemNotes": [],
+      "recipeNotes": []
+    },
+    "effect": "Dresses your fighter in random clothing for the match, sometimes a full rabbit or cat outfit.",
+    "healing": null,
+    "buyPrice": 3000000,
+    "sellPrice": 100000,
+    "mixNote": "No recipe aims for this item, and no essence card makes it.",
+    "aliases": []
+  }
+]

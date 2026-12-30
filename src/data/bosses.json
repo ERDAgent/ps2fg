@@ -1,0 +1,186 @@
+[
+  {
+    "id": "boss-pharaoh-walker",
+    "name": "Pharaoh Walker",
+    "description": "A giant walking machine with a pharaoh’s head and a crew of gunners. Break its legs to bring the head down to you.",
+    "media": "/media/bosses/pharaoh-walker.png",
+    "arenaMedia": "/media/levels/levels-large/pharaoh-walker-area-large.png",
+    "provenance": {
+      "verification": "ambiguous",
+      "evidence": [],
+      "notes": [
+        "Attacks, weak spots, and timings were read from the US Dreamcast game's code and checked in play, December 2026.",
+        "Health costs were measured with Falcon early in 1-on-1 Mode; other fighters and settings differ."
+      ]
+    },
+    "levelId": "level-pharaoh-walker-area",
+    "facts": [
+      "The third match of Arcade and 1-on-1 Mode",
+      "1 or 2 fighters"
+    ],
+    "fight": [
+      {
+        "name": "How to beat it",
+        "length": "Weak spot: the head",
+        "picture": "/media/bosses/pharaoh-walker/downed.webp",
+        "summary": "Break any two legs and the Walker falls over. Its head lies on the ground, and a red ATTACK sign shows you where to hit.",
+        "clips": [
+          {
+            "name": "Break a leg",
+            "caption": "The gold armor comes off first, and then the black strut inside breaks.",
+            "video": "/media/videos/bosses/pharaoh-walker/break-leg.mp4",
+            "poster": "/media/videos/bosses/pharaoh-walker/break-leg-poster.webp"
+          },
+          {
+            "name": "Hit the head while it’s down",
+            "caption": "Falcon keeps attacking until the Walker gets up.",
+            "video": "/media/videos/bosses/pharaoh-walker/head.mp4",
+            "poster": "/media/videos/bosses/pharaoh-walker/head-poster.webp"
+          }
+        ],
+        "tips": [
+          "Stay on one leg until it breaks, and then start on another.",
+          "You have about six seconds before it gets up, and all four legs grow back when it does. It gets up sooner on harder settings.",
+          "A hit on the head does twice as much damage as the same hit on a leg.",
+          "With Falcon’s basic X combo, breaking two legs took about a fifth of its health, and one fall took more than another quarter.",
+          "The part you hit flashes red. If nothing flashes, you did no damage."
+        ]
+      },
+      {
+        "name": "Its attacks",
+        "length": "What each one costs",
+        "picture": "/media/bosses/pharaoh-walker/tongue.webp",
+        "summary": "What it does depends on where you stand. The tongue reaches you in front, and the tail beam and the leg swing are for fighters at its sides and back.",
+        "clips": [
+          {
+            "name": "Tongue",
+            "caption": "It grabs Falcon, chews, and spits him out.",
+            "video": "/media/videos/bosses/pharaoh-walker/tongue.mp4",
+            "poster": "/media/videos/bosses/pharaoh-walker/tongue-poster.webp"
+          },
+          {
+            "name": "Tail beam",
+            "caption": "Pink sparks gather at the tail just before it fires.",
+            "video": "/media/videos/bosses/pharaoh-walker/tail-beam.mp4",
+            "poster": "/media/videos/bosses/pharaoh-walker/tail-beam-poster.webp"
+          },
+          {
+            "name": "Leg swing",
+            "caption": "It lifts a leg beside Falcon and throws him into the air.",
+            "video": "/media/videos/bosses/pharaoh-walker/leg-swing.mp4",
+            "poster": "/media/videos/bosses/pharaoh-walker/leg-swing-poster.webp"
+          },
+          {
+            "name": "Leap",
+            "caption": "It jumps, turns to face Falcon, and lands.",
+            "video": "/media/videos/bosses/pharaoh-walker/leap.mp4",
+            "poster": "/media/videos/bosses/pharaoh-walker/leap-poster.webp"
+          }
+        ],
+        "tips": [
+          "Tail beam: about 28% of your health. Move as soon as the sparks appear.",
+          "Leg swing: about 25%. Get away from a leg that lifts and reaches toward you.",
+          "Tongue: about 12%. When the head rears back with its mouth open, get out from in front of it.",
+          "Stamping foot: about 15% if it lands on you. A shot from one of the gunners takes about 4%.",
+          "The leap didn’t hurt Falcon, even right under the Walker.",
+          "One hit knocks out the gunner on the tail for about six seconds, and the beam can’t fire without him. The gunners in the legs also go down in one hit."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "boss-dr-erode",
+    "name": "Dr. Erode",
+    "description": "The final boss, a green giant who fights you from the far side of his dinner table. Hit the gold amulet on his chest until he slumps over and shows his heart.",
+    "media": "/media/bosses/dr-erode.png",
+    "arenaMedia": "/media/levels/chaos/table.webp",
+    "provenance": {
+      "verification": "ambiguous",
+      "evidence": [],
+      "notes": [
+        "Behavior, health, and drops were read from the US Dreamcast game's code and checked in play, December 2026.",
+        "Health costs were measured with Falcon early in 1-on-1 Mode; other fighters and settings differ.",
+        "The heart was opened and hit with Falcon’s ordinary moves from the table."
+      ]
+    },
+    "levelId": "level-chaos-area",
+    "facts": [
+      "The last match of Arcade and 1-on-1 Mode",
+      "1 or 2 fighters"
+    ],
+    "fight": [
+      {
+        "name": "How to beat him",
+        "length": "Weak spot: the heart",
+        "picture": "/media/bosses/dr-erode/heart.webp",
+        "summary": "Jump and attack the gold amulet on his chest. When it gives way, he slumps onto the table and his heart is open to attack.",
+        "clips": [
+          {
+            "name": "Break the amulet",
+            "caption": "Falcon jumps on the spot and attacks until Dr. Erode slumps.",
+            "video": "/media/videos/bosses/dr-erode/amulet.mp4",
+            "poster": "/media/videos/bosses/dr-erode/amulet-poster.webp"
+          },
+          {
+            "name": "Hit the heart",
+            "caption": "Ordinary ground combos reach it. High jump attacks go over it.",
+            "video": "/media/videos/bosses/dr-erode/heart.mp4",
+            "poster": "/media/videos/bosses/dr-erode/heart-poster.webp"
+          }
+        ],
+        "tips": [
+          "Stand on the plate, right up against him. A double jump and X reaches the amulet, and often hits his body as well.",
+          "Keep at it. If you stop attacking, the amulet recovers.",
+          "The heart stays open for about six seconds, less on harder settings. It also closes early once you have taken about a fifth of his health.",
+          "A hit on the heart does almost twice as much damage as the same hit on his body.",
+          "Hitting his hands does nothing."
+        ]
+      },
+      {
+        "name": "His attacks",
+        "length": "What each one costs",
+        "picture": "/media/bosses/dr-erode/fork.webp",
+        "summary": "He uses one attack at a time, with a pause in between. Most of them come with a clear warning.",
+        "clips": [
+          {
+            "name": "Fork",
+            "caption": "An arrow points to the spot he is about to stab.",
+            "video": "/media/videos/bosses/dr-erode/fork.mp4",
+            "poster": "/media/videos/bosses/dr-erode/fork-poster.webp"
+          },
+          {
+            "name": "Lightning",
+            "caption": "Sparks gather in his raised hands before it strikes the plate.",
+            "video": "/media/videos/bosses/dr-erode/lightning.mp4",
+            "poster": "/media/videos/bosses/dr-erode/lightning-poster.webp"
+          },
+          {
+            "name": "Grab",
+            "caption": "He snatches Falcon off the table, squeezes, and lets go.",
+            "video": "/media/videos/bosses/dr-erode/grab.mp4",
+            "poster": "/media/videos/bosses/dr-erode/grab-poster.webp"
+          },
+          {
+            "name": "Winged helpers",
+            "caption": "They gather over his head, then swoop down at Falcon.",
+            "video": "/media/videos/bosses/dr-erode/flyers.mp4",
+            "poster": "/media/videos/bosses/dr-erode/flyers-poster.webp"
+          },
+          {
+            "name": "Fire breath",
+            "caption": "He takes a drink first, and then breathes fire down the table.",
+            "video": "/media/videos/bosses/dr-erode/fire.mp4",
+            "poster": "/media/videos/bosses/dr-erode/fire-poster.webp"
+          }
+        ],
+        "tips": [
+          "Lightning: about 21% of your health from both hands, or 11% from one. Get off the plate when his hands go up.",
+          "Fork: about 10% a stab, and he can stab three or four times in a row. Move as soon as the arrow appears.",
+          "Grab: about 13% in all.",
+          "Winged helpers: about 9% a hit, and more than one can hit you.",
+          "Fire breath: about 9%. When he reaches for his cup, get away from the middle of the table."
+        ]
+      }
+    ]
+  }
+]

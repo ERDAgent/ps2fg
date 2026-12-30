@@ -1,0 +1,236 @@
+[
+  {
+    "id": "essence-horror",
+    "machineId": "horror",
+    "number": "01",
+    "name": "Horror Card",
+    "media": "/media/essences/01-horrorcard-essense.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "essenses.horror",
+          "value": "Horror Card"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 151",
+          "value": "Horror Card"
+        }
+      ],
+      "notes": []
+    },
+    "effect": "Makes the mix fail. You get a Coupon instead of an item.",
+    "buyPrice": 50000,
+    "sellPrice": 1000
+  },
+  {
+    "id": "essence-surprise",
+    "machineId": "surprise",
+    "number": "02",
+    "name": "Surprise Card",
+    "media": "/media/essences/02-surprisecard-essense.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "essenses.surprise",
+          "value": "Surprise Card"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 150",
+          "value": "Surprise Card"
+        }
+      ],
+      "notes": []
+    },
+    "effect": "Turns the mix into a random item of the same level as the first item you put in.",
+    "buyPrice": 50000,
+    "sellPrice": 1000
+  },
+  {
+    "id": "essence-affection",
+    "machineId": "affection",
+    "number": "03",
+    "name": "Affection Card",
+    "media": "/media/essences/03-affectioncard-essense.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "essenses.affection",
+          "value": "Affection Card"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 152",
+          "value": "Affection Card"
+        }
+      ],
+      "notes": []
+    },
+    "effect": "Raises the mix’s chance of success by 30 percentage points.",
+    "buyPrice": 50000,
+    "sellPrice": 1000
+  },
+  {
+    "id": "essence-dressup",
+    "machineId": "dressup",
+    "number": "04",
+    "name": "Dress-Up Card",
+    "media": "/media/essences/04-dressupcard-essense.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "essenses.dressup",
+          "value": "Dress-Up Card"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 155",
+          "value": "Dress-Up Card"
+        }
+      ],
+      "notes": []
+    },
+    "effect": "Gives you a random clothing item, whatever you mix.",
+    "buyPrice": 120000,
+    "sellPrice": 10000
+  },
+  {
+    "id": "essence-food",
+    "machineId": "food",
+    "number": "05",
+    "name": "Food Card",
+    "media": "/media/essences/05-foodcard-essense.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "essenses.food",
+          "value": "Food Card"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 156",
+          "value": "Food Card"
+        }
+      ],
+      "notes": []
+    },
+    "effect": "Gives you a random food item, whatever you mix.",
+    "buyPrice": 50000,
+    "sellPrice": 1000
+  },
+  {
+    "id": "essence-copy",
+    "machineId": "copy",
+    "number": "06",
+    "name": "Copy Card",
+    "media": "/media/essences/06-copycard-essense.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "essenses.copy",
+          "value": "Copy Card"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 153",
+          "value": "Copy Card"
+        }
+      ],
+      "notes": []
+    },
+    "effect": "Gives you two or three of the result instead of one.",
+    "buyPrice": 200000,
+    "sellPrice": 5000
+  },
+  {
+    "id": "essence-profit",
+    "machineId": "profit",
+    "number": "07",
+    "name": "Profit Card",
+    "media": "/media/essences/07-profitcard-essense.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "essenses.profit",
+          "value": "Profit Card"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 154",
+          "value": "Profit Card"
+        }
+      ],
+      "notes": []
+    },
+    "effect": "Swaps the result of a working recipe for three random items from other categories.",
+    "buyPrice": 100000,
+    "sellPrice": 2000
+  },
+  {
+    "id": "essence-retry",
+    "machineId": "retry",
+    "number": "08",
+    "name": "Retry Card",
+    "media": "/media/essences/08-retrycard-essense.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "essenses.retry",
+          "value": "Retry Card"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 157",
+          "value": "Retry Card"
+        }
+      ],
+      "notes": []
+    },
+    "effect": "Gives you another try if the mix fails, with a success chance of at least 99%.",
+    "buyPrice": 80000,
+    "sellPrice": 8000
+  },
+  {
+    "id": "essence-special",
+    "machineId": "special",
+    "number": "09",
+    "name": "Special Card",
+    "media": "/media/essences/09-specialcard-essense.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "essenses.special",
+          "value": "Special Card"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 158",
+          "value": "Special Card"
+        }
+      ],
+      "notes": []
+    },
+    "effect": "Gives you a top-level item, up to level 6, from the same category as the first item you put in.",
+    "buyPrice": 600000,
+    "sellPrice": 40000
+  }
+]

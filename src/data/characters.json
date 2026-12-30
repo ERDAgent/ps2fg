@@ -1,0 +1,3741 @@
+[
+  {
+    "id": "character-falcon",
+    "name": "Falcon",
+    "title": "Red Whirlwind",
+    "tagline": "A daring pilot with no weak spots.",
+    "story": "Falcon is flying home to London in his plane, the Hockenheim, when a storm knocks him off course. The clouds part to show the floating castle his father once told him about.",
+    "playstyle": "A balanced fighter who does everything well. His double jump lets him control the air.",
+    "keywords": [
+      "balanced",
+      "double jump",
+      "good for beginners"
+    ],
+    "moveList": [
+      {
+        "name": "Light Attack",
+        "input": "X",
+        "type": "standard",
+        "video": "/media/videos/characters/falcon/falcon-light-attack-1.mp4",
+        "poster": "/media/videos/characters/falcon/falcon-light-attack-1-poster.webp"
+      },
+      {
+        "name": "Light Attack 2",
+        "input": "X × 2",
+        "type": "standard",
+        "video": "/media/videos/characters/falcon/falcon-light-attack-2.mp4",
+        "poster": "/media/videos/characters/falcon/falcon-light-attack-2-poster.webp"
+      },
+      {
+        "name": "Light Attack 3",
+        "input": "X × 3",
+        "type": "standard",
+        "video": "/media/videos/characters/falcon/falcon-light-attack-3.mp4",
+        "poster": "/media/videos/characters/falcon/falcon-light-attack-3-poster.webp"
+      },
+      {
+        "name": "Light Attack 4",
+        "input": "X × 4",
+        "type": "standard",
+        "video": "/media/videos/characters/falcon/falcon-light-attack-4.mp4",
+        "poster": "/media/videos/characters/falcon/falcon-light-attack-4-poster.webp"
+      },
+      {
+        "name": "Heavy Attack",
+        "input": "B, a step away",
+        "type": "standard",
+        "video": "/media/videos/characters/falcon/falcon-heavy-attack.mp4",
+        "poster": "/media/videos/characters/falcon/falcon-heavy-attack-poster.webp"
+      },
+      {
+        "name": "Light + Heavy Attack",
+        "input": "X, then B",
+        "type": "standard",
+        "video": "/media/videos/characters/falcon/falcon-light-heavy-attack.mp4",
+        "poster": "/media/videos/characters/falcon/falcon-light-heavy-attack-poster.webp"
+      },
+      {
+        "name": "Throw",
+        "input": "B up close, then X",
+        "type": "standard",
+        "video": "/media/videos/characters/falcon/falcon-throw.mp4",
+        "poster": "/media/videos/characters/falcon/falcon-throw-poster.webp"
+      },
+      {
+        "name": "Jump Attack",
+        "input": "A, then X",
+        "type": "standard",
+        "video": "/media/videos/characters/falcon/falcon-jump-attack.mp4",
+        "poster": "/media/videos/characters/falcon/falcon-jump-attack-poster.webp"
+      },
+      {
+        "name": "Jump Heavy Attack",
+        "input": "A, then B",
+        "type": "standard",
+        "video": "/media/videos/characters/falcon/falcon-jump-heavy-attack.mp4",
+        "poster": "/media/videos/characters/falcon/falcon-jump-heavy-attack-poster.webp"
+      },
+      {
+        "name": "Double Jump",
+        "input": "A, then A",
+        "type": "unique",
+        "video": "/media/videos/characters/falcon/falcon-double-jump.mp4",
+        "poster": "/media/videos/characters/falcon/falcon-double-jump-poster.webp"
+      }
+    ],
+    "specials": [
+      {
+        "name": "Power Change",
+        "kind": "Transform",
+        "input": "Collect 3 Power Stones",
+        "video": "/media/videos/characters/falcon/falcon-power-change.mp4",
+        "poster": "/media/videos/characters/falcon/falcon-power-change-poster.webp"
+      },
+      {
+        "name": "Power Missile",
+        "kind": "Power Drive",
+        "input": "X",
+        "video": "/media/videos/characters/falcon/falcon-power-drive.mp4",
+        "poster": "/media/videos/characters/falcon/falcon-power-drive-poster.webp"
+      },
+      {
+        "name": "Power Missile (air)",
+        "kind": "Power Drive",
+        "input": "A, then X",
+        "video": "/media/videos/characters/falcon/falcon-power-drive-air.mp4",
+        "poster": "/media/videos/characters/falcon/falcon-power-drive-air-poster.webp"
+      },
+      {
+        "name": "Power Rocket",
+        "kind": "Power Fusion 1",
+        "input": "L or X + A",
+        "video": "/media/videos/characters/falcon/falcon-power-fusion-1.mp4",
+        "poster": "/media/videos/characters/falcon/falcon-power-fusion-1-poster.webp"
+      },
+      {
+        "name": "Power Explosion",
+        "kind": "Power Fusion 2",
+        "input": "R or B + A",
+        "video": "/media/videos/characters/falcon/falcon-power-fusion-2.mp4",
+        "poster": "/media/videos/characters/falcon/falcon-power-fusion-2-poster.webp"
+      }
+    ],
+    "characteristics": {
+      "attack": {
+        "level": "medium",
+        "value": "25 per hit"
+      },
+      "toughness": {
+        "level": "medium",
+        "value": "Takes 100%"
+      },
+      "speed": {
+        "level": "medium",
+        "value": "100%"
+      },
+      "jump": {
+        "level": "medium",
+        "value": "100%"
+      }
+    },
+    "favorites": [
+      {
+        "itemId": "item-bigracket",
+        "bonus": 50
+      },
+      {
+        "itemId": "item-metallicbat",
+        "bonus": 50
+      },
+      {
+        "itemId": "item-ironpipe",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-frozentuna",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-bazooka",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-homingmissle",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-powerfulbuster",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-adultmagazine",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-spoon",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-powerstonemagazine",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-loudspeaker",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-harisen",
+        "bonus": 20
+      }
+    ],
+    "slides": [
+      {
+        "src": "/media/characters/shots/falcon-normal.webp",
+        "label": "Normal"
+      },
+      {
+        "src": "/media/characters/shots/falcon-power.webp",
+        "label": "Transformed"
+      },
+      {
+        "src": "/media/characters/manual/falcon-normal.webp",
+        "label": "Normal, manual art"
+      },
+      {
+        "src": "/media/characters/manual/falcon-power.webp",
+        "label": "Transformed, manual art"
+      }
+    ],
+    "spins": [
+      {
+        "label": "Normal",
+        "still": "/media/characters/spin/falcon-normal-still.webp",
+        "spin": "/media/characters/spin/falcon-normal.webp",
+        "width": 360
+      },
+      {
+        "label": "Transformed",
+        "still": "/media/characters/spin/falcon-power-still.webp",
+        "spin": "/media/characters/spin/falcon-power.webp",
+        "width": 360
+      }
+    ],
+    "color": "hsl(18 82% 58%)",
+    "media": "/media/characters/small/falcon-small-trans.png",
+    "portrait": "/media/characters/full/falcon-full.png",
+    "availability": [
+      "dreamcast",
+      "PSP",
+      "Arcade"
+    ],
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast fighter 0",
+          "value": "first hit 25, damage taken x1.0, run 7.2 (transformed 7.2), jump 28.0 at gravity -1.2, 4 attacks in a string"
+        },
+        {
+          "source": "manual",
+          "locator": "Power Stone 2 US Dreamcast manual, fighter pages",
+          "value": "title, story, Power Drive and Power Fusion names"
+        }
+      ],
+      "notes": [
+        "The first-hit damage row was matched by its place in the fighter’s hit table; Checked in play: a first hit does this damage.",
+        "Attack inputs were checked in play."
+      ]
+    }
+  },
+  {
+    "id": "character-wang-tang",
+    "name": "Wang-Tang",
+    "title": "Agile Dragon",
+    "tagline": "A young martial artist looking for his final test.",
+    "story": "Wang-Tang is training in the mountains when a giant castle drifts overhead. He decides it must be the last trial his teacher spoke of, and climbs aboard to finish his training.",
+    "playstyle": "One of the fastest runners, with a high jump and quick attack strings. He’s at home on walls, but he can’t take many hits.",
+    "keywords": [
+      "fast",
+      "high jump",
+      "wall moves"
+    ],
+    "moveList": [
+      {
+        "name": "Light Attack",
+        "input": "X",
+        "type": "standard",
+        "video": "/media/videos/characters/wang-tang/wang-tang-light-attack-1.mp4",
+        "poster": "/media/videos/characters/wang-tang/wang-tang-light-attack-1-poster.webp"
+      },
+      {
+        "name": "Light Attack 2",
+        "input": "X × 2",
+        "type": "standard",
+        "video": "/media/videos/characters/wang-tang/wang-tang-light-attack-2.mp4",
+        "poster": "/media/videos/characters/wang-tang/wang-tang-light-attack-2-poster.webp"
+      },
+      {
+        "name": "Light Attack 3",
+        "input": "X × 3",
+        "type": "standard",
+        "video": "/media/videos/characters/wang-tang/wang-tang-light-attack-3.mp4",
+        "poster": "/media/videos/characters/wang-tang/wang-tang-light-attack-3-poster.webp"
+      },
+      {
+        "name": "Light Attack 4",
+        "input": "X × 4",
+        "type": "standard",
+        "video": "/media/videos/characters/wang-tang/wang-tang-light-attack-4.mp4",
+        "poster": "/media/videos/characters/wang-tang/wang-tang-light-attack-4-poster.webp"
+      },
+      {
+        "name": "Heavy Attack",
+        "input": "B, a step away",
+        "type": "standard",
+        "video": "/media/videos/characters/wang-tang/wang-tang-heavy-attack.mp4",
+        "poster": "/media/videos/characters/wang-tang/wang-tang-heavy-attack-poster.webp"
+      },
+      {
+        "name": "Light + Heavy Attack",
+        "input": "X, then B",
+        "type": "standard",
+        "video": "/media/videos/characters/wang-tang/wang-tang-light-heavy-attack.mp4",
+        "poster": "/media/videos/characters/wang-tang/wang-tang-light-heavy-attack-poster.webp"
+      },
+      {
+        "name": "Throw",
+        "input": "B up close, then X",
+        "type": "standard",
+        "video": "/media/videos/characters/wang-tang/wang-tang-throw.mp4",
+        "poster": "/media/videos/characters/wang-tang/wang-tang-throw-poster.webp"
+      },
+      {
+        "name": "Jump Attack",
+        "input": "A, then X",
+        "type": "standard",
+        "video": "/media/videos/characters/wang-tang/wang-tang-jump-attack.mp4",
+        "poster": "/media/videos/characters/wang-tang/wang-tang-jump-attack-poster.webp"
+      },
+      {
+        "name": "Jump Heavy Attack",
+        "input": "A, then B",
+        "type": "standard",
+        "video": "/media/videos/characters/wang-tang/wang-tang-jump-heavy-attack.mp4",
+        "poster": "/media/videos/characters/wang-tang/wang-tang-jump-heavy-attack-poster.webp"
+      }
+    ],
+    "specials": [
+      {
+        "name": "Power Change",
+        "kind": "Transform",
+        "input": "Collect 3 Power Stones",
+        "video": "/media/videos/characters/wang-tang/wang-tang-power-change.mp4",
+        "poster": "/media/videos/characters/wang-tang/wang-tang-power-change-poster.webp"
+      },
+      {
+        "name": "Dragon Fang Bomb",
+        "kind": "Power Drive",
+        "input": "X",
+        "video": "/media/videos/characters/wang-tang/wang-tang-power-drive.mp4",
+        "poster": "/media/videos/characters/wang-tang/wang-tang-power-drive-poster.webp"
+      },
+      {
+        "name": "Dragon Fang Bomb (air)",
+        "kind": "Power Drive",
+        "input": "A, then X",
+        "video": "/media/videos/characters/wang-tang/wang-tang-power-drive-air.mp4",
+        "poster": "/media/videos/characters/wang-tang/wang-tang-power-drive-air-poster.webp"
+      },
+      {
+        "name": "Big Dragon Ball",
+        "kind": "Power Fusion 1",
+        "input": "L or X + A",
+        "video": "/media/videos/characters/wang-tang/wang-tang-power-fusion-1.mp4",
+        "poster": "/media/videos/characters/wang-tang/wang-tang-power-fusion-1-poster.webp"
+      },
+      {
+        "name": "Dragon Dance",
+        "kind": "Power Fusion 2",
+        "input": "R or B + A",
+        "video": "/media/videos/characters/wang-tang/wang-tang-power-fusion-2.mp4",
+        "poster": "/media/videos/characters/wang-tang/wang-tang-power-fusion-2-poster.webp"
+      }
+    ],
+    "characteristics": {
+      "attack": {
+        "level": "medium",
+        "value": "21 per hit"
+      },
+      "toughness": {
+        "level": "low",
+        "value": "Takes 112%"
+      },
+      "speed": {
+        "level": "high",
+        "value": "108%"
+      },
+      "jump": {
+        "level": "high",
+        "value": "131%"
+      }
+    },
+    "favorites": [
+      {
+        "itemId": "item-lumberjacksaxe",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-trident",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-deluxetrident",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-fork",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-morningstar",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-skateboard",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-magicstick",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-firecracker",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-spear",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-deluxespear",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-inlineskate",
+        "bonus": 20
+      }
+    ],
+    "slides": [
+      {
+        "src": "/media/characters/shots/wang-tang-normal.webp",
+        "label": "Normal"
+      },
+      {
+        "src": "/media/characters/shots/wang-tang-power.webp",
+        "label": "Transformed"
+      },
+      {
+        "src": "/media/characters/manual/wang-tang-normal.webp",
+        "label": "Normal, manual art"
+      },
+      {
+        "src": "/media/characters/manual/wang-tang-power.webp",
+        "label": "Transformed, manual art"
+      }
+    ],
+    "spins": [
+      {
+        "label": "Normal",
+        "still": "/media/characters/spin/wang-tang-normal-still.webp",
+        "spin": "/media/characters/spin/wang-tang-normal.webp",
+        "width": 360
+      },
+      {
+        "label": "Transformed",
+        "still": "/media/characters/spin/wang-tang-power-still.webp",
+        "spin": "/media/characters/spin/wang-tang-power.webp",
+        "width": 360
+      }
+    ],
+    "color": "hsl(55 82% 58%)",
+    "media": "/media/characters/small/wangtang-small-trans.png",
+    "portrait": "/media/characters/full/wang-tang-full.png",
+    "availability": [
+      "dreamcast",
+      "PSP",
+      "Arcade"
+    ],
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast fighter 2",
+          "value": "first hit 21, damage taken x1.115, run 7.8 (transformed 7.8), jump 32.0 at gravity -1.2, 4 attacks in a string"
+        },
+        {
+          "source": "manual",
+          "locator": "Power Stone 2 US Dreamcast manual, fighter pages",
+          "value": "title, story, Power Drive and Power Fusion names"
+        }
+      ],
+      "notes": [
+        "The first-hit damage row was matched by its place in the fighter’s hit table; Checked in play: a first hit does this damage.",
+        "Attack inputs were checked in play."
+      ]
+    }
+  },
+  {
+    "id": "character-ryoma",
+    "name": "Ryoma",
+    "title": "Master Swordsman",
+    "tagline": "A wandering swordsman testing a legendary blade.",
+    "story": "Ryoma has just won a legendary sword when its reflected light lands on a castle in the clouds and lifts him toward it. He goes along, eager to find something worth cutting.",
+    "playstyle": "His katana gives him long reach, but a missed swing leaves him open. He gets extra damage from almost every sword.",
+    "keywords": [
+      "long reach",
+      "swords",
+      "strong transformed"
+    ],
+    "moveList": [
+      {
+        "name": "Light Attack",
+        "input": "X",
+        "type": "standard",
+        "video": "/media/videos/characters/ryoma/ryoma-light-attack-1.mp4",
+        "poster": "/media/videos/characters/ryoma/ryoma-light-attack-1-poster.webp"
+      },
+      {
+        "name": "Light Attack 2",
+        "input": "X × 2",
+        "type": "standard",
+        "video": "/media/videos/characters/ryoma/ryoma-light-attack-2.mp4",
+        "poster": "/media/videos/characters/ryoma/ryoma-light-attack-2-poster.webp"
+      },
+      {
+        "name": "Light Attack 3",
+        "input": "X × 3",
+        "type": "standard",
+        "video": "/media/videos/characters/ryoma/ryoma-light-attack-3.mp4",
+        "poster": "/media/videos/characters/ryoma/ryoma-light-attack-3-poster.webp"
+      },
+      {
+        "name": "Light Attack 4",
+        "input": "X × 4",
+        "type": "standard",
+        "video": "/media/videos/characters/ryoma/ryoma-light-attack-4.mp4",
+        "poster": "/media/videos/characters/ryoma/ryoma-light-attack-4-poster.webp"
+      },
+      {
+        "name": "Heavy Attack",
+        "input": "B, a step away",
+        "type": "standard",
+        "video": "/media/videos/characters/ryoma/ryoma-heavy-attack.mp4",
+        "poster": "/media/videos/characters/ryoma/ryoma-heavy-attack-poster.webp"
+      },
+      {
+        "name": "Light + Heavy Attack",
+        "input": "X, then B",
+        "type": "standard",
+        "video": "/media/videos/characters/ryoma/ryoma-light-heavy-attack.mp4",
+        "poster": "/media/videos/characters/ryoma/ryoma-light-heavy-attack-poster.webp"
+      },
+      {
+        "name": "Throw",
+        "input": "B up close, then X",
+        "type": "standard",
+        "video": "/media/videos/characters/ryoma/ryoma-throw.mp4",
+        "poster": "/media/videos/characters/ryoma/ryoma-throw-poster.webp"
+      },
+      {
+        "name": "Jump Attack",
+        "input": "A, then X",
+        "type": "standard",
+        "video": "/media/videos/characters/ryoma/ryoma-jump-attack.mp4",
+        "poster": "/media/videos/characters/ryoma/ryoma-jump-attack-poster.webp"
+      },
+      {
+        "name": "Jump Heavy Attack",
+        "input": "A, then B",
+        "type": "standard",
+        "video": "/media/videos/characters/ryoma/ryoma-jump-heavy-attack.mp4",
+        "poster": "/media/videos/characters/ryoma/ryoma-jump-heavy-attack-poster.webp"
+      }
+    ],
+    "specials": [
+      {
+        "name": "Power Change",
+        "kind": "Transform",
+        "input": "Collect 3 Power Stones",
+        "video": "/media/videos/characters/ryoma/ryoma-power-change.mp4",
+        "poster": "/media/videos/characters/ryoma/ryoma-power-change-poster.webp"
+      },
+      {
+        "name": "Raijinken",
+        "kind": "Power Drive",
+        "input": "X",
+        "video": "/media/videos/characters/ryoma/ryoma-power-drive.mp4",
+        "poster": "/media/videos/characters/ryoma/ryoma-power-drive-poster.webp"
+      },
+      {
+        "name": "Thunder Balls",
+        "kind": "Power Drive",
+        "input": "A, then X",
+        "video": "/media/videos/characters/ryoma/ryoma-power-drive-air.mp4",
+        "poster": "/media/videos/characters/ryoma/ryoma-power-drive-air-poster.webp"
+      },
+      {
+        "name": "Midare Zantou",
+        "kind": "Power Fusion 1",
+        "input": "L or X + A",
+        "video": "/media/videos/characters/ryoma/ryoma-power-fusion-1.mp4",
+        "poster": "/media/videos/characters/ryoma/ryoma-power-fusion-1-poster.webp"
+      },
+      {
+        "name": "Tenchi Ryoudan",
+        "kind": "Power Fusion 2",
+        "input": "R or B + A",
+        "video": "/media/videos/characters/ryoma/ryoma-power-fusion-2.mp4",
+        "poster": "/media/videos/characters/ryoma/ryoma-power-fusion-2-poster.webp"
+      }
+    ],
+    "characteristics": {
+      "attack": {
+        "level": "medium",
+        "value": "23 per hit"
+      },
+      "toughness": {
+        "level": "medium",
+        "value": "Takes 103%"
+      },
+      "speed": {
+        "level": "medium",
+        "value": "100%"
+      },
+      "jump": {
+        "level": "medium",
+        "value": "107%"
+      }
+    },
+    "favorites": [
+      {
+        "itemId": "item-metallicbat",
+        "bonus": 50
+      },
+      {
+        "itemId": "item-sword",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-powersword",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-ironpipe",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-flamesword",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-icesword",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-thundersword",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-swordoflegend",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-frozentuna",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-beamsword",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-harisen",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-dragonslayersword",
+        "bonus": 10
+      }
+    ],
+    "slides": [
+      {
+        "src": "/media/characters/shots/ryoma-normal.webp",
+        "label": "Normal"
+      },
+      {
+        "src": "/media/characters/shots/ryoma-power.webp",
+        "label": "Transformed"
+      },
+      {
+        "src": "/media/characters/manual/ryoma-normal.webp",
+        "label": "Normal, manual art"
+      },
+      {
+        "src": "/media/characters/manual/ryoma-power.webp",
+        "label": "Transformed, manual art"
+      }
+    ],
+    "spins": [
+      {
+        "label": "Normal",
+        "still": "/media/characters/spin/ryoma-normal-still.webp",
+        "spin": "/media/characters/spin/ryoma-normal.webp",
+        "width": 360
+      },
+      {
+        "label": "Transformed",
+        "still": "/media/characters/spin/ryoma-power-still.webp",
+        "spin": "/media/characters/spin/ryoma-power.webp",
+        "width": 360
+      }
+    ],
+    "color": "hsl(92 82% 58%)",
+    "media": "/media/characters/small/ryoma-small-trans.png",
+    "portrait": "/media/characters/full/ryoma-full.png",
+    "availability": [
+      "dreamcast",
+      "PSP",
+      "Arcade"
+    ],
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast fighter 1",
+          "value": "first hit 23, damage taken x1.025, run 7.2 (transformed 7.2), jump 29.0 at gravity -1.2, 4 attacks in a string"
+        },
+        {
+          "source": "manual",
+          "locator": "Power Stone 2 US Dreamcast manual, fighter pages",
+          "value": "title, story, Power Drive and Power Fusion names"
+        }
+      ],
+      "notes": [
+        "The first-hit damage row was matched by its place in the fighter’s hit table; Checked in play: a first hit does this damage.",
+        "Attack inputs were checked in play.",
+        "The mid-air Power Drive’s name comes from a player-written guide."
+      ]
+    }
+  },
+  {
+    "id": "character-rouge",
+    "name": "Rouge",
+    "title": "Scorching Beauty",
+    "tagline": "A fortune-teller who fights with fire.",
+    "story": "A shadow shatters Rouge’s crystal ball in the middle of a reading. She sends her will into her Power Stone to find the cause, and opens her eyes inside the floating castle.",
+    "playstyle": "Light on her feet, with a floaty jump that carries her higher than most. Her normal hits are weak, but her flames reach far and hurt.",
+    "keywords": [
+      "long-range fire",
+      "floaty jump",
+      "rods"
+    ],
+    "moveList": [
+      {
+        "name": "Light Attack",
+        "input": "X",
+        "type": "standard",
+        "video": "/media/videos/characters/rouge/rouge-light-attack-1.mp4",
+        "poster": "/media/videos/characters/rouge/rouge-light-attack-1-poster.webp"
+      },
+      {
+        "name": "Light Attack 2",
+        "input": "X × 2",
+        "type": "standard",
+        "video": "/media/videos/characters/rouge/rouge-light-attack-2.mp4",
+        "poster": "/media/videos/characters/rouge/rouge-light-attack-2-poster.webp"
+      },
+      {
+        "name": "Light Attack 3",
+        "input": "X × 3",
+        "type": "standard",
+        "video": "/media/videos/characters/rouge/rouge-light-attack-3.mp4",
+        "poster": "/media/videos/characters/rouge/rouge-light-attack-3-poster.webp"
+      },
+      {
+        "name": "Light Attack 4",
+        "input": "X × 4",
+        "type": "standard",
+        "video": "/media/videos/characters/rouge/rouge-light-attack-4.mp4",
+        "poster": "/media/videos/characters/rouge/rouge-light-attack-4-poster.webp"
+      },
+      {
+        "name": "Heavy Attack",
+        "input": "B, a step away",
+        "type": "standard",
+        "video": "/media/videos/characters/rouge/rouge-heavy-attack.mp4",
+        "poster": "/media/videos/characters/rouge/rouge-heavy-attack-poster.webp"
+      },
+      {
+        "name": "Light + Heavy Attack",
+        "input": "X, then B",
+        "type": "standard",
+        "video": "/media/videos/characters/rouge/rouge-light-heavy-attack.mp4",
+        "poster": "/media/videos/characters/rouge/rouge-light-heavy-attack-poster.webp"
+      },
+      {
+        "name": "Throw",
+        "input": "B up close, then X",
+        "type": "standard",
+        "video": "/media/videos/characters/rouge/rouge-throw.mp4",
+        "poster": "/media/videos/characters/rouge/rouge-throw-poster.webp"
+      },
+      {
+        "name": "Jump Attack",
+        "input": "A, then X",
+        "type": "standard",
+        "video": "/media/videos/characters/rouge/rouge-jump-attack.mp4",
+        "poster": "/media/videos/characters/rouge/rouge-jump-attack-poster.webp"
+      },
+      {
+        "name": "Jump Heavy Attack",
+        "input": "A, then B",
+        "type": "standard",
+        "video": "/media/videos/characters/rouge/rouge-jump-heavy-attack.mp4",
+        "poster": "/media/videos/characters/rouge/rouge-jump-heavy-attack-poster.webp"
+      }
+    ],
+    "specials": [
+      {
+        "name": "Power Change",
+        "kind": "Transform",
+        "input": "Collect 3 Power Stones",
+        "video": "/media/videos/characters/rouge/rouge-power-change.mp4",
+        "poster": "/media/videos/characters/rouge/rouge-power-change-poster.webp"
+      },
+      {
+        "name": "Sigh of Hellfire",
+        "kind": "Power Drive",
+        "input": "X",
+        "video": "/media/videos/characters/rouge/rouge-power-drive.mp4",
+        "poster": "/media/videos/characters/rouge/rouge-power-drive-poster.webp"
+      },
+      {
+        "name": "Rain of Fire",
+        "kind": "Power Drive",
+        "input": "A, then X",
+        "video": "/media/videos/characters/rouge/rouge-power-drive-air.mp4",
+        "poster": "/media/videos/characters/rouge/rouge-power-drive-air-poster.webp"
+      },
+      {
+        "name": "Fiery Trap",
+        "kind": "Power Fusion 1",
+        "input": "L or X + A",
+        "video": "/media/videos/characters/rouge/rouge-power-fusion-1.mp4",
+        "poster": "/media/videos/characters/rouge/rouge-power-fusion-1-poster.webp"
+      },
+      {
+        "name": "Summon Giant",
+        "kind": "Power Fusion 2",
+        "input": "R or B + A",
+        "video": "/media/videos/characters/rouge/rouge-power-fusion-2.mp4",
+        "poster": "/media/videos/characters/rouge/rouge-power-fusion-2-poster.webp"
+      }
+    ],
+    "characteristics": {
+      "attack": {
+        "level": "low",
+        "value": "20 per hit"
+      },
+      "toughness": {
+        "level": "low",
+        "value": "Takes 111%"
+      },
+      "speed": {
+        "level": "high",
+        "value": "107%"
+      },
+      "jump": {
+        "level": "high",
+        "value": "150%"
+      }
+    },
+    "favorites": [
+      {
+        "itemId": "item-firebottle",
+        "bonus": 50
+      },
+      {
+        "itemId": "item-flamesword",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-icesword",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-thundersword",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-swordoflegend",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-flamerod",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-icerod",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-thunderrod",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-magicrod",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-mysticrod",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-weirdrod",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-medusa",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-flamethrower",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-firedragon",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-icedragon",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-thunderdragon",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-meteor",
+        "bonus": 10
+      }
+    ],
+    "slides": [
+      {
+        "src": "/media/characters/shots/rouge-normal.webp",
+        "label": "Normal"
+      },
+      {
+        "src": "/media/characters/shots/rouge-power.webp",
+        "label": "Transformed"
+      },
+      {
+        "src": "/media/characters/manual/rouge-normal.webp",
+        "label": "Normal, manual art"
+      },
+      {
+        "src": "/media/characters/manual/rouge-power.webp",
+        "label": "Transformed, manual art"
+      }
+    ],
+    "spins": [
+      {
+        "label": "Normal",
+        "still": "/media/characters/spin/rouge-normal-still.webp",
+        "spin": "/media/characters/spin/rouge-normal.webp",
+        "width": 360
+      },
+      {
+        "label": "Transformed",
+        "still": "/media/characters/spin/rouge-power-still.webp",
+        "spin": "/media/characters/spin/rouge-power.webp",
+        "width": 480
+      }
+    ],
+    "color": "hsl(129 82% 58%)",
+    "media": "/media/characters/small/rouge-small-trans.png",
+    "portrait": "/media/characters/full/rouge-full.png",
+    "availability": [
+      "dreamcast",
+      "PSP",
+      "Arcade"
+    ],
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast fighter 7",
+          "value": "first hit 20, damage taken x1.11, run 7.7 (transformed 7.7), jump 28.0 at gravity -0.8, 4 attacks in a string"
+        },
+        {
+          "source": "manual",
+          "locator": "Power Stone 2 US Dreamcast manual, fighter pages",
+          "value": "title, story, Power Drive and Power Fusion names"
+        }
+      ],
+      "notes": [
+        "The first-hit damage row was matched by its place in the fighter’s hit table; Checked in play: a first hit does this damage.",
+        "Attack inputs were checked in play.",
+        "The mid-air Power Drive’s name comes from a player-written guide."
+      ]
+    }
+  },
+  {
+    "id": "character-ayame",
+    "name": "Ayame",
+    "title": "Cherry Blossom Dancer",
+    "tagline": "A traveling dancer in need of a real Power Stone.",
+    "story": "A letter calls Ayame back to her master, who may have learned that the stone she handed over was a fake. She slips away from her troupe to find a real one in the castle.",
+    "playstyle": "The quickest on her feet along with Wang-Tang, and one of only two fighters with a double jump. Her hits are light and she throws heavy objects poorly, so keep moving.",
+    "keywords": [
+      "fastest runner",
+      "double jump",
+      "light hits"
+    ],
+    "moveList": [
+      {
+        "name": "Light Attack",
+        "input": "X",
+        "type": "standard",
+        "video": "/media/videos/characters/ayame/ayame-light-attack-1.mp4",
+        "poster": "/media/videos/characters/ayame/ayame-light-attack-1-poster.webp"
+      },
+      {
+        "name": "Light Attack 2",
+        "input": "X × 2",
+        "type": "standard",
+        "video": "/media/videos/characters/ayame/ayame-light-attack-2.mp4",
+        "poster": "/media/videos/characters/ayame/ayame-light-attack-2-poster.webp"
+      },
+      {
+        "name": "Light Attack 3",
+        "input": "X × 3",
+        "type": "standard",
+        "video": "/media/videos/characters/ayame/ayame-light-attack-3.mp4",
+        "poster": "/media/videos/characters/ayame/ayame-light-attack-3-poster.webp"
+      },
+      {
+        "name": "Light Attack 4",
+        "input": "X × 4",
+        "type": "standard",
+        "video": "/media/videos/characters/ayame/ayame-light-attack-4.mp4",
+        "poster": "/media/videos/characters/ayame/ayame-light-attack-4-poster.webp"
+      },
+      {
+        "name": "Heavy Attack",
+        "input": "B, a step away",
+        "type": "standard",
+        "video": "/media/videos/characters/ayame/ayame-heavy-attack.mp4",
+        "poster": "/media/videos/characters/ayame/ayame-heavy-attack-poster.webp"
+      },
+      {
+        "name": "Light + Heavy Attack",
+        "input": "X, then B",
+        "type": "standard",
+        "video": "/media/videos/characters/ayame/ayame-light-heavy-attack.mp4",
+        "poster": "/media/videos/characters/ayame/ayame-light-heavy-attack-poster.webp"
+      },
+      {
+        "name": "Throw",
+        "input": "B up close, then X",
+        "type": "standard",
+        "video": "/media/videos/characters/ayame/ayame-throw.mp4",
+        "poster": "/media/videos/characters/ayame/ayame-throw-poster.webp"
+      },
+      {
+        "name": "Jump Attack",
+        "input": "A, then X",
+        "type": "standard",
+        "video": "/media/videos/characters/ayame/ayame-jump-attack.mp4",
+        "poster": "/media/videos/characters/ayame/ayame-jump-attack-poster.webp"
+      },
+      {
+        "name": "Jump Heavy Attack",
+        "input": "A, then B",
+        "type": "standard",
+        "video": "/media/videos/characters/ayame/ayame-jump-heavy-attack.mp4",
+        "poster": "/media/videos/characters/ayame/ayame-jump-heavy-attack-poster.webp"
+      },
+      {
+        "name": "Double Jump",
+        "input": "A, then A",
+        "type": "unique",
+        "video": "/media/videos/characters/ayame/ayame-double-jump.mp4",
+        "poster": "/media/videos/characters/ayame/ayame-double-jump-poster.webp"
+      }
+    ],
+    "specials": [
+      {
+        "name": "Power Change",
+        "kind": "Transform",
+        "input": "Collect 3 Power Stones",
+        "video": "/media/videos/characters/ayame/ayame-power-change.mp4",
+        "poster": "/media/videos/characters/ayame/ayame-power-change-poster.webp"
+      },
+      {
+        "name": "Flower Shuriken",
+        "kind": "Power Drive",
+        "input": "X",
+        "video": "/media/videos/characters/ayame/ayame-power-drive.mp4",
+        "poster": "/media/videos/characters/ayame/ayame-power-drive-poster.webp"
+      },
+      {
+        "name": "Flower Shuriken (air)",
+        "kind": "Power Drive",
+        "input": "A, then X",
+        "video": "/media/videos/characters/ayame/ayame-power-drive-air.mp4",
+        "poster": "/media/videos/characters/ayame/ayame-power-drive-air-poster.webp"
+      },
+      {
+        "name": "100 Flower Bloom",
+        "kind": "Power Fusion 1",
+        "input": "L or X + A",
+        "video": "/media/videos/characters/ayame/ayame-power-fusion-1.mp4",
+        "poster": "/media/videos/characters/ayame/ayame-power-fusion-1-poster.webp"
+      },
+      {
+        "name": "100 Flower Power",
+        "kind": "Power Fusion 2",
+        "input": "R or B + A",
+        "video": "/media/videos/characters/ayame/ayame-power-fusion-2.mp4",
+        "poster": "/media/videos/characters/ayame/ayame-power-fusion-2-poster.webp"
+      }
+    ],
+    "characteristics": {
+      "attack": {
+        "level": "low",
+        "value": "18 per hit"
+      },
+      "toughness": {
+        "level": "low",
+        "value": "Takes 113%"
+      },
+      "speed": {
+        "level": "high",
+        "value": "108%"
+      },
+      "jump": {
+        "level": "medium",
+        "value": "115%"
+      }
+    },
+    "favorites": [
+      {
+        "itemId": "item-smallbomb",
+        "bonus": 50
+      },
+      {
+        "itemId": "item-firebottle",
+        "bonus": 50
+      },
+      {
+        "itemId": "item-thumbtack",
+        "bonus": 50
+      },
+      {
+        "itemId": "item-stickbomb",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-handgrenade",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-mediumbomb",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-legtrap",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-skateboard",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-firecracker",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-inlineskate",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-harisen",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-fireworks",
+        "bonus": 10
+      },
+      {
+        "itemId": "item-beehive",
+        "bonus": 10
+      }
+    ],
+    "slides": [
+      {
+        "src": "/media/characters/shots/ayame-normal.webp",
+        "label": "Normal"
+      },
+      {
+        "src": "/media/characters/shots/ayame-power.webp",
+        "label": "Transformed"
+      },
+      {
+        "src": "/media/characters/manual/ayame-normal.webp",
+        "label": "Normal, manual art"
+      },
+      {
+        "src": "/media/characters/manual/ayame-power.webp",
+        "label": "Transformed, manual art"
+      }
+    ],
+    "spins": [
+      {
+        "label": "Normal",
+        "still": "/media/characters/spin/ayame-normal-still.webp",
+        "spin": "/media/characters/spin/ayame-normal.webp",
+        "width": 360
+      },
+      {
+        "label": "Transformed",
+        "still": "/media/characters/spin/ayame-power-still.webp",
+        "spin": "/media/characters/spin/ayame-power.webp",
+        "width": 360
+      }
+    ],
+    "color": "hsl(166 82% 58%)",
+    "media": "/media/characters/small/ayame-small-trans.png",
+    "portrait": "/media/characters/full/ayame-full.png",
+    "availability": [
+      "dreamcast",
+      "PSP",
+      "Arcade"
+    ],
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast fighter 6",
+          "value": "first hit 18, damage taken x1.125, run 7.8 (transformed 8.1), jump 30.0 at gravity -1.2, 4 attacks in a string"
+        },
+        {
+          "source": "manual",
+          "locator": "Power Stone 2 US Dreamcast manual, fighter pages",
+          "value": "title, story, Power Drive and Power Fusion names"
+        }
+      ],
+      "notes": [
+        "The first-hit damage row was matched by its place in the fighter’s hit table; Checked in play: a first hit does this damage.",
+        "Attack inputs were checked in play."
+      ]
+    }
+  },
+  {
+    "id": "character-gunrock",
+    "name": "Gunrock",
+    "title": "Heavy Tank",
+    "tagline": "A treasure hunter built like a boulder.",
+    "story": "Bored with everyday life, Gunrock hears that a floating castle guards the greatest treasure of all. When it appears, he climbs into a cannon and fires himself at it.",
+    "playstyle": "Slow, but he hits the hardest and shrugs off the most damage. Nobody throws heavy objects better.",
+    "keywords": [
+      "hardest hitter",
+      "toughest",
+      "slow"
+    ],
+    "moveList": [
+      {
+        "name": "Light Attack",
+        "input": "X",
+        "type": "standard",
+        "video": "/media/videos/characters/gunrock/gunrock-light-attack-1.mp4",
+        "poster": "/media/videos/characters/gunrock/gunrock-light-attack-1-poster.webp"
+      },
+      {
+        "name": "Light Attack 2",
+        "input": "X × 2",
+        "type": "standard",
+        "video": "/media/videos/characters/gunrock/gunrock-light-attack-2.mp4",
+        "poster": "/media/videos/characters/gunrock/gunrock-light-attack-2-poster.webp"
+      },
+      {
+        "name": "Light Attack 3",
+        "input": "X × 3",
+        "type": "standard",
+        "video": "/media/videos/characters/gunrock/gunrock-light-attack-3.mp4",
+        "poster": "/media/videos/characters/gunrock/gunrock-light-attack-3-poster.webp"
+      },
+      {
+        "name": "Light Attack 4",
+        "input": "X × 4",
+        "type": "standard",
+        "video": "/media/videos/characters/gunrock/gunrock-light-attack-4.mp4",
+        "poster": "/media/videos/characters/gunrock/gunrock-light-attack-4-poster.webp"
+      },
+      {
+        "name": "Heavy Attack",
+        "input": "B, a step away",
+        "type": "standard",
+        "video": "/media/videos/characters/gunrock/gunrock-heavy-attack.mp4",
+        "poster": "/media/videos/characters/gunrock/gunrock-heavy-attack-poster.webp"
+      },
+      {
+        "name": "Light + Heavy Attack",
+        "input": "X, then B",
+        "type": "standard",
+        "video": "/media/videos/characters/gunrock/gunrock-light-heavy-attack.mp4",
+        "poster": "/media/videos/characters/gunrock/gunrock-light-heavy-attack-poster.webp"
+      },
+      {
+        "name": "Throw",
+        "input": "B up close, then X",
+        "type": "standard",
+        "video": "/media/videos/characters/gunrock/gunrock-throw.mp4",
+        "poster": "/media/videos/characters/gunrock/gunrock-throw-poster.webp"
+      },
+      {
+        "name": "Jump Attack",
+        "input": "A, then X",
+        "type": "standard",
+        "video": "/media/videos/characters/gunrock/gunrock-jump-attack.mp4",
+        "poster": "/media/videos/characters/gunrock/gunrock-jump-attack-poster.webp"
+      },
+      {
+        "name": "Jump Heavy Attack",
+        "input": "A, then B",
+        "type": "standard",
+        "video": "/media/videos/characters/gunrock/gunrock-jump-heavy-attack.mp4",
+        "poster": "/media/videos/characters/gunrock/gunrock-jump-heavy-attack-poster.webp"
+      }
+    ],
+    "specials": [
+      {
+        "name": "Power Change",
+        "kind": "Transform",
+        "input": "Collect 3 Power Stones",
+        "video": "/media/videos/characters/gunrock/gunrock-power-change.mp4",
+        "poster": "/media/videos/characters/gunrock/gunrock-power-change-poster.webp"
+      },
+      {
+        "name": "Gun Gun Rock",
+        "kind": "Power Drive",
+        "input": "X",
+        "video": "/media/videos/characters/gunrock/gunrock-power-drive.mp4",
+        "poster": "/media/videos/characters/gunrock/gunrock-power-drive-poster.webp"
+      },
+      {
+        "name": "Gun Gun Rock (air)",
+        "kind": "Power Drive",
+        "input": "A, then X",
+        "video": "/media/videos/characters/gunrock/gunrock-power-drive-air.mp4",
+        "poster": "/media/videos/characters/gunrock/gunrock-power-drive-air-poster.webp"
+      },
+      {
+        "name": "Rock ’n’ Roll",
+        "kind": "Power Fusion 1",
+        "input": "L or X + A",
+        "video": "/media/videos/characters/gunrock/gunrock-power-fusion-1.mp4",
+        "poster": "/media/videos/characters/gunrock/gunrock-power-fusion-1-poster.webp"
+      },
+      {
+        "name": "Earthquake",
+        "kind": "Power Fusion 2",
+        "input": "R or B + A",
+        "video": "/media/videos/characters/gunrock/gunrock-power-fusion-2.mp4",
+        "poster": "/media/videos/characters/gunrock/gunrock-power-fusion-2-poster.webp"
+      }
+    ],
+    "characteristics": {
+      "attack": {
+        "level": "high",
+        "value": "32 per hit"
+      },
+      "toughness": {
+        "level": "high",
+        "value": "Takes 80%"
+      },
+      "speed": {
+        "level": "low",
+        "value": "92%"
+      },
+      "jump": {
+        "level": "low",
+        "value": "93%"
+      }
+    },
+    "favorites": [
+      {
+        "itemId": "item-hammer",
+        "bonus": 50
+      },
+      {
+        "itemId": "item-pickaxe",
+        "bonus": 50
+      },
+      {
+        "itemId": "item-magicmallet",
+        "bonus": 50
+      },
+      {
+        "itemId": "item-frozentuna",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-largebomb",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-gigantichammer",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-heroaxe",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-dragonslayersword",
+        "bonus": 10
+      }
+    ],
+    "slides": [
+      {
+        "src": "/media/characters/shots/gunrock-normal.webp",
+        "label": "Normal"
+      },
+      {
+        "src": "/media/characters/shots/gunrock-power.webp",
+        "label": "Transformed"
+      },
+      {
+        "src": "/media/characters/manual/gunrock-normal.webp",
+        "label": "Normal, manual art"
+      },
+      {
+        "src": "/media/characters/manual/gunrock-power.webp",
+        "label": "Transformed, manual art"
+      }
+    ],
+    "spins": [
+      {
+        "label": "Normal",
+        "still": "/media/characters/spin/gunrock-normal-still.webp",
+        "spin": "/media/characters/spin/gunrock-normal.webp",
+        "width": 480
+      },
+      {
+        "label": "Transformed",
+        "still": "/media/characters/spin/gunrock-power-still.webp",
+        "spin": "/media/characters/spin/gunrock-power.webp",
+        "width": 480
+      }
+    ],
+    "color": "hsl(203 82% 58%)",
+    "media": "/media/characters/small/gunrock-small-trans.png",
+    "portrait": "/media/characters/full/gunrock-full.png",
+    "availability": [
+      "dreamcast",
+      "PSP",
+      "Arcade"
+    ],
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast fighter 4",
+          "value": "first hit 32, damage taken x0.8, run 6.6 (transformed 6.6), jump 27.0 at gravity -1.2, 4 attacks in a string"
+        },
+        {
+          "source": "manual",
+          "locator": "Power Stone 2 US Dreamcast manual, fighter pages",
+          "value": "title, story, Power Drive and Power Fusion names"
+        }
+      ],
+      "notes": [
+        "The first-hit damage row was matched by its place in the fighter’s hit table; Checked in play: a first hit does this damage.",
+        "Attack inputs were checked in play."
+      ]
+    }
+  },
+  {
+    "id": "character-galuda",
+    "name": "Galuda",
+    "title": "Proud Eagle",
+    "tagline": "A newlywed searching for his missing wife.",
+    "story": "Galuda is on his honeymoon aboard the airship Royal Heaven when it’s struck by the castle’s arrival. Thrown from a window, he wakes up inside and sets out to find his wife.",
+    "playstyle": "Strong attack and defense, with a slight lack of speed. Get in close and use his powerful throws.",
+    "keywords": [
+      "tough",
+      "throws",
+      "axes"
+    ],
+    "moveList": [
+      {
+        "name": "Light Attack",
+        "input": "X",
+        "type": "standard",
+        "video": "/media/videos/characters/galuda/galuda-light-attack-1.mp4",
+        "poster": "/media/videos/characters/galuda/galuda-light-attack-1-poster.webp"
+      },
+      {
+        "name": "Light Attack 2",
+        "input": "X × 2",
+        "type": "standard",
+        "video": "/media/videos/characters/galuda/galuda-light-attack-2.mp4",
+        "poster": "/media/videos/characters/galuda/galuda-light-attack-2-poster.webp"
+      },
+      {
+        "name": "Light Attack 3",
+        "input": "X × 3",
+        "type": "standard",
+        "video": "/media/videos/characters/galuda/galuda-light-attack-3.mp4",
+        "poster": "/media/videos/characters/galuda/galuda-light-attack-3-poster.webp"
+      },
+      {
+        "name": "Light Attack 4",
+        "input": "X × 4",
+        "type": "standard",
+        "video": "/media/videos/characters/galuda/galuda-light-attack-4.mp4",
+        "poster": "/media/videos/characters/galuda/galuda-light-attack-4-poster.webp"
+      },
+      {
+        "name": "Heavy Attack",
+        "input": "B, a step away",
+        "type": "standard",
+        "video": "/media/videos/characters/galuda/galuda-heavy-attack.mp4",
+        "poster": "/media/videos/characters/galuda/galuda-heavy-attack-poster.webp"
+      },
+      {
+        "name": "Light + Heavy Attack",
+        "input": "X, then B",
+        "type": "standard",
+        "video": "/media/videos/characters/galuda/galuda-light-heavy-attack.mp4",
+        "poster": "/media/videos/characters/galuda/galuda-light-heavy-attack-poster.webp"
+      },
+      {
+        "name": "Throw",
+        "input": "B up close, then X",
+        "type": "standard",
+        "video": "/media/videos/characters/galuda/galuda-throw.mp4",
+        "poster": "/media/videos/characters/galuda/galuda-throw-poster.webp"
+      },
+      {
+        "name": "Jump Attack",
+        "input": "A, then X",
+        "type": "standard",
+        "video": "/media/videos/characters/galuda/galuda-jump-attack.mp4",
+        "poster": "/media/videos/characters/galuda/galuda-jump-attack-poster.webp"
+      },
+      {
+        "name": "Jump Heavy Attack",
+        "input": "A, then B",
+        "type": "standard",
+        "video": "/media/videos/characters/galuda/galuda-jump-heavy-attack.mp4",
+        "poster": "/media/videos/characters/galuda/galuda-jump-heavy-attack-poster.webp"
+      }
+    ],
+    "specials": [
+      {
+        "name": "Power Change",
+        "kind": "Transform",
+        "input": "Collect 3 Power Stones",
+        "video": "/media/videos/characters/galuda/galuda-power-change.mp4",
+        "poster": "/media/videos/characters/galuda/galuda-power-change-poster.webp"
+      },
+      {
+        "name": "Heaven’s Cry",
+        "kind": "Power Drive",
+        "input": "X",
+        "video": "/media/videos/characters/galuda/galuda-power-drive.mp4",
+        "poster": "/media/videos/characters/galuda/galuda-power-drive-poster.webp"
+      },
+      {
+        "name": "Heaven’s Cry (air)",
+        "kind": "Power Drive",
+        "input": "A, then X",
+        "video": "/media/videos/characters/galuda/galuda-power-drive-air.mp4",
+        "poster": "/media/videos/characters/galuda/galuda-power-drive-air-poster.webp"
+      },
+      {
+        "name": "Light of Vengeance",
+        "kind": "Power Fusion 1",
+        "input": "L or X + A",
+        "video": "/media/videos/characters/galuda/galuda-power-fusion-1.mp4",
+        "poster": "/media/videos/characters/galuda/galuda-power-fusion-1-poster.webp"
+      },
+      {
+        "name": "Power Explosion",
+        "kind": "Power Fusion 2",
+        "input": "R or B + A",
+        "video": "/media/videos/characters/galuda/galuda-power-fusion-2.mp4",
+        "poster": "/media/videos/characters/galuda/galuda-power-fusion-2-poster.webp"
+      }
+    ],
+    "characteristics": {
+      "attack": {
+        "level": "high",
+        "value": "26 per hit"
+      },
+      "toughness": {
+        "level": "high",
+        "value": "Takes 90%"
+      },
+      "speed": {
+        "level": "low",
+        "value": "96%"
+      },
+      "jump": {
+        "level": "low",
+        "value": "96%"
+      }
+    },
+    "favorites": [
+      {
+        "itemId": "item-battlefieldaxe",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-victoryaxe",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-lumberjacksaxe",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-largebomb",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-heroaxe",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-trident",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-deluxetrident",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-fork",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-morningstar",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-panther",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-kitten",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-dragonslayersword",
+        "bonus": 10
+      }
+    ],
+    "slides": [
+      {
+        "src": "/media/characters/shots/galuda-normal.webp",
+        "label": "Normal"
+      },
+      {
+        "src": "/media/characters/shots/galuda-power.webp",
+        "label": "Transformed"
+      },
+      {
+        "src": "/media/characters/manual/galuda-normal.webp",
+        "label": "Normal, manual art"
+      },
+      {
+        "src": "/media/characters/manual/galuda-power.webp",
+        "label": "Transformed, manual art"
+      }
+    ],
+    "spins": [
+      {
+        "label": "Normal",
+        "still": "/media/characters/spin/galuda-normal-still.webp",
+        "spin": "/media/characters/spin/galuda-normal.webp",
+        "width": 480
+      },
+      {
+        "label": "Transformed",
+        "still": "/media/characters/spin/galuda-power-still.webp",
+        "spin": "/media/characters/spin/galuda-power.webp",
+        "width": 480
+      }
+    ],
+    "color": "hsl(240 82% 58%)",
+    "media": "/media/characters/small/galuda-small-trans.png",
+    "portrait": "/media/characters/full/galuda-full.png",
+    "availability": [
+      "dreamcast",
+      "PSP",
+      "Arcade"
+    ],
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast fighter 5",
+          "value": "first hit 26, damage taken x0.9, run 6.9 (transformed 6.9), jump 27.5 at gravity -1.2, 4 attacks in a string"
+        },
+        {
+          "source": "manual",
+          "locator": "Power Stone 2 US Dreamcast manual, fighter pages",
+          "value": "title, story, Power Drive and Power Fusion names"
+        }
+      ],
+      "notes": [
+        "The first-hit damage row was matched by its place in the fighter’s hit table; Checked in play: a first hit does this damage.",
+        "Attack inputs were checked in play."
+      ]
+    }
+  },
+  {
+    "id": "character-jack",
+    "name": "Jack",
+    "title": "Mad Clown",
+    "tagline": "A strange figure who can’t resist shiny blades.",
+    "story": "Jack wants more blades to slice with. A voice in the night promises a castle full of shiny treasure at the next full moon, and he follows it without seeing the trap.",
+    "playstyle": "Odd, unpredictable movement and a huge floating jump keep opponents guessing. He likes bombs, traps, and sprays.",
+    "keywords": [
+      "tricky",
+      "floaty jump",
+      "bombs and traps"
+    ],
+    "moveList": [
+      {
+        "name": "Light Attack",
+        "input": "X",
+        "type": "standard",
+        "video": "/media/videos/characters/jack/jack-light-attack-1.mp4",
+        "poster": "/media/videos/characters/jack/jack-light-attack-1-poster.webp"
+      },
+      {
+        "name": "Light Attack 2",
+        "input": "X × 2",
+        "type": "standard",
+        "video": "/media/videos/characters/jack/jack-light-attack-2.mp4",
+        "poster": "/media/videos/characters/jack/jack-light-attack-2-poster.webp"
+      },
+      {
+        "name": "Light Attack 3",
+        "input": "X × 3",
+        "type": "standard",
+        "video": "/media/videos/characters/jack/jack-light-attack-3.mp4",
+        "poster": "/media/videos/characters/jack/jack-light-attack-3-poster.webp"
+      },
+      {
+        "name": "Light Attack 4",
+        "input": "X × 4",
+        "type": "standard",
+        "video": "/media/videos/characters/jack/jack-light-attack-4.mp4",
+        "poster": "/media/videos/characters/jack/jack-light-attack-4-poster.webp"
+      },
+      {
+        "name": "Heavy Attack",
+        "input": "B, a step away",
+        "type": "standard",
+        "video": "/media/videos/characters/jack/jack-heavy-attack.mp4",
+        "poster": "/media/videos/characters/jack/jack-heavy-attack-poster.webp"
+      },
+      {
+        "name": "Light + Heavy Attack",
+        "input": "X, then B",
+        "type": "standard",
+        "video": "/media/videos/characters/jack/jack-light-heavy-attack.mp4",
+        "poster": "/media/videos/characters/jack/jack-light-heavy-attack-poster.webp"
+      },
+      {
+        "name": "Throw",
+        "input": "B up close, then X",
+        "type": "standard",
+        "video": "/media/videos/characters/jack/jack-throw.mp4",
+        "poster": "/media/videos/characters/jack/jack-throw-poster.webp"
+      },
+      {
+        "name": "Jump Attack",
+        "input": "A, then X",
+        "type": "standard",
+        "video": "/media/videos/characters/jack/jack-jump-attack.mp4",
+        "poster": "/media/videos/characters/jack/jack-jump-attack-poster.webp"
+      },
+      {
+        "name": "Jump Heavy Attack",
+        "input": "A, then B",
+        "type": "standard",
+        "video": "/media/videos/characters/jack/jack-jump-heavy-attack.mp4",
+        "poster": "/media/videos/characters/jack/jack-jump-heavy-attack-poster.webp"
+      }
+    ],
+    "specials": [
+      {
+        "name": "Power Change",
+        "kind": "Transform",
+        "input": "Collect 3 Power Stones",
+        "video": "/media/videos/characters/jack/jack-power-change.mp4",
+        "poster": "/media/videos/characters/jack/jack-power-change-poster.webp"
+      },
+      {
+        "name": "Round",
+        "kind": "Power Drive",
+        "input": "X",
+        "video": "/media/videos/characters/jack/jack-power-drive.mp4",
+        "poster": "/media/videos/characters/jack/jack-power-drive-poster.webp"
+      },
+      {
+        "name": "Round (air)",
+        "kind": "Power Drive",
+        "input": "A, then X",
+        "video": "/media/videos/characters/jack/jack-power-drive-air.mp4",
+        "poster": "/media/videos/characters/jack/jack-power-drive-air-poster.webp"
+      },
+      {
+        "name": "Killer Dance",
+        "kind": "Power Fusion 1",
+        "input": "L or X + A",
+        "video": "/media/videos/characters/jack/jack-power-fusion-1.mp4",
+        "poster": "/media/videos/characters/jack/jack-power-fusion-1-poster.webp"
+      },
+      {
+        "name": "Misery Rain",
+        "kind": "Power Fusion 2",
+        "input": "R or B + A",
+        "video": "/media/videos/characters/jack/jack-power-fusion-2.mp4",
+        "poster": "/media/videos/characters/jack/jack-power-fusion-2-poster.webp"
+      }
+    ],
+    "characteristics": {
+      "attack": {
+        "level": "medium",
+        "value": "24 per hit"
+      },
+      "toughness": {
+        "level": "medium",
+        "value": "Takes 105%"
+      },
+      "speed": {
+        "level": "medium",
+        "value": "104%"
+      },
+      "jump": {
+        "level": "high",
+        "value": "150%"
+      }
+    },
+    "favorites": [
+      {
+        "itemId": "item-smallbomb",
+        "bonus": 50
+      },
+      {
+        "itemId": "item-firebottle",
+        "bonus": 50
+      },
+      {
+        "itemId": "item-thumbtack",
+        "bonus": 50
+      },
+      {
+        "itemId": "item-stickbomb",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-mediumbomb",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-legtrap",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-pitfall",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-adhesivespray",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-medusa",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-petrifier",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-transparentizer",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-devilsickle",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-tranquilizergun",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-meteor",
+        "bonus": 10
+      },
+      {
+        "itemId": "item-typhoon",
+        "bonus": 10
+      },
+      {
+        "itemId": "item-fireworks",
+        "bonus": 10
+      }
+    ],
+    "slides": [
+      {
+        "src": "/media/characters/shots/jack-normal.webp",
+        "label": "Normal"
+      },
+      {
+        "src": "/media/characters/shots/jack-power.webp",
+        "label": "Transformed"
+      },
+      {
+        "src": "/media/characters/manual/jack-normal.webp",
+        "label": "Normal, manual art"
+      },
+      {
+        "src": "/media/characters/manual/jack-power.webp",
+        "label": "Transformed, manual art"
+      }
+    ],
+    "spins": [
+      {
+        "label": "Normal",
+        "still": "/media/characters/spin/jack-normal-still.webp",
+        "spin": "/media/characters/spin/jack-normal.webp",
+        "width": 360
+      },
+      {
+        "label": "Transformed",
+        "still": "/media/characters/spin/jack-power-still.webp",
+        "spin": "/media/characters/spin/jack-power.webp",
+        "width": 360
+      }
+    ],
+    "color": "hsl(277 82% 58%)",
+    "media": "/media/characters/small/jack-small-trans.png",
+    "portrait": "/media/characters/full/jack-full.png",
+    "availability": [
+      "dreamcast",
+      "PSP",
+      "Arcade"
+    ],
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast fighter 3",
+          "value": "first hit 24, damage taken x1.05, run 7.5 (transformed 7.5), jump 28.0 at gravity -0.8, 4 attacks in a string"
+        },
+        {
+          "source": "manual",
+          "locator": "Power Stone 2 US Dreamcast manual, fighter pages",
+          "value": "title, story, Power Drive and Power Fusion names"
+        }
+      ],
+      "notes": [
+        "The first-hit damage row was matched by its place in the fighter’s hit table; Checked in play: a first hit does this damage.",
+        "Attack inputs were checked in play."
+      ]
+    }
+  },
+  {
+    "id": "character-accel",
+    "name": "Accel",
+    "title": "Vagabond Gunman",
+    "tagline": "A gunslinger with a strong sense of justice.",
+    "story": "Ambushed by gangs in his own town, Accel was tied to a balloon and sent into the sky. He wakes in the castle with a shining stone in his hand and a score to settle.",
+    "playstyle": "Good all-round abilities and two guns. He can shoot from a wall or pole, and no one runs faster once he transforms.",
+    "keywords": [
+      "guns",
+      "tough",
+      "fastest transformed"
+    ],
+    "moveList": [
+      {
+        "name": "Light Attack",
+        "input": "X",
+        "type": "standard",
+        "video": "/media/videos/characters/accel/accel-light-attack-1.mp4",
+        "poster": "/media/videos/characters/accel/accel-light-attack-1-poster.webp"
+      },
+      {
+        "name": "Light Attack 2",
+        "input": "X × 2",
+        "type": "standard",
+        "video": "/media/videos/characters/accel/accel-light-attack-2.mp4",
+        "poster": "/media/videos/characters/accel/accel-light-attack-2-poster.webp"
+      },
+      {
+        "name": "Light Attack 3",
+        "input": "X × 3",
+        "type": "standard",
+        "video": "/media/videos/characters/accel/accel-light-attack-3.mp4",
+        "poster": "/media/videos/characters/accel/accel-light-attack-3-poster.webp"
+      },
+      {
+        "name": "Light Attack 4",
+        "input": "X × 4",
+        "type": "standard",
+        "video": "/media/videos/characters/accel/accel-light-attack-4.mp4",
+        "poster": "/media/videos/characters/accel/accel-light-attack-4-poster.webp"
+      },
+      {
+        "name": "Heavy Attack",
+        "input": "B, a step away",
+        "type": "standard",
+        "video": "/media/videos/characters/accel/accel-heavy-attack.mp4",
+        "poster": "/media/videos/characters/accel/accel-heavy-attack-poster.webp"
+      },
+      {
+        "name": "Light + Heavy Attack",
+        "input": "X, then B",
+        "type": "standard",
+        "video": "/media/videos/characters/accel/accel-light-heavy-attack.mp4",
+        "poster": "/media/videos/characters/accel/accel-light-heavy-attack-poster.webp"
+      },
+      {
+        "name": "Throw",
+        "input": "B up close, then X",
+        "type": "standard",
+        "video": "/media/videos/characters/accel/accel-throw.mp4",
+        "poster": "/media/videos/characters/accel/accel-throw-poster.webp"
+      },
+      {
+        "name": "Jump Attack",
+        "input": "A, then X",
+        "type": "standard",
+        "video": "/media/videos/characters/accel/accel-jump-attack.mp4",
+        "poster": "/media/videos/characters/accel/accel-jump-attack-poster.webp"
+      },
+      {
+        "name": "Jump Heavy Attack",
+        "input": "A, then B",
+        "type": "standard",
+        "video": "/media/videos/characters/accel/accel-jump-heavy-attack.mp4",
+        "poster": "/media/videos/characters/accel/accel-jump-heavy-attack-poster.webp"
+      }
+    ],
+    "specials": [
+      {
+        "name": "Power Change",
+        "kind": "Transform",
+        "input": "Collect 3 Power Stones",
+        "video": "/media/videos/characters/accel/accel-power-change.mp4",
+        "poster": "/media/videos/characters/accel/accel-power-change-poster.webp"
+      },
+      {
+        "name": "Beat Assault",
+        "kind": "Power Drive",
+        "input": "X",
+        "video": "/media/videos/characters/accel/accel-power-drive.mp4",
+        "poster": "/media/videos/characters/accel/accel-power-drive-poster.webp"
+      },
+      {
+        "name": "Beat Assault (air)",
+        "kind": "Power Drive",
+        "input": "A, then X",
+        "video": "/media/videos/characters/accel/accel-power-drive-air.mp4",
+        "poster": "/media/videos/characters/accel/accel-power-drive-air-poster.webp"
+      },
+      {
+        "name": "Crazy Revolver",
+        "kind": "Power Fusion 1",
+        "input": "L or X + A",
+        "video": "/media/videos/characters/accel/accel-power-fusion-1.mp4",
+        "poster": "/media/videos/characters/accel/accel-power-fusion-1-poster.webp"
+      },
+      {
+        "name": "Wild Buzzsaw",
+        "kind": "Power Fusion 2",
+        "input": "R or B + A",
+        "video": "/media/videos/characters/accel/accel-power-fusion-2.mp4",
+        "poster": "/media/videos/characters/accel/accel-power-fusion-2-poster.webp"
+      }
+    ],
+    "characteristics": {
+      "attack": {
+        "level": "medium",
+        "value": "25 per hit"
+      },
+      "toughness": {
+        "level": "high",
+        "value": "Takes 95%"
+      },
+      "speed": {
+        "level": "medium",
+        "value": "104%"
+      },
+      "jump": {
+        "level": "medium",
+        "value": "115%"
+      }
+    },
+    "favorites": [
+      {
+        "itemId": "item-gun",
+        "bonus": 50
+      },
+      {
+        "itemId": "item-bazooka",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-raygun",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-homingmissle",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-beamgun",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-powerfulbuster",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-flamethrower",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-machinegun",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-tranquilizergun",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-soapbubblegun",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-armgun",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-3wayshotgun",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-5wayshotgun",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-scooter",
+        "bonus": 20
+      }
+    ],
+    "slides": [
+      {
+        "src": "/media/characters/shots/accel-normal.webp",
+        "label": "Normal"
+      },
+      {
+        "src": "/media/characters/shots/accel-power.webp",
+        "label": "Transformed"
+      },
+      {
+        "src": "/media/characters/manual/accel-normal.webp",
+        "label": "Normal, manual art"
+      },
+      {
+        "src": "/media/characters/manual/accel-power.webp",
+        "label": "Transformed, manual art"
+      }
+    ],
+    "spins": [
+      {
+        "label": "Normal",
+        "still": "/media/characters/spin/accel-normal-still.webp",
+        "spin": "/media/characters/spin/accel-normal.webp",
+        "width": 360
+      },
+      {
+        "label": "Transformed",
+        "still": "/media/characters/spin/accel-power-still.webp",
+        "spin": "/media/characters/spin/accel-power.webp",
+        "width": 480
+      }
+    ],
+    "color": "hsl(314 82% 58%)",
+    "media": "/media/characters/small/accel-small-trans.png",
+    "portrait": "/media/characters/full/accel-full.png",
+    "availability": [
+      "dreamcast",
+      "PSP",
+      "Arcade"
+    ],
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast fighter 11",
+          "value": "first hit 25, damage taken x0.95, run 7.5 (transformed 12.0), jump 30.0 at gravity -1.2, 4 attacks in a string"
+        },
+        {
+          "source": "manual",
+          "locator": "Power Stone 2 US Dreamcast manual, fighter pages",
+          "value": "title, story, Power Drive and Power Fusion names"
+        }
+      ],
+      "notes": [
+        "The first-hit damage row was matched by its place in the fighter’s hit table; Checked in play: a first hit does this damage.",
+        "Attack inputs were checked in play."
+      ]
+    }
+  },
+  {
+    "id": "character-julia",
+    "name": "Julia",
+    "title": "Secret Grace",
+    "tagline": "A polite heiress with a wild side.",
+    "story": "Julia is the only daughter of the old Whitepearl family. Her parents hoped a Power Stone would calm her down. Instead she ran off with it, and came to her senses somewhere strange.",
+    "playstyle": "She floats on her umbrella and attacks from above. Her attack string is short, but she turns ferocious when she transforms.",
+    "keywords": [
+      "aerial",
+      "umbrellas",
+      "short attack string"
+    ],
+    "moveList": [
+      {
+        "name": "Light Attack",
+        "input": "X",
+        "type": "standard",
+        "video": "/media/videos/characters/julia/julia-light-attack-1.mp4",
+        "poster": "/media/videos/characters/julia/julia-light-attack-1-poster.webp"
+      },
+      {
+        "name": "Light Attack 2",
+        "input": "X × 2",
+        "type": "standard",
+        "video": "/media/videos/characters/julia/julia-light-attack-2.mp4",
+        "poster": "/media/videos/characters/julia/julia-light-attack-2-poster.webp"
+      },
+      {
+        "name": "Light Attack 3",
+        "input": "X × 3",
+        "type": "standard",
+        "video": "/media/videos/characters/julia/julia-light-attack-3.mp4",
+        "poster": "/media/videos/characters/julia/julia-light-attack-3-poster.webp"
+      },
+      {
+        "name": "Heavy Attack",
+        "input": "B, a step away",
+        "type": "standard",
+        "video": "/media/videos/characters/julia/julia-heavy-attack.mp4",
+        "poster": "/media/videos/characters/julia/julia-heavy-attack-poster.webp"
+      },
+      {
+        "name": "Light + Heavy Attack",
+        "input": "X, then B",
+        "type": "standard",
+        "video": "/media/videos/characters/julia/julia-light-heavy-attack.mp4",
+        "poster": "/media/videos/characters/julia/julia-light-heavy-attack-poster.webp"
+      },
+      {
+        "name": "Throw",
+        "input": "B up close, then X",
+        "type": "standard",
+        "video": "/media/videos/characters/julia/julia-throw.mp4",
+        "poster": "/media/videos/characters/julia/julia-throw-poster.webp"
+      },
+      {
+        "name": "Jump Attack",
+        "input": "A, then X",
+        "type": "standard",
+        "video": "/media/videos/characters/julia/julia-jump-attack.mp4",
+        "poster": "/media/videos/characters/julia/julia-jump-attack-poster.webp"
+      },
+      {
+        "name": "Jump Heavy Attack",
+        "input": "A, then B",
+        "type": "standard",
+        "video": "/media/videos/characters/julia/julia-jump-heavy-attack.mp4",
+        "poster": "/media/videos/characters/julia/julia-jump-heavy-attack-poster.webp"
+      }
+    ],
+    "specials": [
+      {
+        "name": "Power Change",
+        "kind": "Transform",
+        "input": "Collect 3 Power Stones",
+        "video": "/media/videos/characters/julia/julia-power-change.mp4",
+        "poster": "/media/videos/characters/julia/julia-power-change-poster.webp"
+      },
+      {
+        "name": "Slave of Love",
+        "kind": "Power Drive",
+        "input": "X",
+        "video": "/media/videos/characters/julia/julia-power-drive.mp4",
+        "poster": "/media/videos/characters/julia/julia-power-drive-poster.webp"
+      },
+      {
+        "name": "Slave of Love (air)",
+        "kind": "Power Drive",
+        "input": "A, then X",
+        "video": "/media/videos/characters/julia/julia-power-drive-air.mp4",
+        "poster": "/media/videos/characters/julia/julia-power-drive-air-poster.webp"
+      },
+      {
+        "name": "Queen’s Mischief",
+        "kind": "Power Fusion 1",
+        "input": "L or X + A",
+        "video": "/media/videos/characters/julia/julia-power-fusion-1.mp4",
+        "poster": "/media/videos/characters/julia/julia-power-fusion-1-poster.webp"
+      },
+      {
+        "name": "Merry-Go-Round",
+        "kind": "Power Fusion 2",
+        "input": "R or B + A",
+        "video": "/media/videos/characters/julia/julia-power-fusion-2.mp4",
+        "poster": "/media/videos/characters/julia/julia-power-fusion-2-poster.webp"
+      }
+    ],
+    "characteristics": {
+      "attack": {
+        "level": "medium",
+        "value": "21 per hit"
+      },
+      "toughness": {
+        "level": "low",
+        "value": "Takes 110%"
+      },
+      "speed": {
+        "level": "high",
+        "value": "107%"
+      },
+      "jump": {
+        "level": "medium",
+        "value": "109%"
+      }
+    },
+    "favorites": [
+      {
+        "itemId": "item-bigracket",
+        "bonus": 50
+      },
+      {
+        "itemId": "item-umbrella",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-deluxeumbrella",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-cheapumbrella",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-deluxetrident",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-panther",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-kitten",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-deluxespear",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-firedragon",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-icedragon",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-thunderdragon",
+        "bonus": 20
+      }
+    ],
+    "slides": [
+      {
+        "src": "/media/characters/shots/julia-normal.webp",
+        "label": "Normal"
+      },
+      {
+        "src": "/media/characters/shots/julia-power.webp",
+        "label": "Transformed"
+      },
+      {
+        "src": "/media/characters/manual/julia-normal.webp",
+        "label": "Normal, manual art"
+      },
+      {
+        "src": "/media/characters/manual/julia-power.webp",
+        "label": "Transformed, manual art"
+      }
+    ],
+    "spins": [
+      {
+        "label": "Normal",
+        "still": "/media/characters/spin/julia-normal-still.webp",
+        "spin": "/media/characters/spin/julia-normal.webp",
+        "width": 360
+      },
+      {
+        "label": "Transformed",
+        "still": "/media/characters/spin/julia-power-still.webp",
+        "spin": "/media/characters/spin/julia-power.webp",
+        "width": 480
+      }
+    ],
+    "color": "hsl(351 82% 58%)",
+    "media": "/media/characters/small/julia-small-trans.png",
+    "portrait": "/media/characters/full/julia-full.png",
+    "availability": [
+      "dreamcast",
+      "PSP",
+      "Arcade"
+    ],
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast fighter 10",
+          "value": "first hit 21, damage taken x1.1, run 7.7 (transformed 8.0), jump 28.0 at gravity -1.1, 3 attacks in a string"
+        },
+        {
+          "source": "manual",
+          "locator": "Power Stone 2 US Dreamcast manual, fighter pages",
+          "value": "title, story, Power Drive and Power Fusion names"
+        }
+      ],
+      "notes": [
+        "The first-hit damage row was matched by its place in the fighter’s hit table; Checked in play: a first hit does this damage.",
+        "Attack inputs were checked in play."
+      ]
+    }
+  },
+  {
+    "id": "character-pete",
+    "name": "Pete",
+    "title": "Invention Boy",
+    "tagline": "A toy brought to life by a Power Stone.",
+    "story": "Pete was a doll in a toy box until the Power Stone on his chest granted his owner’s wish. He dreams of surprising the world with his inventions, and flies off to do it.",
+    "playstyle": "Short reach, but quick attacks and a small body that’s hard to hit. He has four Power Fusions instead of two, and becomes very strong when he transforms.",
+    "keywords": [
+      "small",
+      "quick attacks",
+      "four Power Fusions"
+    ],
+    "moveList": [
+      {
+        "name": "Light Attack",
+        "input": "X",
+        "type": "standard",
+        "video": "/media/videos/characters/pete/pete-light-attack-1.mp4",
+        "poster": "/media/videos/characters/pete/pete-light-attack-1-poster.webp"
+      },
+      {
+        "name": "Light Attack 2",
+        "input": "X × 2",
+        "type": "standard",
+        "video": "/media/videos/characters/pete/pete-light-attack-2.mp4",
+        "poster": "/media/videos/characters/pete/pete-light-attack-2-poster.webp"
+      },
+      {
+        "name": "Light Attack 3",
+        "input": "X × 3",
+        "type": "standard",
+        "video": "/media/videos/characters/pete/pete-light-attack-3.mp4",
+        "poster": "/media/videos/characters/pete/pete-light-attack-3-poster.webp"
+      },
+      {
+        "name": "Light Attack 4",
+        "input": "X × 4",
+        "type": "standard",
+        "video": "/media/videos/characters/pete/pete-light-attack-4.mp4",
+        "poster": "/media/videos/characters/pete/pete-light-attack-4-poster.webp"
+      },
+      {
+        "name": "Heavy Attack",
+        "input": "B, a step away",
+        "type": "standard",
+        "video": "/media/videos/characters/pete/pete-heavy-attack.mp4",
+        "poster": "/media/videos/characters/pete/pete-heavy-attack-poster.webp"
+      },
+      {
+        "name": "Light + Heavy Attack",
+        "input": "X, then B",
+        "type": "standard",
+        "video": "/media/videos/characters/pete/pete-light-heavy-attack.mp4",
+        "poster": "/media/videos/characters/pete/pete-light-heavy-attack-poster.webp"
+      },
+      {
+        "name": "Throw",
+        "input": "B up close, then X",
+        "type": "standard",
+        "video": "/media/videos/characters/pete/pete-throw.mp4",
+        "poster": "/media/videos/characters/pete/pete-throw-poster.webp"
+      },
+      {
+        "name": "Jump Attack",
+        "input": "A, then X",
+        "type": "standard",
+        "video": "/media/videos/characters/pete/pete-jump-attack.mp4",
+        "poster": "/media/videos/characters/pete/pete-jump-attack-poster.webp"
+      },
+      {
+        "name": "Jump Heavy Attack",
+        "input": "A, then B",
+        "type": "standard",
+        "video": "/media/videos/characters/pete/pete-jump-heavy-attack.mp4",
+        "poster": "/media/videos/characters/pete/pete-jump-heavy-attack-poster.webp"
+      }
+    ],
+    "specials": [
+      {
+        "name": "Power Change",
+        "kind": "Transform",
+        "input": "Collect 3 Power Stones",
+        "video": "/media/videos/characters/pete/pete-power-change.mp4",
+        "poster": "/media/videos/characters/pete/pete-power-change-poster.webp"
+      },
+      {
+        "name": "Energy Shot",
+        "kind": "Power Drive",
+        "input": "X",
+        "video": "/media/videos/characters/pete/pete-power-drive.mp4",
+        "poster": "/media/videos/characters/pete/pete-power-drive-poster.webp"
+      },
+      {
+        "name": "Energy Shot (air)",
+        "kind": "Power Drive",
+        "input": "A, then X",
+        "video": "/media/videos/characters/pete/pete-power-drive-air.mp4",
+        "poster": "/media/videos/characters/pete/pete-power-drive-air-poster.webp"
+      },
+      {
+        "name": "Toy Parade",
+        "kind": "Power Fusion, ground",
+        "input": "L or X + A",
+        "video": "/media/videos/characters/pete/pete-power-fusion-1.mp4",
+        "poster": "/media/videos/characters/pete/pete-power-fusion-1-poster.webp"
+      },
+      {
+        "name": "Propeller Dream",
+        "kind": "Power Fusion, air",
+        "input": "L or X + A",
+        "video": "/media/videos/characters/pete/pete-power-fusion-1-air.mp4",
+        "poster": "/media/videos/characters/pete/pete-power-fusion-1-air-poster.webp"
+      },
+      {
+        "name": "Electric Sphere",
+        "kind": "Power Fusion, ground",
+        "input": "R or B + A",
+        "video": "/media/videos/characters/pete/pete-power-fusion-2.mp4",
+        "poster": "/media/videos/characters/pete/pete-power-fusion-2-poster.webp"
+      },
+      {
+        "name": "Electric Pillar",
+        "kind": "Power Fusion, air",
+        "input": "R or B + A",
+        "video": "/media/videos/characters/pete/pete-power-fusion-2-air.mp4",
+        "poster": "/media/videos/characters/pete/pete-power-fusion-2-air-poster.webp"
+      }
+    ],
+    "characteristics": {
+      "attack": {
+        "level": "low",
+        "value": "20 per hit"
+      },
+      "toughness": {
+        "level": "medium",
+        "value": "Takes 108%"
+      },
+      "speed": {
+        "level": "high",
+        "value": "106%"
+      },
+      "jump": {
+        "level": "high",
+        "value": "123%"
+      }
+    },
+    "favorites": [
+      {
+        "itemId": "item-toyhammer",
+        "bonus": 50
+      },
+      {
+        "itemId": "item-stickbomb",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-handgrenade",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-raygun",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-homingmissle",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-beamgun",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-powerfulbuster",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-pitfall",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-adhesivespray",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-medusa",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-petrifier",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-transparentizer",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-trumpet",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-beamsword",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-tranquilizergun",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-soapbubblegun",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-armgun",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-3wayshotgun",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-5wayshotgun",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-loudspeaker",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-scooter",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-fireworks",
+        "bonus": 10
+      }
+    ],
+    "slides": [
+      {
+        "src": "/media/characters/shots/pete-normal.webp",
+        "label": "Normal"
+      },
+      {
+        "src": "/media/characters/shots/pete-power.webp",
+        "label": "Transformed"
+      },
+      {
+        "src": "/media/characters/manual/pete-normal.webp",
+        "label": "Normal, manual art"
+      },
+      {
+        "src": "/media/characters/manual/pete-power.webp",
+        "label": "Transformed, manual art"
+      }
+    ],
+    "spins": [
+      {
+        "label": "Normal",
+        "still": "/media/characters/spin/pete-normal-still.webp",
+        "spin": "/media/characters/spin/pete-normal.webp",
+        "width": 360
+      },
+      {
+        "label": "Transformed",
+        "still": "/media/characters/spin/pete-power-still.webp",
+        "spin": "/media/characters/spin/pete-power.webp",
+        "width": 360
+      }
+    ],
+    "color": "hsl(28 82% 58%)",
+    "media": "/media/characters/small/pete-small-trans.png",
+    "portrait": "/media/characters/full/pete-full.png",
+    "availability": [
+      "dreamcast",
+      "PSP",
+      "Arcade"
+    ],
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast fighter 8",
+          "value": "first hit 20, damage taken x1.075, run 7.6 (transformed 6.6), jump 31.0 at gravity -1.2, 4 attacks in a string"
+        },
+        {
+          "source": "manual",
+          "locator": "Power Stone 2 US Dreamcast manual, fighter pages",
+          "value": "title, story, Power Drive and Power Fusion names"
+        }
+      ],
+      "notes": [
+        "The first-hit damage row was matched by its place in the fighter’s hit table; Checked in play: a first hit does this damage.",
+        "Attack inputs were checked in play."
+      ]
+    }
+  },
+  {
+    "id": "character-gourmand",
+    "name": "Gourmand",
+    "title": "Evil Chef",
+    "tagline": "A head chef who’ll do anything for rare food.",
+    "story": "Gourmand runs the kitchen on the airship Royal Heaven, where he secretly hunts rare delicacies. When the castle shakes the ship, he grabs his knife and pan and jumps across to see what’s on the menu.",
+    "playstyle": "His knife and frying pan give him the longest reach of all. He’s slow, but strong and tough to bring down.",
+    "keywords": [
+      "longest reach",
+      "tough",
+      "slow"
+    ],
+    "moveList": [
+      {
+        "name": "Light Attack",
+        "input": "X",
+        "type": "standard",
+        "video": "/media/videos/characters/gourmand/gourmand-light-attack-1.mp4",
+        "poster": "/media/videos/characters/gourmand/gourmand-light-attack-1-poster.webp"
+      },
+      {
+        "name": "Light Attack 2",
+        "input": "X × 2",
+        "type": "standard",
+        "video": "/media/videos/characters/gourmand/gourmand-light-attack-2.mp4",
+        "poster": "/media/videos/characters/gourmand/gourmand-light-attack-2-poster.webp"
+      },
+      {
+        "name": "Light Attack 3",
+        "input": "X × 3",
+        "type": "standard",
+        "video": "/media/videos/characters/gourmand/gourmand-light-attack-3.mp4",
+        "poster": "/media/videos/characters/gourmand/gourmand-light-attack-3-poster.webp"
+      },
+      {
+        "name": "Light Attack 4",
+        "input": "X × 4",
+        "type": "standard",
+        "video": "/media/videos/characters/gourmand/gourmand-light-attack-4.mp4",
+        "poster": "/media/videos/characters/gourmand/gourmand-light-attack-4-poster.webp"
+      },
+      {
+        "name": "Heavy Attack",
+        "input": "B, a step away",
+        "type": "standard",
+        "video": "/media/videos/characters/gourmand/gourmand-heavy-attack.mp4",
+        "poster": "/media/videos/characters/gourmand/gourmand-heavy-attack-poster.webp"
+      },
+      {
+        "name": "Light + Heavy Attack",
+        "input": "X, then B",
+        "type": "standard",
+        "video": "/media/videos/characters/gourmand/gourmand-light-heavy-attack.mp4",
+        "poster": "/media/videos/characters/gourmand/gourmand-light-heavy-attack-poster.webp"
+      },
+      {
+        "name": "Throw",
+        "input": "B up close, then X",
+        "type": "standard",
+        "video": "/media/videos/characters/gourmand/gourmand-throw.mp4",
+        "poster": "/media/videos/characters/gourmand/gourmand-throw-poster.webp"
+      },
+      {
+        "name": "Jump Attack",
+        "input": "A, then X",
+        "type": "standard",
+        "video": "/media/videos/characters/gourmand/gourmand-jump-attack.mp4",
+        "poster": "/media/videos/characters/gourmand/gourmand-jump-attack-poster.webp"
+      },
+      {
+        "name": "Jump Heavy Attack",
+        "input": "A, then B",
+        "type": "standard",
+        "video": "/media/videos/characters/gourmand/gourmand-jump-heavy-attack.mp4",
+        "poster": "/media/videos/characters/gourmand/gourmand-jump-heavy-attack-poster.webp"
+      }
+    ],
+    "specials": [
+      {
+        "name": "Power Change",
+        "kind": "Transform",
+        "input": "Collect 3 Power Stones",
+        "video": "/media/videos/characters/gourmand/gourmand-power-change.mp4",
+        "poster": "/media/videos/characters/gourmand/gourmand-power-change-poster.webp"
+      },
+      {
+        "name": "Fall Etansel",
+        "kind": "Power Drive",
+        "input": "X",
+        "video": "/media/videos/characters/gourmand/gourmand-power-drive.mp4",
+        "poster": "/media/videos/characters/gourmand/gourmand-power-drive-poster.webp"
+      },
+      {
+        "name": "Fall Etansel (air)",
+        "kind": "Power Drive",
+        "input": "A, then X",
+        "video": "/media/videos/characters/gourmand/gourmand-power-drive-air.mp4",
+        "poster": "/media/videos/characters/gourmand/gourmand-power-drive-air-poster.webp"
+      },
+      {
+        "name": "Chef du Franmu",
+        "kind": "Power Fusion 1",
+        "input": "L or X + A",
+        "video": "/media/videos/characters/gourmand/gourmand-power-fusion-1.mp4",
+        "poster": "/media/videos/characters/gourmand/gourmand-power-fusion-1-poster.webp"
+      },
+      {
+        "name": "Plat du Resistance",
+        "kind": "Power Fusion 2",
+        "input": "R or B + A",
+        "video": "/media/videos/characters/gourmand/gourmand-power-fusion-2.mp4",
+        "poster": "/media/videos/characters/gourmand/gourmand-power-fusion-2-poster.webp"
+      }
+    ],
+    "characteristics": {
+      "attack": {
+        "level": "high",
+        "value": "26 per hit"
+      },
+      "toughness": {
+        "level": "high",
+        "value": "Takes 88%"
+      },
+      "speed": {
+        "level": "low",
+        "value": "96%"
+      },
+      "jump": {
+        "level": "low",
+        "value": "96%"
+      }
+    },
+    "favorites": [
+      {
+        "itemId": "item-hammer",
+        "bonus": 50
+      },
+      {
+        "itemId": "item-toyhammer",
+        "bonus": 50
+      },
+      {
+        "itemId": "item-magicmallet",
+        "bonus": 50
+      },
+      {
+        "itemId": "item-frozentuna",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-gigantichammer",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-fork",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-spoon",
+        "bonus": 30
+      }
+    ],
+    "slides": [
+      {
+        "src": "/media/characters/shots/gourmand-normal.webp",
+        "label": "Normal"
+      },
+      {
+        "src": "/media/characters/shots/gourmand-power.webp",
+        "label": "Transformed"
+      },
+      {
+        "src": "/media/characters/manual/gourmand-normal.webp",
+        "label": "Normal, manual art"
+      },
+      {
+        "src": "/media/characters/manual/gourmand-power.webp",
+        "label": "Transformed, manual art"
+      }
+    ],
+    "spins": [
+      {
+        "label": "Normal",
+        "still": "/media/characters/spin/gourmand-normal-still.webp",
+        "spin": "/media/characters/spin/gourmand-normal.webp",
+        "width": 480
+      },
+      {
+        "label": "Transformed",
+        "still": "/media/characters/spin/gourmand-power-still.webp",
+        "spin": "/media/characters/spin/gourmand-power.webp",
+        "width": 480
+      }
+    ],
+    "color": "hsl(65 82% 58%)",
+    "media": "/media/characters/small/gourmand-small-trans.png",
+    "portrait": "/media/characters/full/gourmand-full.png",
+    "availability": [
+      "dreamcast",
+      "PSP",
+      "Arcade"
+    ],
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast fighter 9",
+          "value": "first hit 26, damage taken x0.875, run 6.9 (transformed 6.9), jump 27.5 at gravity -1.2, 4 attacks in a string"
+        },
+        {
+          "source": "manual",
+          "locator": "Power Stone 2 US Dreamcast manual, fighter pages",
+          "value": "title, story, Power Drive and Power Fusion names"
+        }
+      ],
+      "notes": [
+        "The first-hit damage row was matched by its place in the fighter’s hit table; Checked in play: a first hit does this damage.",
+        "Attack inputs were checked in play."
+      ]
+    }
+  },
+  {
+    "id": "character-pride",
+    "name": "Pride",
+    "title": null,
+    "tagline": "Falcon’s father, and a fighter in his own right.",
+    "story": "The Dreamcast manual keeps Pride a secret. He’s the father who told Falcon about the floating castle.",
+    "playstyle": "He hits harder than anyone except Gunrock, but takes more damage than most. His attack string is four hits long, like his son’s.",
+    "keywords": [
+      "hard hitter",
+      "fragile",
+      "unlockable"
+    ],
+    "moveList": [
+      {
+        "name": "Light Attack",
+        "input": "X",
+        "type": "standard",
+        "video": "/media/videos/characters/pride/pride-light-attack-1.mp4",
+        "poster": "/media/videos/characters/pride/pride-light-attack-1-poster.webp"
+      },
+      {
+        "name": "Light Attack 2",
+        "input": "X × 2",
+        "type": "standard",
+        "video": "/media/videos/characters/pride/pride-light-attack-2.mp4",
+        "poster": "/media/videos/characters/pride/pride-light-attack-2-poster.webp"
+      },
+      {
+        "name": "Light Attack 3",
+        "input": "X × 3",
+        "type": "standard",
+        "video": "/media/videos/characters/pride/pride-light-attack-3.mp4",
+        "poster": "/media/videos/characters/pride/pride-light-attack-3-poster.webp"
+      },
+      {
+        "name": "Light Attack 4",
+        "input": "X × 4",
+        "type": "standard",
+        "video": "/media/videos/characters/pride/pride-light-attack-4.mp4",
+        "poster": "/media/videos/characters/pride/pride-light-attack-4-poster.webp"
+      },
+      {
+        "name": "Heavy Attack",
+        "input": "B, a step away",
+        "type": "standard",
+        "video": "/media/videos/characters/pride/pride-heavy-attack.mp4",
+        "poster": "/media/videos/characters/pride/pride-heavy-attack-poster.webp"
+      },
+      {
+        "name": "Light + Heavy Attack",
+        "input": "X, then B",
+        "type": "standard",
+        "video": "/media/videos/characters/pride/pride-light-heavy-attack.mp4",
+        "poster": "/media/videos/characters/pride/pride-light-heavy-attack-poster.webp"
+      },
+      {
+        "name": "Throw",
+        "input": "B up close, then X",
+        "type": "standard",
+        "video": "/media/videos/characters/pride/pride-throw.mp4",
+        "poster": "/media/videos/characters/pride/pride-throw-poster.webp"
+      },
+      {
+        "name": "Jump Attack",
+        "input": "A, then X",
+        "type": "standard",
+        "video": "/media/videos/characters/pride/pride-jump-attack.mp4",
+        "poster": "/media/videos/characters/pride/pride-jump-attack-poster.webp"
+      },
+      {
+        "name": "Jump Heavy Attack",
+        "input": "A, then B",
+        "type": "standard",
+        "video": "/media/videos/characters/pride/pride-jump-heavy-attack.mp4",
+        "poster": "/media/videos/characters/pride/pride-jump-heavy-attack-poster.webp"
+      }
+    ],
+    "specials": [
+      {
+        "name": "Power Change",
+        "kind": "Transform",
+        "input": "Collect 3 Power Stones",
+        "video": "/media/videos/characters/pride/pride-power-change.mp4",
+        "poster": "/media/videos/characters/pride/pride-power-change-poster.webp"
+      },
+      {
+        "name": "Whirlwind",
+        "kind": "Power Drive",
+        "input": "X",
+        "video": "/media/videos/characters/pride/pride-power-drive.mp4",
+        "poster": "/media/videos/characters/pride/pride-power-drive-poster.webp"
+      },
+      {
+        "name": "Whirlwind (air)",
+        "kind": "Power Drive",
+        "input": "A, then X",
+        "video": "/media/videos/characters/pride/pride-power-drive-air.mp4",
+        "poster": "/media/videos/characters/pride/pride-power-drive-air-poster.webp"
+      },
+      {
+        "name": "Whirlwind Uppercut",
+        "kind": "Power Fusion 1",
+        "input": "L or X + A",
+        "video": "/media/videos/characters/pride/pride-power-fusion-1.mp4",
+        "poster": "/media/videos/characters/pride/pride-power-fusion-1-poster.webp"
+      },
+      {
+        "name": "Power Rocket",
+        "kind": "Power Fusion 2",
+        "input": "R or B + A",
+        "video": "/media/videos/characters/pride/pride-power-fusion-2.mp4",
+        "poster": "/media/videos/characters/pride/pride-power-fusion-2-poster.webp"
+      }
+    ],
+    "characteristics": {
+      "attack": {
+        "level": "high",
+        "value": "30 per hit"
+      },
+      "toughness": {
+        "level": "low",
+        "value": "Takes 113%"
+      },
+      "speed": {
+        "level": "medium",
+        "value": "100%"
+      },
+      "jump": {
+        "level": "low",
+        "value": "96%"
+      }
+    },
+    "favorites": [
+      {
+        "itemId": "item-magmalance",
+        "bonus": 20
+      }
+    ],
+    "slides": [
+      {
+        "src": "/media/characters/shots/pride-normal.webp",
+        "label": "Normal"
+      },
+      {
+        "src": "/media/characters/shots/pride-power.webp",
+        "label": "Transformed"
+      }
+    ],
+    "spins": [
+      {
+        "label": "Normal",
+        "still": "/media/characters/spin/pride-normal-still.webp",
+        "spin": "/media/characters/spin/pride-normal.webp",
+        "width": 480
+      },
+      {
+        "label": "Transformed",
+        "still": "/media/characters/spin/pride-power-still.webp",
+        "spin": "/media/characters/spin/pride-power.webp",
+        "width": 480
+      }
+    ],
+    "color": "hsl(102 82% 58%)",
+    "media": "/media/characters/chips/pride-chip.png",
+    "portrait": "/media/characters/full/pride-full.png",
+    "availability": [
+      "dreamcast",
+      "PSP",
+      "Arcade"
+    ],
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast fighter 15",
+          "value": "first hit 30, damage taken x1.125, run 7.2 (transformed 7.2), jump 27.5 at gravity -1.2, 4 attacks in a string"
+        },
+        {
+          "source": "guide",
+          "locator": "Billy Lee Black, Power Stone 2 Character Strategies v2",
+          "value": "names and inputs of the transformed moves"
+        }
+      ],
+      "notes": [
+        "The manual leaves this fighter out. Transformed move names come from a player-written guide.",
+        "The first-hit damage row was matched by its place in the fighter’s hit table; Checked in play: a first hit does this damage.",
+        "Attack inputs were checked in play."
+      ]
+    }
+  },
+  {
+    "id": "character-mel",
+    "name": "Mel",
+    "title": null,
+    "tagline": "The clerk of the Item Shop.",
+    "story": "Mel sells, buys, and mixes items for every adventurer who visits her shop. Unlock her and she joins the fight herself.",
+    "playstyle": "Her hits are the lightest and she takes the most damage, but she gets extra damage from about two-thirds of the items in the game. She gains a double jump when she transforms.",
+    "keywords": [
+      "item expert",
+      "fragile",
+      "unlockable"
+    ],
+    "moveList": [
+      {
+        "name": "Light Attack",
+        "input": "X",
+        "type": "standard",
+        "video": "/media/videos/characters/mel/mel-light-attack-1.mp4",
+        "poster": "/media/videos/characters/mel/mel-light-attack-1-poster.webp"
+      },
+      {
+        "name": "Light Attack 2",
+        "input": "X × 2",
+        "type": "standard",
+        "video": "/media/videos/characters/mel/mel-light-attack-2.mp4",
+        "poster": "/media/videos/characters/mel/mel-light-attack-2-poster.webp"
+      },
+      {
+        "name": "Light Attack 3",
+        "input": "X × 3",
+        "type": "standard",
+        "video": "/media/videos/characters/mel/mel-light-attack-3.mp4",
+        "poster": "/media/videos/characters/mel/mel-light-attack-3-poster.webp"
+      },
+      {
+        "name": "Heavy Attack",
+        "input": "B, a step away",
+        "type": "standard",
+        "video": "/media/videos/characters/mel/mel-heavy-attack.mp4",
+        "poster": "/media/videos/characters/mel/mel-heavy-attack-poster.webp"
+      },
+      {
+        "name": "Light + Heavy Attack",
+        "input": "X, then B",
+        "type": "standard",
+        "video": "/media/videos/characters/mel/mel-light-heavy-attack.mp4",
+        "poster": "/media/videos/characters/mel/mel-light-heavy-attack-poster.webp"
+      },
+      {
+        "name": "Throw",
+        "input": "B up close, then X",
+        "type": "standard",
+        "video": "/media/videos/characters/mel/mel-throw.mp4",
+        "poster": "/media/videos/characters/mel/mel-throw-poster.webp"
+      },
+      {
+        "name": "Jump Attack",
+        "input": "A, then X",
+        "type": "standard",
+        "video": "/media/videos/characters/mel/mel-jump-attack.mp4",
+        "poster": "/media/videos/characters/mel/mel-jump-attack-poster.webp"
+      },
+      {
+        "name": "Jump Heavy Attack",
+        "input": "A, then B",
+        "type": "standard",
+        "video": "/media/videos/characters/mel/mel-jump-heavy-attack.mp4",
+        "poster": "/media/videos/characters/mel/mel-jump-heavy-attack-poster.webp"
+      },
+      {
+        "name": "Double Jump (transformed)",
+        "input": "A, then A",
+        "type": "unique",
+        "video": "/media/videos/characters/mel/mel-double-jump.mp4",
+        "poster": "/media/videos/characters/mel/mel-double-jump-poster.webp"
+      }
+    ],
+    "specials": [
+      {
+        "name": "Power Change",
+        "kind": "Transform",
+        "input": "Collect 3 Power Stones",
+        "video": "/media/videos/characters/mel/mel-power-change.mp4",
+        "poster": "/media/videos/characters/mel/mel-power-change-poster.webp"
+      },
+      {
+        "name": "House of Cards",
+        "kind": "Power Drive",
+        "input": "X",
+        "video": "/media/videos/characters/mel/mel-power-drive.mp4",
+        "poster": "/media/videos/characters/mel/mel-power-drive-poster.webp"
+      },
+      {
+        "name": "House of Cards (air)",
+        "kind": "Power Drive",
+        "input": "A, then X",
+        "video": "/media/videos/characters/mel/mel-power-drive-air.mp4",
+        "poster": "/media/videos/characters/mel/mel-power-drive-air-poster.webp"
+      },
+      {
+        "name": "Coin Blast",
+        "kind": "Power Fusion 1",
+        "input": "L or X + A",
+        "video": "/media/videos/characters/mel/mel-power-fusion-1.mp4",
+        "poster": "/media/videos/characters/mel/mel-power-fusion-1-poster.webp"
+      },
+      {
+        "name": "Money Bag Rain",
+        "kind": "Power Fusion 2",
+        "input": "R or B + A",
+        "video": "/media/videos/characters/mel/mel-power-fusion-2.mp4",
+        "poster": "/media/videos/characters/mel/mel-power-fusion-2-poster.webp"
+      }
+    ],
+    "characteristics": {
+      "attack": {
+        "level": "low",
+        "value": "17 per hit"
+      },
+      "toughness": {
+        "level": "low",
+        "value": "Takes 120%"
+      },
+      "speed": {
+        "level": "medium",
+        "value": "104%"
+      },
+      "jump": {
+        "level": "medium",
+        "value": "109%"
+      }
+    },
+    "favorites": [
+      {
+        "itemId": "item-gun",
+        "bonus": 50
+      },
+      {
+        "itemId": "item-hammer",
+        "bonus": 50
+      },
+      {
+        "itemId": "item-smallbomb",
+        "bonus": 50
+      },
+      {
+        "itemId": "item-firebottle",
+        "bonus": 50
+      },
+      {
+        "itemId": "item-toyhammer",
+        "bonus": 50
+      },
+      {
+        "itemId": "item-pickaxe",
+        "bonus": 50
+      },
+      {
+        "itemId": "item-magicmallet",
+        "bonus": 50
+      },
+      {
+        "itemId": "item-bigracket",
+        "bonus": 50
+      },
+      {
+        "itemId": "item-metallicbat",
+        "bonus": 50
+      },
+      {
+        "itemId": "item-thumbtack",
+        "bonus": 50
+      },
+      {
+        "itemId": "item-sword",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-powersword",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-ironpipe",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-flamesword",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-icesword",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-thundersword",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-swordoflegend",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-frozentuna",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-battlefieldaxe",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-victoryaxe",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-lumberjacksaxe",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-stickbomb",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-handgrenade",
+        "bonus": 40
+      },
+      {
+        "itemId": "item-bazooka",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-mediumbomb",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-largebomb",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-raygun",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-umbrella",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-deluxeumbrella",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-cheapumbrella",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-gigantichammer",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-homingmissle",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-beamgun",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-powerfulbuster",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-heroaxe",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-trident",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-deluxetrident",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-fork",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-legtrap",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-bambooshoot",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-pitfall",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-flamerod",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-icerod",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-thunderrod",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-magicrod",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-mysticrod",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-weirdrod",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-adhesivespray",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-medusa",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-petrifier",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-transparentizer",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-trumpet",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-devilsickle",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-morningstar",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-skateboard",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-panther",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-adultmagazine",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-spoon",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-beamsword",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-powerstonemagazine",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-kitten",
+        "bonus": 30
+      },
+      {
+        "itemId": "item-flamethrower",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-machinegun",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-magicstick",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-tranquilizergun",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-soapbubblegun",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-firecracker",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-spear",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-deluxespear",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-armgun",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-3wayshotgun",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-5wayshotgun",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-loudspeaker",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-inlineskate",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-scooter",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-firedragon",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-icedragon",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-thunderdragon",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-harisen",
+        "bonus": 20
+      },
+      {
+        "itemId": "item-dragonslayersword",
+        "bonus": 10
+      },
+      {
+        "itemId": "item-meteor",
+        "bonus": 10
+      },
+      {
+        "itemId": "item-beehive",
+        "bonus": 10
+      }
+    ],
+    "slides": [
+      {
+        "src": "/media/characters/shots/mel-normal.webp",
+        "label": "Normal"
+      },
+      {
+        "src": "/media/characters/shots/mel-power.webp",
+        "label": "Transformed"
+      }
+    ],
+    "spins": [
+      {
+        "label": "Normal",
+        "still": "/media/characters/spin/mel-normal-still.webp",
+        "spin": "/media/characters/spin/mel-normal.webp",
+        "width": 360
+      },
+      {
+        "label": "Transformed",
+        "still": "/media/characters/spin/mel-power-still.webp",
+        "spin": "/media/characters/spin/mel-power.webp",
+        "width": 480
+      }
+    ],
+    "color": "hsl(139 82% 58%)",
+    "media": "/media/characters/chips/mel-chip.png",
+    "portrait": "/media/characters/full/mel-full.png",
+    "availability": [
+      "dreamcast",
+      "PSP",
+      "Arcade"
+    ],
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast fighter 14",
+          "value": "first hit 17, damage taken x1.2, run 7.5 (transformed 7.5), jump 28.0 at gravity -1.1, 3 attacks in a string"
+        },
+        {
+          "source": "guide",
+          "locator": "Billy Lee Black, Power Stone 2 Character Strategies v2",
+          "value": "names and inputs of the transformed moves"
+        }
+      ],
+      "notes": [
+        "The manual leaves this fighter out. Transformed move names come from a player-written guide.",
+        "The first-hit damage row was matched by its place in the fighter’s hit table; Checked in play: a first hit does this damage.",
+        "Attack inputs were checked in play."
+      ]
+    }
+  },
+  {
+    "id": "character-kraken",
+    "name": "Kraken",
+    "title": null,
+    "tagline": "A pirate from the first Power Stone.",
+    "story": "Kraken returns from the first Power Stone. In Power Stone 2, you can play as him only in the PSP version.",
+    "playstyle": "His stats and moves aren’t confirmed yet. The Dreamcast game doesn’t include him as a playable fighter.",
+    "keywords": [
+      "PSP exclusive",
+      "unlockable"
+    ],
+    "moveList": [],
+    "specials": [],
+    "characteristics": null,
+    "favorites": [],
+    "slides": [],
+    "spins": null,
+    "color": "hsl(190 82% 46%)",
+    "media": "/media/characters/chips/kraken-chip.png",
+    "portrait": "/media/characters/full/kraken-full.png",
+    "availability": [
+      "PSP"
+    ],
+    "provenance": {
+      "verification": "ambiguous",
+      "evidence": [],
+      "notes": [
+        "Playable only on PSP, so the Dreamcast program and manual can’t confirm stats or moves."
+      ]
+    }
+  },
+  {
+    "id": "character-valgas",
+    "name": "Valgas",
+    "title": null,
+    "tagline": "A boss from the first Power Stone.",
+    "story": "General Valgas returns from the first Power Stone. In Power Stone 2, you can play as him only in the PSP version.",
+    "playstyle": "His stats and moves aren’t confirmed yet. The Dreamcast game doesn’t include him as a playable fighter.",
+    "keywords": [
+      "PSP exclusive",
+      "unlockable"
+    ],
+    "moveList": [],
+    "specials": [],
+    "characteristics": null,
+    "favorites": [],
+    "slides": [],
+    "spins": null,
+    "color": "hsl(227 82% 52%)",
+    "media": "/media/characters/chips/valgas-chip.png",
+    "portrait": "/media/characters/full/valgas-full.png",
+    "availability": [
+      "PSP"
+    ],
+    "provenance": {
+      "verification": "ambiguous",
+      "evidence": [],
+      "notes": [
+        "Playable only on PSP, so the Dreamcast program and manual can’t confirm stats or moves."
+      ]
+    }
+  }
+]

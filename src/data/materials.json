@@ -1,0 +1,829 @@
+[
+  {
+    "id": "material-flame",
+    "machineId": "flame",
+    "number": "01",
+    "name": "Flame Element",
+    "type": "element",
+    "spreadsheetName": "Fire Material",
+    "rarity": "Common",
+    "media": "/media/materials/01-flame-element.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "materials.flame",
+          "value": "Flame Element"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Materials!row 2",
+          "value": "Fire Material"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 128",
+          "value": "Flame Element"
+        }
+      ],
+      "notes": [
+        "Items.xlsx calls this \"Fire Material\"."
+      ]
+    },
+    "effect": "Makes fire items, such as guns.",
+    "buyPrice": 10000,
+    "sellPrice": 800,
+    "aliases": [
+      "Fire Material"
+    ]
+  },
+  {
+    "id": "material-ice",
+    "machineId": "ice",
+    "number": "02",
+    "name": "Ice Element",
+    "type": "element",
+    "spreadsheetName": "Water Material",
+    "rarity": "Common",
+    "media": "/media/materials/02-ice-element.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "materials.ice",
+          "value": "Ice Element"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Materials!row 3",
+          "value": "Water Material"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 129",
+          "value": "Ice Element"
+        }
+      ],
+      "notes": [
+        "Items.xlsx calls this \"Water Material\"."
+      ]
+    },
+    "effect": "Makes ice items, such as the Ice Rod.",
+    "buyPrice": 10000,
+    "sellPrice": 800,
+    "aliases": [
+      "Water Material"
+    ]
+  },
+  {
+    "id": "material-thunder",
+    "machineId": "thunder",
+    "number": "03",
+    "name": "Thunder Element",
+    "type": "element",
+    "spreadsheetName": "Electricity Material",
+    "rarity": "Common",
+    "media": "/media/materials/03-thunder-element.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "materials.thunder",
+          "value": "Thunder Element"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Materials!row 4",
+          "value": "Electricity Material"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 130",
+          "value": "Thunder Element"
+        }
+      ],
+      "notes": [
+        "Items.xlsx calls this \"Electricity Material\"."
+      ]
+    },
+    "effect": "Makes electric items.",
+    "buyPrice": 10000,
+    "sellPrice": 800,
+    "aliases": [
+      "Electricity Material"
+    ]
+  },
+  {
+    "id": "material-light",
+    "machineId": "light",
+    "number": "04",
+    "name": "Light Element",
+    "type": "element",
+    "spreadsheetName": "Light Material",
+    "rarity": "Common",
+    "media": "/media/materials/04-light-element.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "materials.light",
+          "value": "Light Element"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Materials!row 5",
+          "value": "Light Material"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 131",
+          "value": "Light Element"
+        }
+      ],
+      "notes": [
+        "Items.xlsx calls this \"Light Material\"."
+      ]
+    },
+    "effect": "Adds light energy to a mix.",
+    "buyPrice": 10000,
+    "sellPrice": 800,
+    "aliases": [
+      "Light Material"
+    ]
+  },
+  {
+    "id": "material-magic",
+    "machineId": "magic",
+    "number": "05",
+    "name": "Magic Element",
+    "type": "element",
+    "spreadsheetName": "Magic Material",
+    "rarity": "Common",
+    "media": "/media/materials/05-magic-element.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "materials.magic",
+          "value": "Magic Element"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Materials!row 6",
+          "value": "Magic Material"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 140",
+          "value": "Magic Element"
+        }
+      ],
+      "notes": [
+        "Items.xlsx calls this \"Magic Material\"."
+      ]
+    },
+    "effect": "Adds magic power to a mix.",
+    "buyPrice": 10000,
+    "sellPrice": 800,
+    "aliases": [
+      "Magic Material"
+    ]
+  },
+  {
+    "id": "material-trap",
+    "machineId": "trap",
+    "number": "06",
+    "name": "Trap Element",
+    "type": "element",
+    "spreadsheetName": "Trap Material",
+    "rarity": "Common",
+    "media": "/media/materials/06-trap-element.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "materials.trap",
+          "value": "Trap Element"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Materials!row 7",
+          "value": "Trap Material"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 138",
+          "value": "Trap Element"
+        }
+      ],
+      "notes": [
+        "Items.xlsx calls this \"Trap Material\"."
+      ]
+    },
+    "effect": "Makes traps.",
+    "buyPrice": 10000,
+    "sellPrice": 800,
+    "aliases": [
+      "Trap Material"
+    ]
+  },
+  {
+    "id": "material-oil",
+    "machineId": "oil",
+    "number": "07",
+    "name": "Oil",
+    "type": "basic",
+    "spreadsheetName": "Oil",
+    "rarity": "Common",
+    "media": "/media/materials/07-oil.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "materials.oil",
+          "value": "Oil"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Materials!row 8",
+          "value": "Oil"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 132",
+          "value": "Oil"
+        }
+      ],
+      "notes": []
+    },
+    "effect": "Works as fuel or medicine.",
+    "buyPrice": 10000,
+    "sellPrice": 800,
+    "aliases": []
+  },
+  {
+    "id": "material-chemical",
+    "machineId": "chemical",
+    "number": "08",
+    "name": "Chemical",
+    "type": "basic",
+    "spreadsheetName": "Medicine",
+    "rarity": "Common",
+    "media": "/media/materials/08-chemical.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "materials.chemical",
+          "value": "Chemical"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Materials!row 9",
+          "value": "Medicine"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 133",
+          "value": "Chemical"
+        }
+      ],
+      "notes": [
+        "Items.xlsx calls this \"Medicine\"."
+      ]
+    },
+    "effect": "A cure-all medicine that also works in mixes.",
+    "buyPrice": 10000,
+    "sellPrice": 800,
+    "aliases": [
+      "Medicine"
+    ]
+  },
+  {
+    "id": "material-cartwheel",
+    "machineId": "cartwheel",
+    "number": "09",
+    "name": "Cartwheel",
+    "type": "basic",
+    "spreadsheetName": "Wheel",
+    "rarity": "Common",
+    "media": "/media/materials/09-cartwheel.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "materials.cartwheel",
+          "value": "Cartwheel"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Materials!row 10",
+          "value": "Wheel"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 134",
+          "value": "Cartwheel"
+        }
+      ],
+      "notes": [
+        "Items.xlsx calls this \"Wheel\"."
+      ]
+    },
+    "effect": "A wheel from an old-fashioned cart.",
+    "buyPrice": 10000,
+    "sellPrice": 800,
+    "aliases": [
+      "Wheel"
+    ]
+  },
+  {
+    "id": "material-wood",
+    "machineId": "wood",
+    "number": "10",
+    "name": "Wood",
+    "type": "basic",
+    "spreadsheetName": "Wood Material",
+    "rarity": "Common",
+    "media": "/media/materials/10-wood.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "materials.wood",
+          "value": "Wood"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Materials!row 11",
+          "value": "Wood Material"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 135",
+          "value": "Wood"
+        }
+      ],
+      "notes": [
+        "Items.xlsx calls this \"Wood Material\"."
+      ]
+    },
+    "effect": "Wood from Ryoma’s hometown.",
+    "buyPrice": 10000,
+    "sellPrice": 800,
+    "aliases": [
+      "Wood Material"
+    ]
+  },
+  {
+    "id": "material-cloth",
+    "machineId": "cloth",
+    "number": "11",
+    "name": "Cloth",
+    "type": "basic",
+    "spreadsheetName": "Cloth",
+    "rarity": "Common",
+    "media": "/media/materials/11-cloth.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "materials.cloth",
+          "value": "Cloth"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Materials!row 12",
+          "value": "Cloth"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 136",
+          "value": "Cloth"
+        }
+      ],
+      "notes": []
+    },
+    "effect": "Cloth made from expensive thread.",
+    "buyPrice": 10000,
+    "sellPrice": 800,
+    "aliases": []
+  },
+  {
+    "id": "material-gunpowder",
+    "machineId": "gunpowder",
+    "number": "12",
+    "name": "Gunpowder",
+    "type": "basic",
+    "spreadsheetName": "Gunpowder",
+    "rarity": "Common",
+    "media": "/media/materials/12-gunpowder.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "materials.gunpowder",
+          "value": "Gunpowder"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Materials!row 13",
+          "value": "Gunpowder"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 139",
+          "value": "Gunpowder"
+        }
+      ],
+      "notes": []
+    },
+    "effect": "Helps create bombs.",
+    "buyPrice": 10000,
+    "sellPrice": 800,
+    "aliases": []
+  },
+  {
+    "id": "material-gold",
+    "machineId": "gold",
+    "number": "13",
+    "name": "Gold",
+    "type": "basic",
+    "spreadsheetName": "Gold",
+    "rarity": "Common",
+    "media": "/media/materials/13-gold.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "materials.gold",
+          "value": "Gold"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Materials!row 14",
+          "value": "Gold"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 141",
+          "value": "Gold"
+        }
+      ],
+      "notes": []
+    },
+    "effect": "Used by item smiths to make more valuable goods.",
+    "buyPrice": 10000,
+    "sellPrice": 800,
+    "aliases": []
+  },
+  {
+    "id": "material-iron",
+    "machineId": "iron",
+    "number": "14",
+    "name": "Iron",
+    "type": "basic",
+    "spreadsheetName": "Iron",
+    "rarity": "Common",
+    "media": "/media/materials/14-iron.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "materials.iron",
+          "value": "Iron"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Materials!row 15",
+          "value": "Iron"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 142",
+          "value": "Iron"
+        }
+      ],
+      "notes": []
+    },
+    "effect": "The item smith’s basic material.",
+    "buyPrice": 10000,
+    "sellPrice": 800,
+    "aliases": []
+  },
+  {
+    "id": "material-scrap",
+    "machineId": "scrap",
+    "number": "15",
+    "name": "Scrap",
+    "type": "misc",
+    "spreadsheetName": "Scrap",
+    "rarity": "Common",
+    "media": "/media/materials/15-scrap.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "materials.scrap",
+          "value": "Scrap"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Materials!row 16",
+          "value": "Scrap"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 137",
+          "value": "Scrap"
+        }
+      ],
+      "notes": []
+    },
+    "effect": "Odds and ends of other materials.",
+    "buyPrice": 10000,
+    "sellPrice": 800,
+    "aliases": []
+  },
+  {
+    "id": "material-firedragon",
+    "machineId": "firedragon",
+    "number": "16",
+    "name": "Fire Dragon Element",
+    "type": "dragon element",
+    "spreadsheetName": "Fire Dragon Extract",
+    "rarity": "Rare",
+    "media": "/media/materials/16-firedragon-element.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "materials.firedragon",
+          "value": "Fire Dragon Element"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Materials!row 17",
+          "value": "Fire Dragon Extract"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 143",
+          "value": "Fire Dragon Element"
+        }
+      ],
+      "notes": [
+        "Items.xlsx calls this \"Fire Dragon Extract\"."
+      ]
+    },
+    "effect": "A treasured Dragon Card tied to the Fire Dragon.",
+    "buyPrice": 400000,
+    "sellPrice": 50000,
+    "aliases": [
+      "Fire Dragon Extract"
+    ]
+  },
+  {
+    "id": "material-icedragon",
+    "machineId": "icedragon",
+    "number": "17",
+    "name": "Ice Dragon Element",
+    "type": "dragon element",
+    "spreadsheetName": "Ice Dragon Extract",
+    "rarity": "Rare",
+    "media": "/media/materials/17-icedragon-element.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "materials.icedragon",
+          "value": "Ice Dragon Element"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Materials!row 18",
+          "value": "Ice Dragon Extract"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 144",
+          "value": "Ice Dragon Element"
+        }
+      ],
+      "notes": [
+        "Items.xlsx calls this \"Ice Dragon Extract\"."
+      ]
+    },
+    "effect": "A Dragon Card found in the northern sea.",
+    "buyPrice": 500000,
+    "sellPrice": 60000,
+    "aliases": [
+      "Ice Dragon Extract"
+    ]
+  },
+  {
+    "id": "material-thunderdragon",
+    "machineId": "thunderdragon",
+    "number": "18",
+    "name": "Thunder Dragon Element",
+    "type": "dragon element",
+    "spreadsheetName": "Sand Dragon Extract",
+    "rarity": "Rare",
+    "media": "/media/materials/18-thunderdragon-element.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "materials.thunderdragon",
+          "value": "Thunder Dragon Element"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Materials!row 19",
+          "value": "Sand Dragon Extract"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 145",
+          "value": "Thunder Dragon Element"
+        }
+      ],
+      "notes": [
+        "Items.xlsx calls this \"Sand Dragon Extract\"."
+      ]
+    },
+    "effect": "A Dragon Card soaked in a holy dragon’s tears.",
+    "buyPrice": 600000,
+    "sellPrice": 70000,
+    "aliases": [
+      "Sand Dragon Extract"
+    ]
+  },
+  {
+    "id": "material-driverslicense",
+    "machineId": "driverslicense",
+    "number": "19",
+    "name": "Driver's License",
+    "type": "misc",
+    "spreadsheetName": "Driver's License",
+    "rarity": "Rare",
+    "media": "/media/materials/19-driverslicense.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "materials.driverslicence",
+          "value": "Drivers Licence"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Materials!row 20",
+          "value": "Driver's License"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 146",
+          "value": "Driver's License"
+        }
+      ],
+      "notes": []
+    },
+    "effect": "You need this to drive legally.",
+    "buyPrice": 300000,
+    "sellPrice": 20000,
+    "aliases": []
+  },
+  {
+    "id": "material-angelring",
+    "machineId": "angelring",
+    "number": "20",
+    "name": "Angel Ring",
+    "type": "misc",
+    "spreadsheetName": "Circle of Angels",
+    "rarity": "Rare",
+    "media": "/media/materials/20-angelring.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "materials.angelring",
+          "value": "Angel Ring"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Materials!row 21",
+          "value": "Circle of Angels"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 147",
+          "value": "Angel Ring"
+        }
+      ],
+      "notes": [
+        "Items.xlsx calls this \"Circle of Angels\"."
+      ]
+    },
+    "effect": "You can’t be an angel without one.",
+    "buyPrice": 600000,
+    "sellPrice": 35000,
+    "aliases": [
+      "Circle of Angels"
+    ]
+  },
+  {
+    "id": "material-elementofthebrave",
+    "machineId": "elementofthebrave",
+    "number": "21",
+    "name": "Emblem of the Brave",
+    "type": "misc",
+    "spreadsheetName": "Proof of a Hero",
+    "rarity": "Rare",
+    "media": "/media/materials/21-elementofthebrave.webp",
+    "provenance": {
+      "verification": "conflicting",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "materials.emblemofthebrave",
+          "value": "Emblem of the Brave"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Materials!row 22",
+          "value": "Proof of a Hero"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 148",
+          "value": "Emblem of the Brave"
+        }
+      ],
+      "notes": [
+        "Items.xlsx calls this \"Proof of a Hero\"."
+      ]
+    },
+    "effect": "Only a true hero can wear it.",
+    "buyPrice": 900000,
+    "sellPrice": 50000,
+    "aliases": [
+      "Element of the Brave",
+      "Proof of a Hero"
+    ]
+  },
+  {
+    "id": "material-bookoflegend",
+    "machineId": "bookoflegend",
+    "number": "22",
+    "name": "Book of Legend",
+    "type": "misc",
+    "spreadsheetName": "Book of Legend",
+    "rarity": "Rare",
+    "media": "/media/materials/22-bookoflegend.webp",
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "gameItems.json",
+          "locator": "materials.bookoflegend",
+          "value": "Book of Legend"
+        },
+        {
+          "source": "Items.xlsx",
+          "locator": "Materials!row 23",
+          "value": "Book of Legend"
+        },
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 149",
+          "value": "Book of Legend"
+        }
+      ],
+      "notes": []
+    },
+    "effect": "A book of legends from around the world.",
+    "buyPrice": 700000,
+    "sellPrice": 75000,
+    "aliases": []
+  }
+]

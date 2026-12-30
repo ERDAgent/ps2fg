@@ -1,0 +1,841 @@
+[
+  {
+    "id": "level-blue-sky-area",
+    "name": "Blue Sky Area",
+    "description": "The match starts on the deck of a flying airship, follows it out of the sky, and ends in ancient ruins above the clouds.",
+    "media": "/media/levels/blue-sky/cover.webp",
+    "slides": [
+      "/media/levels/blue-sky/cover.webp",
+      "/media/levels/blue-sky/deck.webp",
+      "/media/levels/blue-sky/skydive.webp",
+      "/media/levels/blue-sky/ruins.webp"
+    ],
+    "stageCount": 3,
+    "modes": [
+      "PVP",
+      "PVE"
+    ],
+    "players": "Up to 4 fighters",
+    "unlock": "Available from the start",
+    "parts": [
+      {
+        "name": "Airship deck",
+        "length": "About 75 seconds",
+        "picture": "/media/levels/blue-sky/deck.webp",
+        "summary": "You fight on the deck and both wings of an airship. After about 35 seconds, bombs hit the left wing and it breaks off. The right wing follows about 20 seconds later, and then the whole ship tips over and drops everyone.",
+        "clips": [
+          {
+            "name": "The left wing breaks off",
+            "caption": "Bombs hit first, so there’s time to run for the deck.",
+            "video": "/media/videos/levels/blue-sky/wings.mp4",
+            "poster": "/media/videos/levels/blue-sky/wings-poster.webp"
+          },
+          {
+            "name": "Fire the deck guns",
+            "caption": "There are three: one on each side and one at the front.",
+            "video": "/media/videos/levels/blue-sky/guns.mp4",
+            "poster": "/media/videos/levels/blue-sky/guns-poster.webp"
+          },
+          {
+            "name": "The ship goes down",
+            "caption": "Everyone falls, whatever they’re doing.",
+            "video": "/media/videos/levels/blue-sky/crash.mp4",
+            "poster": "/media/videos/levels/blue-sky/crash-poster.webp"
+          }
+        ],
+        "tips": [
+          "Press B at a gun turret to climb in, X to fire, and the stick to aim. All three guns are still there after the wings are gone.",
+          "“GO” arrows warn you before a wing falls. If you’re still on it, you lose about 4% of your health and drop back in on the deck.",
+          "Press B to lift the crates at the back of the deck, then throw them.",
+          "Stay clear of the propeller behind the crates. It takes about 8% of your health."
+        ]
+      },
+      {
+        "name": "Skydive",
+        "length": "About 15 seconds",
+        "picture": "/media/levels/blue-sky/skydive.webp",
+        "summary": "Everyone falls together, with treasure chests falling alongside. The number in the corner counts down the height left before you land.",
+        "clips": [
+          {
+            "name": "Open chests as you fall",
+            "caption": "You can move, attack, and open chests in the air.",
+            "video": "/media/videos/levels/blue-sky/chests.mp4",
+            "poster": "/media/videos/levels/blue-sky/chests-poster.webp"
+          },
+          {
+            "name": "Land with the umbrella",
+            "caption": "Falcon floats down unhurt. Wang-Tang hits the ground.",
+            "video": "/media/videos/levels/blue-sky/umbrella.mp4",
+            "poster": "/media/videos/levels/blue-sky/umbrella-poster.webp"
+          }
+        ],
+        "tips": [
+          "Grab the umbrella with B. Whoever holds it lands softly, and everyone else loses about 7% of their health.",
+          "In a one-on-one match, one umbrella appears with five seconds left. In other matches there are two: one at ten seconds and one at five."
+        ]
+      },
+      {
+        "name": "Ruins",
+        "length": "Until the match ends",
+        "picture": "/media/levels/blue-sky/ruins.webp",
+        "summary": "You land in stone ruins above the clouds. Catapults stand on the high ledge to the left, an aqueduct runs down the right side, and a tank rolls out of the golden doors at the back.",
+        "clips": [
+          {
+            "name": "Drive the tank",
+            "caption": "Its shells set fighters on fire.",
+            "video": "/media/videos/levels/blue-sky/tank.mp4",
+            "poster": "/media/videos/levels/blue-sky/tank-poster.webp"
+          },
+          {
+            "name": "Fire a catapult",
+            "caption": "The rocks land in the middle of the ruins.",
+            "video": "/media/videos/levels/blue-sky/catapult.mp4",
+            "poster": "/media/videos/levels/blue-sky/catapult-poster.webp"
+          },
+          {
+            "name": "Raid the aqueduct",
+            "caption": "Chests, bombs, and gems float down the water.",
+            "video": "/media/videos/levels/blue-sky/aqueduct.mp4",
+            "poster": "/media/videos/levels/blue-sky/aqueduct-poster.webp"
+          }
+        ],
+        "tips": [
+          "Press B at the tank to get in. The stick drives it and X fires.",
+          "Hit a catapult with X or press B next to it. Its rocks take about 10% of your health.",
+          "The aqueduct’s current carries you toward the edge, so grab what you need and jump out.",
+          "Falling off the ruins costs about 3.5% of your health, and then you drop back in."
+        ]
+      }
+    ],
+    "provenance": {
+      "verification": "ambiguous",
+      "evidence": [],
+      "notes": [
+        "Parts, timings, and hazards were read from the US Dreamcast game's stage code and checked in play, December 2026.",
+        "Health costs were measured with Falcon and Wang-Tang; other fighters take more or less.",
+        "Mode tags: PVE levels appear in the solo modes; PVP levels can be picked for matches between players."
+      ]
+    }
+  },
+  {
+    "id": "level-dark-castle-area",
+    "name": "Dark Castle Area",
+    "description": "You fight around a castle moat until it burns, climb the scaffolding up the tower, and finish in the bell room at the top.",
+    "media": "/media/levels/dark-castle/roof.webp",
+    "slides": [
+      "/media/levels/dark-castle/roof.webp",
+      "/media/levels/dark-castle/moat.webp",
+      "/media/levels/dark-castle/scaffold.webp",
+      "/media/levels/dark-castle/tower.webp"
+    ],
+    "stageCount": 3,
+    "modes": [
+      "PVP",
+      "PVE"
+    ],
+    "players": "Up to 4 fighters",
+    "unlock": "Available from the start",
+    "parts": [
+      {
+        "name": "Moat",
+        "length": "40 seconds",
+        "picture": "/media/levels/dark-castle/moat.webp",
+        "summary": "A stone walkway runs around a lily pond outside the castle walls. When time is up, the walls catch fire and GO signs point you to the scaffolding.",
+        "clips": [
+          {
+            "name": "Throw a crate",
+            "caption": "B picks it up and X throws it.",
+            "video": "/media/videos/levels/dark-castle/crate.mp4",
+            "poster": "/media/videos/levels/dark-castle/crate-poster.webp"
+          },
+          {
+            "name": "The fire",
+            "caption": "The whole courtyard burns, and the camera moves on to the tower.",
+            "video": "/media/videos/levels/dark-castle/fire.mp4",
+            "poster": "/media/videos/levels/dark-castle/fire-poster.webp"
+          }
+        ],
+        "tips": [
+          "Pick up the crates and the wooden screens with B and throw them with X. A crate takes about 6% of your health.",
+          "Falling into the moat costs no health.",
+          "When the GO signs appear, leave. The fire spreads across the whole walkway."
+        ]
+      },
+      {
+        "name": "Scaffolding",
+        "length": "About 1 minute",
+        "picture": "/media/levels/dark-castle/scaffold.webp",
+        "summary": "A climb up wooden platforms on the outside of the tower, with the fire below. After about 15 seconds the view starts to rise by itself.",
+        "clips": [
+          {
+            "name": "Reach the window",
+            "caption": "Falcon stands in the window and enters the bell room first.",
+            "video": "/media/videos/levels/dark-castle/window.mp4",
+            "poster": "/media/videos/levels/dark-castle/window-poster.webp"
+          }
+        ],
+        "tips": [
+          "Keep climbing. Falling costs about 3.5% of your health, and then you’re put back on the scaffolding.",
+          "Some platforms break under you, so don’t wait on them.",
+          "Near the end, an IN sign marks the window at the top. Whoever is standing there goes into the next room first."
+        ]
+      },
+      {
+        "name": "Bell Room",
+        "length": "Until the match ends",
+        "picture": "/media/levels/dark-castle/tower.webp",
+        "summary": "A room with straw mats and a giant bell. It has hidden doors in the walls and floor.",
+        "clips": [
+          {
+            "name": "Use a hidden door",
+            "caption": "Falcon slips behind the bell and comes out somewhere else.",
+            "video": "/media/videos/levels/dark-castle/closet.mp4",
+            "poster": "/media/videos/levels/dark-castle/closet-poster.webp"
+          },
+          {
+            "name": "Throw a jar",
+            "caption": "It lands over Wang-Tang’s head.",
+            "video": "/media/videos/levels/dark-castle/jar.mp4",
+            "poster": "/media/videos/levels/dark-castle/jar-poster.webp"
+          }
+        ],
+        "tips": [
+          "Press B at the back wall on either side of the bell to slip through a hidden door. You come out of another one, chosen at random.",
+          "There are eight ways out, so an opponent can’t tell where you’ll appear.",
+          "A thrown jar gets stuck on an opponent’s head."
+        ]
+      }
+    ],
+    "provenance": {
+      "verification": "ambiguous",
+      "evidence": [],
+      "notes": [
+        "Parts, timings, and hazards were read from the US Dreamcast game's stage code and checked in play, December 2026.",
+        "Health costs were measured with Falcon and Wang-Tang; other fighters take more or less.",
+        "Mode tags: PVE levels appear in the solo modes; PVP levels can be picked for matches between players."
+      ]
+    }
+  },
+  {
+    "id": "level-tomb-area",
+    "name": "Tomb Area",
+    "description": "A stone chamber with a trap wheel gives way to a run from a giant boulder, and then to a treasure room with a slot machine.",
+    "media": "/media/levels/tomb/treasure.webp",
+    "slides": [
+      "/media/levels/tomb/treasure.webp",
+      "/media/levels/tomb/chamber.webp",
+      "/media/levels/tomb/corridor.webp"
+    ],
+    "stageCount": 3,
+    "modes": [
+      "PVP",
+      "PVE"
+    ],
+    "players": "Up to 4 fighters",
+    "unlock": "Available from the start",
+    "parts": [
+      {
+        "name": "Trap Chamber",
+        "length": "About 1 minute",
+        "picture": "/media/levels/tomb/chamber.webp",
+        "summary": "A room of clay jars and stone ledges. A stone wheel in the back wall turns and stops on a sign, and the sign decides which trap goes off.",
+        "clips": [
+          {
+            "name": "Fire jets",
+            "caption": "The wheel stops on the flame.",
+            "video": "/media/videos/levels/tomb/fire.mp4",
+            "poster": "/media/videos/levels/tomb/fire-poster.webp"
+          },
+          {
+            "name": "Falling rocks",
+            "caption": "The wheel stops on the circle.",
+            "video": "/media/videos/levels/tomb/rocks.mp4",
+            "poster": "/media/videos/levels/tomb/rocks-poster.webp"
+          }
+        ],
+        "tips": [
+          "Watch the wheel at the back. A flame means fire jets, and a circle means falling rocks.",
+          "A fire jet takes about a third of your health. Move as soon as you see the flame.",
+          "The big jars can be picked up and thrown.",
+          "When the floor starts to shake, this part is over. The floor falls away and everyone drops into the corridor."
+        ]
+      },
+      {
+        "name": "Boulder Run",
+        "length": "About 40 seconds",
+        "picture": "/media/levels/tomb/corridor.webp",
+        "summary": "A boulder rolls after you down a torch-lit corridor. Run to the right and keep ahead of it.",
+        "clips": [
+          {
+            "name": "The boulder",
+            "caption": "It smashes through everything on the way.",
+            "video": "/media/videos/levels/tomb/boulder.mp4",
+            "poster": "/media/videos/levels/tomb/boulder-poster.webp"
+          }
+        ],
+        "tips": [
+          "Being caught by the boulder takes about 7% of your health.",
+          "The floor has gaps, and stone blocks stand in the way. Jump both.",
+          "There are pickups along the way, but the boulder doesn’t wait."
+        ]
+      },
+      {
+        "name": "Treasure Room",
+        "length": "Until the match ends",
+        "picture": "/media/levels/tomb/treasure.webp",
+        "summary": "A room of chests and pots with a slot machine on the left and a stone face at the back.",
+        "clips": [
+          {
+            "name": "Play the slot machine",
+            "caption": "This spin pays out in food.",
+            "video": "/media/videos/levels/tomb/slot-machine.mp4",
+            "poster": "/media/videos/levels/tomb/slot-machine-poster.webp"
+          },
+          {
+            "name": "The stone face",
+            "caption": "It bites Falcon and spits him out.",
+            "video": "/media/videos/levels/tomb/face.mp4",
+            "poster": "/media/videos/levels/tomb/face-poster.webp"
+          }
+        ],
+        "tips": [
+          "Hit the slot machine with X to spin it. Three matching signs win.",
+          "A win can drop gems, food, or three lit bombs, so step back when it pays out.",
+          "Keep away from the mouth of the stone face. It bites for about 8% of your health and spits you across the room."
+        ]
+      }
+    ],
+    "provenance": {
+      "verification": "ambiguous",
+      "evidence": [],
+      "notes": [
+        "Parts, timings, and hazards were read from the US Dreamcast game's stage code and checked in play, December 2026.",
+        "Health costs were measured with Falcon and Wang-Tang; other fighters take more or less.",
+        "Mode tags: PVE levels appear in the solo modes; PVP levels can be picked for matches between players."
+      ]
+    }
+  },
+  {
+    "id": "level-iceberg-area",
+    "name": "Iceberg Area",
+    "description": "You fight on the deck of a green warship while other ships pull up alongside, until it runs into an iceberg.",
+    "media": "/media/levels/iceberg/fleet.webp",
+    "slides": [
+      "/media/levels/iceberg/fleet.webp",
+      "/media/levels/iceberg/yellow.webp",
+      "/media/levels/iceberg/ice.webp"
+    ],
+    "stageCount": 2,
+    "modes": [
+      "PVP",
+      "PVE"
+    ],
+    "players": "Up to 4 fighters",
+    "unlock": "Available from the start",
+    "parts": [
+      {
+        "name": "Warships",
+        "length": "1 minute 40 seconds",
+        "picture": "/media/levels/iceberg/yellow.webp",
+        "summary": "The green ship never stops. Blue and yellow ships pull up next to it, stay for a while, and leave again.",
+        "clips": [
+          {
+            "name": "Fire the main gun",
+            "caption": "Falcon takes the blue ship’s big gun.",
+            "video": "/media/videos/levels/iceberg/main-gun.mp4",
+            "poster": "/media/videos/levels/iceberg/main-gun-poster.webp"
+          },
+          {
+            "name": "The ship leaves",
+            "caption": "Falcon stays on board too long and ends up in the sea.",
+            "video": "/media/videos/levels/iceberg/ship-leaves.mp4",
+            "poster": "/media/videos/levels/iceberg/ship-leaves-poster.webp"
+          }
+        ],
+        "tips": [
+          "Press B at a gun on the blue ship to climb in, then X to fire. The big gun takes about 6% of your health.",
+          "Jump back to the green ship before the other one leaves, or you’ll be left in the water.",
+          "The sea costs no health. Swim to a floating piece of ice or back to the ship.",
+          "Chests come up through the deck on lifts."
+        ]
+      },
+      {
+        "name": "Iceberg",
+        "length": "Until the match ends",
+        "picture": "/media/levels/iceberg/ice.webp",
+        "summary": "The ship runs into an iceberg and stops. The ice joins the deck, so there’s much more room to fight.",
+        "clips": [
+          {
+            "name": "Hitting the iceberg",
+            "caption": "The ice comes up right next to the deck.",
+            "video": "/media/videos/levels/iceberg/crash.mp4",
+            "poster": "/media/videos/levels/iceberg/crash-poster.webp"
+          }
+        ],
+        "tips": [
+          "There are chests on the ice as well as on the ship.",
+          "The lifts keep bringing chests up through the deck."
+        ]
+      }
+    ],
+    "provenance": {
+      "verification": "ambiguous",
+      "evidence": [],
+      "notes": [
+        "Parts, timings, and hazards were read from the US Dreamcast game's stage code and checked in play, December 2026.",
+        "Health costs were measured with Falcon and Wang-Tang; other fighters take more or less.",
+        "Mode tags: PVE levels appear in the solo modes; PVP levels can be picked for matches between players."
+      ]
+    }
+  },
+  {
+    "id": "level-space-station-area",
+    "name": "Space Station Area",
+    "description": "A lift carries the fight up a space station, one floor at a time, to a giant creature on the roof.",
+    "media": "/media/levels/space-station/summit.webp",
+    "slides": [
+      "/media/levels/space-station/summit.webp",
+      "/media/levels/space-station/dock.webp",
+      "/media/levels/space-station/deck.webp"
+    ],
+    "stageCount": 3,
+    "modes": [
+      "PVP",
+      "PVE"
+    ],
+    "players": "Up to 4 fighters",
+    "unlock": "Available from the start",
+    "parts": [
+      {
+        "name": "Lower Floor",
+        "length": "About 35 seconds",
+        "picture": "/media/levels/space-station/dock.webp",
+        "summary": "A machine room with a large lift platform at the back. When time is up, the lift leaves with everyone on it.",
+        "clips": [
+          {
+            "name": "Miss the lift",
+            "caption": "Falcon is left behind and beamed up later.",
+            "video": "/media/videos/levels/space-station/left-behind.mp4",
+            "poster": "/media/videos/levels/space-station/left-behind-poster.webp"
+          }
+        ],
+        "tips": [
+          "Get on the lift with the CAUTION sign before it rises.",
+          "If you miss it, you’re beamed up to it, but you lose about 3.5% of your health."
+        ]
+      },
+      {
+        "name": "Middle Floor",
+        "length": "About 35 seconds",
+        "picture": "/media/levels/space-station/deck.webp",
+        "summary": "An open deck with a view of Earth, moving platforms, and boxes to throw.",
+        "clips": [
+          {
+            "name": "Throw a box",
+            "caption": "B picks it up and X throws it.",
+            "video": "/media/videos/levels/space-station/box.mp4",
+            "poster": "/media/videos/levels/space-station/box-poster.webp"
+          }
+        ],
+        "tips": [
+          "A thrown box takes about 5.5% of your health.",
+          "Falling off costs about 3.5%, and then you’re beamed back to the lift.",
+          "Don’t stand under the moving platform at the back right. It comes down for about 8%.",
+          "The lift leaves again when time is up, so stay close to it."
+        ]
+      },
+      {
+        "name": "Roof",
+        "length": "Until the match ends",
+        "picture": "/media/levels/space-station/summit.webp",
+        "summary": "A giant bony creature clings to the top of the station and hangs over the fight.",
+        "clips": [
+          {
+            "name": "The creature",
+            "caption": "It drops items onto the roof.",
+            "video": "/media/videos/levels/space-station/creature.mp4",
+            "poster": "/media/videos/levels/space-station/creature-poster.webp"
+          }
+        ],
+        "tips": [
+          "The creature drops items during the match, so watch the floor beneath it.",
+          "Its long limbs sweep across the roof.",
+          "Boxes can be thrown here too."
+        ]
+      }
+    ],
+    "provenance": {
+      "verification": "ambiguous",
+      "evidence": [],
+      "notes": [
+        "Parts, timings, and hazards were read from the US Dreamcast game's stage code and checked in play, December 2026.",
+        "Health costs were measured with Falcon and Wang-Tang; other fighters take more or less.",
+        "Mode tags: PVE levels appear in the solo modes; PVP levels can be picked for matches between players."
+      ]
+    }
+  },
+  {
+    "id": "level-desert-area",
+    "name": "Desert Area",
+    "description": "An open plateau with cactuses and a small oasis. It has no traps and no other parts, which is why it’s the standard competitive map.",
+    "media": "/media/levels/desert/plateau.webp",
+    "slides": [
+      "/media/levels/desert/plateau.webp"
+    ],
+    "stageCount": 1,
+    "modes": [
+      "PVP"
+    ],
+    "players": "Up to 4 fighters",
+    "unlock": "Unlocks after clearing Arcade or 1-on-1 Mode with 7 different fighters",
+    "parts": [
+      {
+        "name": "Plateau",
+        "length": "Until the match ends",
+        "picture": "/media/levels/desert/plateau.webp",
+        "summary": "Flat sand between the cliffs, with round cactuses to throw and tall ones to swing on.",
+        "clips": [
+          {
+            "name": "Throw a cactus",
+            "caption": "B picks it up and X throws it.",
+            "video": "/media/videos/levels/desert/cactus.mp4",
+            "poster": "/media/videos/levels/desert/cactus-poster.webp"
+          },
+          {
+            "name": "Swing on a tall cactus",
+            "caption": "Falcon spins around it and kicks Wang-Tang away.",
+            "video": "/media/videos/levels/desert/pole.mp4",
+            "poster": "/media/videos/levels/desert/pole-poster.webp"
+          }
+        ],
+        "tips": [
+          "A thrown cactus takes about 7.5% of your health. That’s more than any other object we measured on the ordinary levels.",
+          "Press B next to a tall cactus to swing around it and kick anyone close by.",
+          "You can’t fall off the edges."
+        ]
+      }
+    ],
+    "provenance": {
+      "verification": "ambiguous",
+      "evidence": [],
+      "notes": [
+        "Parts, timings, and hazards were read from the US Dreamcast game's stage code and checked in play, December 2026.",
+        "Health costs were measured with Falcon and Wang-Tang; other fighters take more or less.",
+        "Mode tags: PVE levels appear in the solo modes; PVP levels can be picked for matches between players."
+      ]
+    }
+  },
+  {
+    "id": "level-pharaoh-walker-area",
+    "name": "Pharaoh Walker Area",
+    "description": "The boss fight against a giant walking machine with a pharaoh’s head. It takes place in the desert.",
+    "media": "/media/levels/pharaoh-walker/walker.webp",
+    "slides": [
+      "/media/levels/pharaoh-walker/walker.webp"
+    ],
+    "stageCount": 1,
+    "modes": [
+      "PVE"
+    ],
+    "players": "1 or 2 fighters",
+    "unlock": "Unlocks after clearing Arcade or 1-on-1 Mode with 8 different fighters",
+    "parts": [
+      {
+        "name": "Pharaoh Walker",
+        "length": "Until the match ends",
+        "picture": "/media/levels/pharaoh-walker/walker.webp",
+        "summary": "The third match of Arcade and 1-on-1 Mode. The machine stands over the plateau, stamps its feet, and grabs fighters with its tongue.",
+        "clips": [
+          {
+            "name": "Hit the head",
+            "caption": "Red parts are taking damage.",
+            "video": "/media/videos/levels/pharaoh-walker/head.mp4",
+            "poster": "/media/videos/levels/pharaoh-walker/head-poster.webp"
+          },
+          {
+            "name": "The tongue",
+            "caption": "It grabs Falcon and spits him out.",
+            "video": "/media/videos/levels/pharaoh-walker/beam.mp4",
+            "poster": "/media/videos/levels/pharaoh-walker/beam-poster.webp"
+          }
+        ],
+        "tips": [
+          "Break two legs and it falls over, so you can reach the head. Each hit there does twice as much damage as a hit on a leg.",
+          "The part you hit flashes red. If nothing flashes, you did no damage.",
+          "A foot that lands on you takes about 15% of your health, the tongue about 12%, and a gunner’s shot about 4%.",
+          "The Enemies & Bosses section shows every attack and how to beat it.",
+          "The chests and cactuses of the desert are still there to use."
+        ]
+      }
+    ],
+    "provenance": {
+      "verification": "ambiguous",
+      "evidence": [],
+      "notes": [
+        "Parts, timings, and hazards were read from the US Dreamcast game's stage code and checked in play, December 2026.",
+        "Health costs were measured with Falcon and Wang-Tang; other fighters take more or less.",
+        "Mode tags: PVE levels appear in the solo modes; PVP levels can be picked for matches between players."
+      ]
+    }
+  },
+  {
+    "id": "level-chaos-area",
+    "name": "Chaos Area",
+    "description": "The final boss. You fight through three stretches of a dark hall to reach Dr. Erode’s dinner table.",
+    "media": "/media/levels/chaos/table.webp",
+    "slides": [
+      "/media/levels/chaos/table.webp",
+      "/media/levels/chaos/hall.webp",
+      "/media/levels/chaos/cups.webp",
+      "/media/levels/chaos/candles.webp"
+    ],
+    "stageCount": 4,
+    "modes": [
+      "PVE"
+    ],
+    "players": "1 or 2 fighters",
+    "unlock": "Unlocks after clearing Arcade or 1-on-1 Mode with 9 different fighters",
+    "parts": [
+      {
+        "name": "Red Carpet",
+        "length": "Up to 45 seconds",
+        "picture": "/media/levels/chaos/hall.webp",
+        "summary": "The last match of Arcade and 1-on-1 Mode starts on a long red carpet, with armed wooden soldiers running at you.",
+        "clips": [
+          {
+            "name": "The first fighters",
+            "caption": "Wooden soldiers come from the right, one after another.",
+            "video": "/media/videos/levels/chaos/fighters.mp4",
+            "poster": "/media/videos/levels/chaos/fighters-poster.webp"
+          }
+        ],
+        "tips": [
+          "You move on when everyone is beaten, or when 45 seconds are up.",
+          "Open the chests on the carpet for weapons before the boss."
+        ]
+      },
+      {
+        "name": "Coffee Cups",
+        "length": "Up to 45 seconds",
+        "picture": "/media/levels/chaos/cups.webp",
+        "summary": "The next stretch is lined with giant coffee cups. The wall behind you grows spikes and pushes you along.",
+        "clips": [
+          {
+            "name": "The spiked wall",
+            "caption": "It throws Falcon into the next stretch.",
+            "video": "/media/videos/levels/chaos/spikes.mp4",
+            "poster": "/media/videos/levels/chaos/spikes-poster.webp"
+          }
+        ],
+        "tips": [
+          "The spikes cost only about 1% of your health, but they knock you into the soldiers ahead.",
+          "These soldiers carry stronger weapons, such as an Ice Rod that freezes you."
+        ]
+      },
+      {
+        "name": "Candles",
+        "length": "Up to 45 seconds",
+        "picture": "/media/levels/chaos/candles.webp",
+        "summary": "The last stretch before the table, lit by tall candles.",
+        "clips": [
+          {
+            "name": "The last push",
+            "caption": "The spiked wall closes in on the way to Dr. Erode.",
+            "video": "/media/videos/levels/chaos/last-wall.mp4",
+            "poster": "/media/videos/levels/chaos/last-wall-poster.webp"
+          }
+        ],
+        "tips": [
+          "This is your last chance to pick up gems and weapons before Dr. Erode."
+        ]
+      },
+      {
+        "name": "Dr. Erode’s Table",
+        "length": "Until the match ends",
+        "picture": "/media/levels/chaos/table.webp",
+        "summary": "You stand on a dinner table in front of a giant Dr. Erode, between his plate and his teapot.",
+        "clips": [
+          {
+            "name": "Hit his chest",
+            "caption": "Standing on the plate puts Falcon in reach.",
+            "video": "/media/videos/levels/chaos/chest.mp4",
+            "poster": "/media/videos/levels/chaos/chest-poster.webp"
+          },
+          {
+            "name": "The fork",
+            "caption": "He raises it first, then stabs the table.",
+            "video": "/media/videos/levels/chaos/fork.mp4",
+            "poster": "/media/videos/levels/chaos/fork-poster.webp"
+          }
+        ],
+        "tips": [
+          "Stand on the plate, then jump and attack the gold amulet on his chest until he slumps and shows his heart. Hitting his hands does nothing.",
+          "When he raises the fork, keep moving. It takes about 10% of your health.",
+          "He also throws lightning, grabs you, and breathes fire. Enemies & Bosses covers each attack."
+        ]
+      }
+    ],
+    "provenance": {
+      "verification": "ambiguous",
+      "evidence": [],
+      "notes": [
+        "Parts, timings, and hazards were read from the US Dreamcast game's stage code and checked in play, December 2026.",
+        "Health costs were measured with Falcon and Wang-Tang; other fighters take more or less.",
+        "Mode tags: PVE levels appear in the solo modes; PVP levels can be picked for matches between players."
+      ]
+    }
+  },
+  {
+    "id": "level-extra-stage-1",
+    "name": "Extra Stage 1",
+    "description": "Mel’s shop, with a tree growing through the floor.",
+    "media": "/media/levels/extra-stage-1/shop.webp",
+    "slides": [
+      "/media/levels/extra-stage-1/shop.webp"
+    ],
+    "stageCount": 1,
+    "modes": [
+      "PVP"
+    ],
+    "players": "Up to 4 fighters",
+    "unlock": "Unlocks after clearing Arcade or 1-on-1 Mode with 10 different fighters",
+    "parts": [
+      {
+        "name": "Mel’s Shop",
+        "length": "Until the match ends",
+        "picture": "/media/levels/extra-stage-1/shop.webp",
+        "summary": "A small room full of copper pipes, a counter, and wooden steps. Tree roots cover part of the floor.",
+        "clips": [
+          {
+            "name": "Throw a crate",
+            "caption": "B picks it up and X throws it.",
+            "video": "/media/videos/levels/extra-stage-1/crate.mp4",
+            "poster": "/media/videos/levels/extra-stage-1/crate-poster.webp"
+          },
+          {
+            "name": "Swing on the trunk",
+            "caption": "Falcon spins around it and kicks Wang-Tang away.",
+            "video": "/media/videos/levels/extra-stage-1/pole.mp4",
+            "poster": "/media/videos/levels/extra-stage-1/pole-poster.webp"
+          }
+        ],
+        "tips": [
+          "A thrown crate takes about 6% of your health.",
+          "Press B at the thin tree trunk to swing around it and kick anyone close by.",
+          "The room is small, so there’s little space to run."
+        ]
+      }
+    ],
+    "provenance": {
+      "verification": "ambiguous",
+      "evidence": [],
+      "notes": [
+        "Parts, timings, and hazards were read from the US Dreamcast game's stage code and checked in play, December 2026.",
+        "Health costs were measured with Falcon and Wang-Tang; other fighters take more or less.",
+        "Mode tags: PVE levels appear in the solo modes; PVP levels can be picked for matches between players."
+      ]
+    }
+  },
+  {
+    "id": "level-extra-stage-2",
+    "name": "Extra Stage 2",
+    "description": "Bare beams high above a city at sunset.",
+    "media": "/media/levels/extra-stage-2/beams.webp",
+    "slides": [
+      "/media/levels/extra-stage-2/beams.webp"
+    ],
+    "stageCount": 1,
+    "modes": [
+      "PVP"
+    ],
+    "players": "Up to 4 fighters",
+    "unlock": "Unlocks after clearing Arcade or 1-on-1 Mode with 11 different fighters",
+    "parts": [
+      {
+        "name": "Beams",
+        "length": "Until the match ends",
+        "picture": "/media/levels/extra-stage-2/beams.webp",
+        "summary": "Long beams side by side at different heights, with open gaps between them.",
+        "clips": [
+          {
+            "name": "A plain fight",
+            "caption": "The middle beam is the widest place to stand.",
+            "video": "/media/videos/levels/extra-stage-2/fight.mp4",
+            "poster": "/media/videos/levels/extra-stage-2/fight-poster.webp"
+          },
+          {
+            "name": "Fall through a gap",
+            "caption": "Falcon loses some health and is put back.",
+            "video": "/media/videos/levels/extra-stage-2/gap.mp4",
+            "poster": "/media/videos/levels/extra-stage-2/gap-poster.webp"
+          }
+        ],
+        "tips": [
+          "There are no crates or poles. Everything you use comes out of a chest.",
+          "Falling through a gap costs about 3.5% of your health, and then you’re put back on the middle beam.",
+          "You can jump to the lower beam in front."
+        ]
+      }
+    ],
+    "provenance": {
+      "verification": "ambiguous",
+      "evidence": [],
+      "notes": [
+        "Parts, timings, and hazards were read from the US Dreamcast game's stage code and checked in play, December 2026.",
+        "Health costs were measured with Falcon and Wang-Tang; other fighters take more or less.",
+        "Mode tags: PVE levels appear in the solo modes; PVP levels can be picked for matches between players."
+      ]
+    }
+  },
+  {
+    "id": "level-extra-stage-3",
+    "name": "Extra Stage 3",
+    "description": "A floating island of carved stone blocks above the sea.",
+    "media": "/media/levels/extra-stage-3/island.webp",
+    "slides": [
+      "/media/levels/extra-stage-3/island.webp"
+    ],
+    "stageCount": 1,
+    "modes": [
+      "PVP"
+    ],
+    "players": "Up to 4 fighters",
+    "unlock": "Unlocks after clearing Arcade or 1-on-1 Mode with 12 different fighters",
+    "parts": [
+      {
+        "name": "Floating Island",
+        "length": "Until the match ends",
+        "picture": "/media/levels/extra-stage-3/island.webp",
+        "summary": "Blocks of different heights surround a tiled floor, with crates on top and poles between them.",
+        "clips": [
+          {
+            "name": "Throw a crate",
+            "caption": "B picks it up and X throws it.",
+            "video": "/media/videos/levels/extra-stage-3/crate.mp4",
+            "poster": "/media/videos/levels/extra-stage-3/crate-poster.webp"
+          },
+          {
+            "name": "Fall off the island",
+            "caption": "Falcon loses some health and is put back.",
+            "video": "/media/videos/levels/extra-stage-3/fall.mp4",
+            "poster": "/media/videos/levels/extra-stage-3/fall-poster.webp"
+          }
+        ],
+        "tips": [
+          "You can fall off this one. It costs about 3.5% of your health, and then you’re put back on the island.",
+          "A thrown crate takes about 6%.",
+          "Press B next to a pole to swing around it."
+        ]
+      }
+    ],
+    "provenance": {
+      "verification": "ambiguous",
+      "evidence": [],
+      "notes": [
+        "Parts, timings, and hazards were read from the US Dreamcast game's stage code and checked in play, December 2026.",
+        "Health costs were measured with Falcon and Wang-Tang; other fighters take more or less.",
+        "Mode tags: PVE levels appear in the solo modes; PVP levels can be picked for matches between players."
+      ]
+    }
+  }
+]

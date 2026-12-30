@@ -1,0 +1,184 @@
+[
+  {
+    "id": "enemy-small-wooden-soldier",
+    "name": "Small Wooden Soldier",
+    "description": "A wooden puppet that comes at you with a weapon in hand. They fill the hall on the way to Dr. Erode.",
+    "media": "/media/enemies/small-wooden-soldier-compressed.png",
+    "provenance": {
+      "verification": "ambiguous",
+      "evidence": [],
+      "notes": [
+        "Behavior, health, and drops were read from the US Dreamcast game's code and checked in play, December 2026.",
+        "Health costs were measured with Falcon early in 1-on-1 Mode; other fighters and settings differ."
+      ]
+    },
+    "levelId": "level-chaos-area",
+    "facts": [
+      "The last match of Arcade and 1-on-1 Mode",
+      "Drops the weapon it carries"
+    ],
+    "fight": [
+      {
+        "name": "How to beat it",
+        "length": "4 to 6 hits",
+        "picture": "/media/enemies/small-wooden-soldier/rush.webp",
+        "summary": "One full X combo from Falcon is enough for most of them. The ones with a Battlefield Axe or a Bazooka take a hit or two more.",
+        "clips": [
+          {
+            "name": "Beat it with a combo",
+            "caption": "Falcon opens with X and keeps going until it falls.",
+            "video": "/media/videos/enemies/small-wooden-soldier/fight.mp4",
+            "poster": "/media/videos/enemies/small-wooden-soldier/fight-poster.webp"
+          }
+        ],
+        "tips": [
+          "Your hits don’t stop its swing. If it has already started one, step back first.",
+          "After each attack it waits about three seconds. That’s your moment.",
+          "When it falls, it leaves its weapon and some coins. Now and then you also get food, usually an apple.",
+          "If the 45 seconds run out first, the soldiers leave their weapons but no coins or food."
+        ]
+      },
+      {
+        "name": "Its weapons",
+        "length": "What each one costs",
+        "picture": "/media/enemies/small-wooden-soldier/frozen.webp",
+        "summary": "Swords come first. Later in the hall you also meet axes, Ice Rods, 3-Way Shotguns, and Bazookas.",
+        "clips": [
+          {
+            "name": "Ice Rod and Bazooka",
+            "caption": "The Ice Rod freezes Falcon, and the Bazooka knocks him down.",
+            "video": "/media/videos/enemies/small-wooden-soldier/ranged.mp4",
+            "poster": "/media/videos/enemies/small-wooden-soldier/ranged-poster.webp"
+          }
+        ],
+        "tips": [
+          "No single hit costs much: about 2% of your health for a Sword, an Ice Rod, or a Bazooka, and 1.5% for a Battlefield Axe.",
+          "Go for the Ice Rods first. While you’re frozen, everyone else can hit you.",
+          "Bazooka soldiers stay where they are and turn toward you, so get in close."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "enemy-large-wooden-soldier",
+    "name": "Large Wooden Soldier",
+    "description": "The same wooden puppet, but much taller, with twice the health and a hammer.",
+    "media": "/media/enemies/large-wooden-soldier-compressed.png",
+    "provenance": {
+      "verification": "ambiguous",
+      "evidence": [],
+      "notes": [
+        "Behavior, health, and drops were read from the US Dreamcast game's code and checked in play, December 2026.",
+        "Health costs were measured with Falcon early in 1-on-1 Mode; other fighters and settings differ.",
+        "The Toy Hammer soldier was read from the game’s code and wasn’t met in play."
+      ]
+    },
+    "levelId": "level-chaos-area",
+    "facts": [
+      "The last match of Arcade and 1-on-1 Mode",
+      "Carries a Hammer"
+    ],
+    "fight": [
+      {
+        "name": "How to beat it",
+        "length": "About 7 hits",
+        "picture": "/media/enemies/large-wooden-soldier/ready.webp",
+        "summary": "It drops in once you have beaten a few small soldiers. Get in close and keep hitting.",
+        "clips": [
+          {
+            "name": "Take it down",
+            "caption": "Falcon stays close and keeps up the X combo.",
+            "video": "/media/videos/enemies/large-wooden-soldier/fight.mp4",
+            "poster": "/media/videos/enemies/large-wooden-soldier/fight-poster.webp"
+          }
+        ],
+        "tips": [
+          "Two X combos from Falcon beat it, with a hit to spare.",
+          "Stay close. The hammer head comes down well in front of it.",
+          "It drops its Hammer and coins, and more than half the time some food too. An apple or a banana is most likely.",
+          "In some matches one of them carries a Toy Hammer and takes a couple more hits."
+        ]
+      },
+      {
+        "name": "Its attack",
+        "length": "What it costs",
+        "picture": "/media/enemies/large-wooden-soldier/hammer.webp",
+        "summary": "One big overhead swing that knocks you flat.",
+        "clips": [
+          {
+            "name": "Hammer",
+            "caption": "Falcon stands where the hammer lands.",
+            "video": "/media/videos/enemies/large-wooden-soldier/hammer.mp4",
+            "poster": "/media/videos/enemies/large-wooden-soldier/hammer-poster.webp"
+          }
+        ],
+        "tips": [
+          "The Hammer takes about 3% of your health, the most of any soldier.",
+          "It can knock a gem out of you. Pick it up again before you go back in.",
+          "Like the small ones, it keeps swinging while you hit it, and waits about three seconds between swings."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "enemy-pharaoh-rider",
+    "name": "Pharaoh Rider",
+    "description": "The gunner on Pharaoh Walker’s tail. He fires the purple cannon, the strongest attack in that fight.",
+    "media": "/media/enemies/pharaoh-rider-compressed.png",
+    "provenance": {
+      "verification": "ambiguous",
+      "evidence": [],
+      "notes": [
+        "Behavior, health, and drops were read from the US Dreamcast game's code and checked in play, December 2026.",
+        "Health costs were measured with Falcon early in 1-on-1 Mode; other fighters and settings differ.",
+        "Knocked out from the Walker’s roof, where Falcon was placed for the test. Falcon’s jumps and transformed attacks from the ground did not reach him in about 50 tries."
+      ]
+    },
+    "levelId": "level-pharaoh-walker-area",
+    "facts": [
+      "The third match of Arcade and 1-on-1 Mode",
+      "Goes down in one hit"
+    ],
+    "fight": [
+      {
+        "name": "How to beat him",
+        "length": "One hit",
+        "picture": "/media/enemies/pharaoh-rider/roof.webp",
+        "summary": "Any hit knocks him out, but he sits high above the Walker’s back. You need to be on its roof to reach him.",
+        "clips": [
+          {
+            "name": "Knock him out",
+            "caption": "One punch from the roof is enough.",
+            "video": "/media/videos/enemies/pharaoh-rider/knock-out.mp4",
+            "poster": "/media/videos/enemies/pharaoh-rider/knock-out-poster.webp"
+          }
+        ],
+        "tips": [
+          "He comes back after about six seconds.",
+          "While he’s out, the Walker can’t fire its tail beam.",
+          "From the ground, none of Falcon’s jumps or transformed attacks reached him, even with the Walker lying down.",
+          "You don’t need to beat him to win. Breaking the Walker’s legs is faster."
+        ]
+      },
+      {
+        "name": "His attack",
+        "length": "What it costs",
+        "picture": "/media/enemies/pharaoh-rider/beam.webp",
+        "summary": "The tail swings around, the cannon charges, and a wide beam hits the ground.",
+        "clips": [
+          {
+            "name": "Tail beam",
+            "caption": "Pink sparks gather at the tail just before it fires.",
+            "video": "/media/videos/bosses/pharaoh-walker/tail-beam.mp4",
+            "poster": "/media/videos/bosses/pharaoh-walker/tail-beam-poster.webp"
+          }
+        ],
+        "tips": [
+          "The beam takes about 28% of your health.",
+          "Move as soon as the pink sparks appear.",
+          "He uses it on fighters at the Walker’s sides and back."
+        ]
+      }
+    ]
+  }
+]

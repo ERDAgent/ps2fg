@@ -1,0 +1,531 @@
+[
+  {
+    "id": "goods-text-of-dx-shield",
+    "machineId": "text-of-dx-shield",
+    "number": "01",
+    "name": "Text of DX.Shield",
+    "type": "Mixing text",
+    "effect": "Give it to Mel to learn how to mix the Deluxe Shield. Without it, those mixes only give you a Coupon.",
+    "buyPrice": 300000,
+    "sellPrice": 30000,
+    "aliases": [],
+    "media": null,
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 160",
+          "value": "Text of DX.Shield"
+        }
+      ],
+      "notes": []
+    }
+  },
+  {
+    "id": "goods-text-of-dx-spear",
+    "machineId": "text-of-dx-spear",
+    "number": "02",
+    "name": "Text of DX.Spear",
+    "type": "Mixing text",
+    "effect": "Give it to Mel to learn how to mix the Deluxe Spear. Without it, those mixes only give you a Coupon.",
+    "buyPrice": 200000,
+    "sellPrice": 15000,
+    "aliases": [],
+    "media": null,
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 161",
+          "value": "Text of DX.Spear"
+        }
+      ],
+      "notes": []
+    }
+  },
+  {
+    "id": "goods-text-of-dx-umbrella",
+    "machineId": "text-of-dx-umbrella",
+    "number": "03",
+    "name": "Text of DX.Umbrella",
+    "type": "Mixing text",
+    "effect": "Give it to Mel to learn how to mix the Deluxe Umbrella. Without it, those mixes only give you a Coupon.",
+    "buyPrice": 200000,
+    "sellPrice": 10000,
+    "aliases": [],
+    "media": null,
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 162",
+          "value": "Text of DX.Umbrella"
+        }
+      ],
+      "notes": []
+    }
+  },
+  {
+    "id": "goods-text-of-pitfall",
+    "machineId": "text-of-pitfall",
+    "number": "04",
+    "name": "Text of Pitfall",
+    "type": "Mixing text",
+    "effect": "Give it to Mel to learn how to mix the Pitfall Hoop. Without it, those mixes only give you a Coupon.",
+    "buyPrice": 180000,
+    "sellPrice": 20000,
+    "aliases": [],
+    "media": null,
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 163",
+          "value": "Text of Pitfall"
+        }
+      ],
+      "notes": []
+    }
+  },
+  {
+    "id": "goods-text-of-beam-sword",
+    "machineId": "text-of-beam-sword",
+    "number": "05",
+    "name": "Text of Beam Sword",
+    "type": "Mixing text",
+    "effect": "Give it to Mel to learn how to mix the Beam Sword. Without it, those mixes only give you a Coupon.",
+    "buyPrice": 300000,
+    "sellPrice": 10000,
+    "aliases": [],
+    "media": null,
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 164",
+          "value": "Text of Beam Sword"
+        }
+      ],
+      "notes": []
+    }
+  },
+  {
+    "id": "goods-text-of-stick-bomb",
+    "machineId": "text-of-stick-bomb",
+    "number": "06",
+    "name": "Text of Stick Bomb",
+    "type": "Mixing text",
+    "effect": "Give it to Mel to learn how to mix the Stick Bomb. Without it, those mixes only give you a Coupon.",
+    "buyPrice": 80000,
+    "sellPrice": 6000,
+    "aliases": [],
+    "media": null,
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 165",
+          "value": "Text of Stick Bomb"
+        }
+      ],
+      "notes": []
+    }
+  },
+  {
+    "id": "goods-text-of-dx-trident",
+    "machineId": "text-of-dx-trident",
+    "number": "07",
+    "name": "Text of DX.Trident",
+    "type": "Mixing text",
+    "effect": "Give it to Mel to learn how to mix the Deluxe Trident. Without it, those mixes only give you a Coupon.",
+    "buyPrice": 400000,
+    "sellPrice": 25000,
+    "aliases": [],
+    "media": null,
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 166",
+          "value": "Text of DX.Trident"
+        }
+      ],
+      "notes": []
+    }
+  },
+  {
+    "id": "goods-text-of-shotgun",
+    "machineId": "text-of-shotgun",
+    "number": "08",
+    "name": "Text of Shotgun",
+    "type": "Mixing text",
+    "effect": "Give it to Mel to learn how to mix the 5-Way Shotgun. Without it, those mixes only give you a Coupon.",
+    "buyPrice": 450000,
+    "sellPrice": 20000,
+    "aliases": [],
+    "media": null,
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 167",
+          "value": "Text of Shotgun"
+        }
+      ],
+      "notes": []
+    }
+  },
+  {
+    "id": "goods-text-of-mag-mallet",
+    "machineId": "text-of-mag-mallet",
+    "number": "09",
+    "name": "Text of Mag.Mallet",
+    "type": "Mixing text",
+    "effect": "Give it to Mel to learn how to mix the Magical Mallet. Without it, those mixes only give you a Coupon.",
+    "buyPrice": 600000,
+    "sellPrice": 30000,
+    "aliases": [],
+    "media": null,
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 168",
+          "value": "Text of Mag.Mallet"
+        }
+      ],
+      "notes": []
+    }
+  },
+  {
+    "id": "goods-text-of-transparent",
+    "machineId": "text-of-transparent",
+    "number": "10",
+    "name": "Text of Transparent",
+    "type": "Mixing text",
+    "effect": "Give it to Mel to learn how to mix the Transparentizer. Without it, those mixes only give you a Coupon.",
+    "buyPrice": 500000,
+    "sellPrice": 1000,
+    "aliases": [],
+    "media": null,
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 169",
+          "value": "Text of Transparent"
+        }
+      ],
+      "notes": []
+    }
+  },
+  {
+    "id": "goods-bouquet",
+    "machineId": "bouquet",
+    "number": "11",
+    "name": "Bouquet",
+    "type": "Present",
+    "effect": "A present for Mel. She gives you an Affection Card in return.",
+    "buyPrice": 3000,
+    "sellPrice": 500,
+    "aliases": [],
+    "media": null,
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 170",
+          "value": "Bouquet"
+        }
+      ],
+      "notes": []
+    }
+  },
+  {
+    "id": "goods-jack-in-the-box",
+    "machineId": "jack-in-the-box",
+    "number": "12",
+    "name": "Jack in the Box",
+    "type": "Present",
+    "effect": "A present for Mel. She gives you a Surprise Card in return.",
+    "buyPrice": 5000,
+    "sellPrice": 400,
+    "aliases": [],
+    "media": null,
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 171",
+          "value": "Jack in the Box"
+        }
+      ],
+      "notes": []
+    }
+  },
+  {
+    "id": "goods-horror-book",
+    "machineId": "horror-book",
+    "number": "13",
+    "name": "Horror Book",
+    "type": "Present",
+    "effect": "A present for Mel. She gives you a Horror Card in return.",
+    "buyPrice": 5000,
+    "sellPrice": 400,
+    "aliases": [],
+    "media": null,
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 172",
+          "value": "Horror Book"
+        }
+      ],
+      "notes": []
+    }
+  },
+  {
+    "id": "goods-item-catalog1",
+    "machineId": "item-catalog1",
+    "number": "14",
+    "name": "Item Catalog1",
+    "type": "Catalog",
+    "effect": "Give it to Mel to reveal every level 1 item in the Item Book.",
+    "buyPrice": 10000,
+    "sellPrice": 2000,
+    "aliases": [],
+    "media": null,
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 173",
+          "value": "Item Catalog1"
+        }
+      ],
+      "notes": []
+    }
+  },
+  {
+    "id": "goods-item-catalog2",
+    "machineId": "item-catalog2",
+    "number": "15",
+    "name": "Item Catalog2",
+    "type": "Catalog",
+    "effect": "Give it to Mel to reveal every level 2 item in the Item Book.",
+    "buyPrice": 20000,
+    "sellPrice": 3000,
+    "aliases": [],
+    "media": null,
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 174",
+          "value": "Item Catalog2"
+        }
+      ],
+      "notes": []
+    }
+  },
+  {
+    "id": "goods-item-catalog3",
+    "machineId": "item-catalog3",
+    "number": "16",
+    "name": "Item Catalog3",
+    "type": "Catalog",
+    "effect": "Give it to Mel to reveal every level 3 item in the Item Book.",
+    "buyPrice": 30000,
+    "sellPrice": 4000,
+    "aliases": [],
+    "media": null,
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 175",
+          "value": "Item Catalog3"
+        }
+      ],
+      "notes": []
+    }
+  },
+  {
+    "id": "goods-item-catalog4",
+    "machineId": "item-catalog4",
+    "number": "17",
+    "name": "Item Catalog4",
+    "type": "Catalog",
+    "effect": "Give it to Mel to reveal every level 4 item in the Item Book.",
+    "buyPrice": 40000,
+    "sellPrice": 7000,
+    "aliases": [],
+    "media": null,
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 176",
+          "value": "Item Catalog4"
+        }
+      ],
+      "notes": []
+    }
+  },
+  {
+    "id": "goods-item-catalog5",
+    "machineId": "item-catalog5",
+    "number": "18",
+    "name": "Item Catalog5",
+    "type": "Catalog",
+    "effect": "Give it to Mel to reveal every level 5 item in the Item Book.",
+    "buyPrice": 50000,
+    "sellPrice": 8000,
+    "aliases": [],
+    "media": null,
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 177",
+          "value": "Item Catalog5"
+        }
+      ],
+      "notes": []
+    }
+  },
+  {
+    "id": "goods-rare-item-catalog",
+    "machineId": "rare-item-catalog",
+    "number": "19",
+    "name": "Rare Item Catalog",
+    "type": "Catalog",
+    "effect": "Give it to Mel to reveal every level 6 and 7 item in the Item Book.",
+    "buyPrice": 200000,
+    "sellPrice": 20000,
+    "aliases": [],
+    "media": null,
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 178",
+          "value": "Rare Item Catalog"
+        }
+      ],
+      "notes": []
+    }
+  },
+  {
+    "id": "goods-essence-catalog",
+    "machineId": "essence-catalog",
+    "number": "20",
+    "name": "Essence Catalog",
+    "type": "Catalog",
+    "effect": "Give it to Mel to reveal every essence card in the Item Book.",
+    "buyPrice": 80000,
+    "sellPrice": 1000,
+    "aliases": [],
+    "media": null,
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 179",
+          "value": "Essence Catalog"
+        }
+      ],
+      "notes": []
+    }
+  },
+  {
+    "id": "goods-material-catalog",
+    "machineId": "material-catalog",
+    "number": "21",
+    "name": "Material Catalog",
+    "type": "Catalog",
+    "effect": "Give it to Mel to reveal every material card in the Item Book.",
+    "buyPrice": 80000,
+    "sellPrice": 1000,
+    "aliases": [],
+    "media": null,
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 180",
+          "value": "Material Catalog"
+        }
+      ],
+      "notes": []
+    }
+  },
+  {
+    "id": "goods-text-catalog",
+    "machineId": "text-catalog",
+    "number": "22",
+    "name": "Text Catalog",
+    "type": "Catalog",
+    "effect": "Give it to Mel to reveal every mixing text in the Item Book.",
+    "buyPrice": 100000,
+    "sellPrice": 8000,
+    "aliases": [],
+    "media": null,
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 181",
+          "value": "Text Catalog"
+        }
+      ],
+      "notes": []
+    }
+  },
+  {
+    "id": "goods-coupon",
+    "machineId": "coupon",
+    "number": "23",
+    "name": "Coupon",
+    "type": "Coupon",
+    "effect": "A consolation prize for a failed mix. Collect enough to play Mel’s mini-games.",
+    "buyPrice": null,
+    "sellPrice": null,
+    "aliases": [],
+    "media": null,
+    "provenance": {
+      "verification": "verified",
+      "evidence": [
+        {
+          "source": "game",
+          "locator": "US Dreamcast item 182",
+          "value": "Coupon"
+        }
+      ],
+      "notes": []
+    }
+  }
+]
